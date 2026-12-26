@@ -1,0 +1,169 @@
+[
+  {
+    "query": "add echo that repeats in time with the beat",
+    "pages": [
+      "plugins/Fruity Delay 3.htm",
+      "plugins/Fruity Delay 2.htm",
+      "plugins/Fruity Delay.htm",
+      "plugins/Fruity Delay Bank.htm",
+      "plugins/Multiband Delay.htm"
+    ]
+  },
+  {
+    "query": "make a mono sound wider in stereo",
+    "pages": [
+      "plugins/Fruity Stereo Enhancer.htm",
+      "plugins/Fruity Stereo Shaper.htm",
+      "plugins/Spreader.htm",
+      "mixer_trackprops.htm",
+      "plugins/Hyper Chorus.htm"
+    ]
+  },
+  {
+    "query": "see the frequency spectrum of my mix",
+    "pages": [
+      "plugins/Wave Candy.htm",
+      "plugins/Fruity Spectroman.htm",
+      "plugins/Fruity Parametric EQ 2.htm"
+    ]
+  },
+  {
+    "query": "tune my guitar",
+    "pages": [
+      "plugins/Tuner.htm"
+    ]
+  },
+  {
+    "query": "import a midi file",
+    "pages": [
+      "automation_midiimport.htm",
+      "fformats_other_mid.htm",
+      "menu_file.htm",
+      "fformats_open.htm",
+      "pianoroll_menu.htm",
+      "pianoroll_midi.htm"
+    ]
+  },
+  {
+    "query": "reset FL Studio to default settings",
+    "pages": [
+      "app_reset.htm"
+    ]
+  },
+  {
+    "query": "strum a chord like a guitar",
+    "pages": [
+      "pianoroll_strum.htm"
+    ]
+  },
+  {
+    "query": "put notes exactly on the grid",
+    "pages": [
+      "pianoroll_qnt.htm",
+      "pianoroll_menu.htm",
+      "pianoroll.htm",
+      "channelrack.htm"
+    ]
+  },
+  {
+    "query": "play a one shot drum kit with pads",
+    "pages": [
+      "plugins/FPC.htm",
+      "plugins/Drumpad.htm"
+    ]
+  },
+  {
+    "query": "create visuals for a music video",
+    "pages": [
+      "plugins/ZGameEditor Visualizer.htm",
+      "plugins/Fruity Video Player.htm"
+    ]
+  },
+  {
+    "query": "stutter and scratch effect",
+    "pages": [
+      "plugins/Gross Beat.htm",
+      "plugins/GrossBeat_EnvelopePanel.htm",
+      "plugins/GrossBeat_TimeSettings.htm",
+      "plugins/Fruity Scratcher.htm"
+    ]
+  },
+  {
+    "query": "save a project with all of its samples to share",
+    "pages": [
+      "fformats_save_zip.htm",
+      "fformats_open_zip.htm",
+      "menu_file.htm",
+      "fformats_save_flp.htm"
+    ]
+  },
+  {
+    "query": "make an LFO move a knob automatically",
+    "pages": [
+      "plugins/Fruity Peak Controller.htm",
+      "automation_eventeditor_lfo.htm",
+      "automation_internal.htm",
+      "playlist_automationclip.htm",
+      "plugins/Fruity Envelope Controller.htm",
+      "glossary_lfo.htm"
+    ]
+  },
+  {
+    "query": "run FL Studio inside another DAW",
+    "pages": [
+      "flstudio_vst_plugin.htm"
+    ]
+  },
+  {
+    "query": "undo a mistake",
+    "pages": [
+      "menu_edit.htm",
+      "envsettings_general.htm",
+      "basics_shortcuts.htm",
+      "toolbar_panels.htm",
+      "browser.htm",
+      "menu_file.htm"
+    ]
+  },
+  {
+    "query": "record what I play on my keyboard into the piano roll",
+    "pages": [
+      "recording_scores.htm",
+      "recording.htm"
+    ]
+  },
+  {
+    "query": "cut the low end from a sound",
+    "pages": [
+      "plugins/Fruity Parametric EQ 2.htm",
+      "plugins/Fruity Parametric EQ.htm",
+      "plugins/EQUO.htm",
+      "plugins/Fruity Filter.htm",
+      "plugins/Fruity Free Filter.htm",
+      "plugins/Fruity 7 Band EQ.htm",
+      "plugins/Fruity Love Philter.htm",
+      "plugins/Low Lifter.htm",
+      "mixer.htm",
+      "plugins/Frequency Splitter.htm"
+    ]
+  },
+  {
+    "query": "mixer.setTrackVolume",
+    "pages": [
+      "midi_scripting.htm"
+    ]
+  },
+  {
+    "query": "OnUpdateBeatIndicator",
+    "pages": [
+      "midi_scripting.htm"
+    ]
+  },
+  {
+    "query": "load an sf2 soundfont",
+    "pages": [
+      "plugins/SoundFont Player.htm",
+      "plugins/DirectWave.htm"
+    ]
+  }
+]
