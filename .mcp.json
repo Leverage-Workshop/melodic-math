@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fl-docs": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--quiet", "--project", "fl-docs", "fl-docs", "serve"]
+    }
+  }
+}

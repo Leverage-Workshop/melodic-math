@@ -1,0 +1,319 @@
+[
+  {
+    "query": "how do I make the bass duck under the kick",
+    "pages": [
+      "plugins/Fruity Limiter.htm",
+      "mixer_iorouting.htm",
+      "mixer.htm",
+      "plugins/Fruity Peak Controller.htm",
+      "plugins/Gross Beat.htm",
+      "mixer_levelsandmixing.htm"
+    ]
+  },
+  {
+    "query": "split a finished song into vocals, drums and bass",
+    "pages": [
+      "playlist_stemseparation.htm"
+    ]
+  },
+  {
+    "query": "make my drum loop feel less robotic and more groovy",
+    "pages": [
+      "channelrack.htm",
+      "pianoroll_riff_groove.htm",
+      "pianoroll_random.htm",
+      "pianoroll_qnt.htm",
+      "chansettings_misc.htm"
+    ]
+  },
+  {
+    "query": "correct off-key singing",
+    "pages": [
+      "plugins/Newtone.htm",
+      "plugins/Pitcher.htm",
+      "plugins/PitchHiker.htm"
+    ]
+  },
+  {
+    "query": "crackling and popping sound during playback, buffer underruns",
+    "pages": [
+      "app_opt.htm",
+      "envsettings_audio.htm",
+      "app_trouble.htm"
+    ]
+  },
+  {
+    "query": "record my voice with a USB microphone",
+    "pages": [
+      "recording_audio_USBmic.htm",
+      "recording_audio.htm"
+    ]
+  },
+  {
+    "query": "generate chords that sound good together",
+    "pages": [
+      "pianoroll_chordprogression.htm",
+      "pianoroll_riff_prog.htm",
+      "pianoroll_riff_chord.htm",
+      "pianoroll_chp.htm",
+      "pianoroll_menu.htm"
+    ]
+  },
+  {
+    "query": "export the song as an mp3",
+    "pages": [
+      "fformats_save_export.htm"
+    ]
+  },
+  {
+    "query": "trigger clips live on stage with a launchpad",
+    "pages": [
+      "playlist_performance.htm",
+      "automation_devices.htm"
+    ]
+  },
+  {
+    "query": "control a knob with my MIDI keyboard",
+    "pages": [
+      "automation_linking.htm",
+      "basics_controllers.htm"
+    ]
+  },
+  {
+    "query": "change the time signature of a pattern",
+    "pages": [
+      "toolbar_panels.htm",
+      "songsettings_settings.htm",
+      "playlist.htm",
+      "menu_patterns.htm",
+      "pianoroll.htm"
+    ]
+  },
+  {
+    "query": "my VST plugin is not showing up after installing it",
+    "pages": [
+      "basics_externalplugins.htm",
+      "envsettings_files.htm",
+      "plugins_supported.htm",
+      "vst_help.htm"
+    ]
+  },
+  {
+    "query": "make the volume fade out at the end of the song",
+    "pages": [
+      "playlist_automationclip.htm",
+      "recording_automation.htm",
+      "automation_internal.htm",
+      "playlist_audioclip.htm"
+    ]
+  },
+  {
+    "query": "snap notes to a musical key",
+    "pages": [
+      "pianoroll.htm",
+      "pianoroll_menu.htm",
+      "pianoroll_scale.htm",
+      "pianoroll_qnt.htm",
+      "plugins/VFX Key Mapper.htm"
+    ]
+  },
+  {
+    "query": "make vocals sound like a robot",
+    "pages": [
+      "plugins/Vocodex.htm",
+      "plugins/Fruity Vocoder.htm",
+      "plugins/Pitcher.htm",
+      "plugins/Vocodex_tutorial.htm",
+      "plugins/Vocodex_carrier.htm"
+    ]
+  },
+  {
+    "query": "chop up a breakbeat and rearrange the slices",
+    "pages": [
+      "plugins/Slicex.htm",
+      "plugins/Fruity Slicer.htm",
+      "plugins/Fruity Slicer 2.htm",
+      "plugins/Slicex Editor.htm",
+      "fformats_open_beatslicer.htm"
+    ]
+  },
+  {
+    "query": "turn off the metronome",
+    "pages": [
+      "toolbar_panels.htm"
+    ]
+  },
+  {
+    "query": "how loud should my master be before it clips",
+    "pages": [
+      "mixer_levelsandmixing.htm",
+      "mixer_dB.htm",
+      "app_audio.htm"
+    ]
+  },
+  {
+    "query": "remove background noise from a recording",
+    "pages": [
+      "plugins/Edison_13.htm",
+      "plugins/editortool_clean.htm",
+      "plugins/editortool_vocaldenoiser.htm",
+      "plugins/Edison.htm"
+    ]
+  },
+  {
+    "query": "play several instruments from one channel",
+    "pages": [
+      "chansettings_layer.htm",
+      "generators_lay.htm",
+      "plugins/Patcher.htm"
+    ]
+  },
+  {
+    "query": "use my phone or tablet as a controller",
+    "pages": [
+      "il_remote.htm",
+      "fl_studio_remote.htm",
+      "touchcontrollers.htm"
+    ]
+  },
+  {
+    "query": "make a rising arpeggio from held chords",
+    "pages": [
+      "pianoroll_arpeggiate.htm",
+      "pianoroll_riff_arp.htm",
+      "chansettings_misc.htm"
+    ]
+  },
+  {
+    "query": "change the colors of the interface",
+    "pages": [
+      "envsettings_themes.htm"
+    ]
+  },
+  {
+    "query": "stretch a sample to match the project tempo",
+    "pages": [
+      "chansettings_sampler.htm",
+      "playlist_audioclip.htm",
+      "app_pitchtempo.htm",
+      "plugins/Newtime.htm"
+    ]
+  },
+  {
+    "query": "fix the timing of audio that drifts off the beat",
+    "pages": [
+      "plugins/Newtime.htm",
+      "plugins/Newtone.htm",
+      "playlist_audioclip.htm"
+    ]
+  },
+  {
+    "query": "which edition of FL Studio includes Harmor",
+    "pages": [
+      "app_editions.htm"
+    ]
+  },
+  {
+    "query": "OnMidiMsg",
+    "pages": [
+      "midi_scripting.htm"
+    ]
+  },
+  {
+    "query": "channels.selectedChannel",
+    "pages": [
+      "midi_scripting.htm"
+    ]
+  },
+  {
+    "query": "piano roll script create note flp.Note",
+    "pages": [
+      "pianoroll_scripting_api.htm"
+    ]
+  },
+  {
+    "query": "Fruity Limiter sidechain",
+    "pages": [
+      "plugins/Fruity Limiter.htm"
+    ]
+  },
+  {
+    "query": "Sytrus FM operator matrix",
+    "pages": [
+      "plugins/Sytrus.htm"
+    ]
+  },
+  {
+    "query": "keyboard shortcut to clone a pattern",
+    "pages": [
+      "basics_shortcuts.htm",
+      "menu_patterns.htm",
+      "toolbar_panels.htm"
+    ]
+  },
+  {
+    "query": "Patcher voice effects VFX",
+    "pages": [
+      "plugins/Patcher.htm",
+      "plugins/VFX Script.htm"
+    ]
+  },
+  {
+    "query": "ASIO buffer length setting",
+    "pages": [
+      "envsettings_audio.htm",
+      "envsettings_asio4all.htm"
+    ]
+  },
+  {
+    "query": "Maximus band compression envelope",
+    "pages": [
+      "plugins/Maximus.htm",
+      "plugins/Maximus_Controls.htm",
+      "plugins/Maximus_Controls_New.htm",
+      "plugins/Maximus_Tutorials.htm"
+    ]
+  },
+  {
+    "query": "Gross Beat time and volume envelopes",
+    "pages": [
+      "plugins/Gross Beat.htm",
+      "plugins/GrossBeat_EnvelopePanel.htm",
+      "plugins/GrossBeat_TimeSettings.htm",
+      "plugins/GrossBeat_VolumeSettings.htm"
+    ]
+  },
+  {
+    "query": "Transistor Bass 303 acid",
+    "pages": [
+      "plugins/Transistor Bass.htm"
+    ]
+  },
+  {
+    "query": "where does FL Studio save my files, user data folder",
+    "pages": [
+      "envsettings_files.htm",
+      "app_flstudioinstallationfiles.htm",
+      "app_files.htm"
+    ]
+  },
+  {
+    "query": "send a track to a reverb bus",
+    "pages": [
+      "mixer_iorouting.htm",
+      "mixer.htm",
+      "plugins/Fruity Send.htm",
+      "mixer_trackprops.htm"
+    ]
+  },
+  {
+    "query": "convert audio to MIDI notes",
+    "pages": [
+      "plugins/Newtone.htm",
+      "plugins/Edison_13.htm",
+      "pianoroll_midi.htm",
+      "plugins/Edison.htm",
+      "playlist_audioclip.htm"
+    ]
+  }
+]

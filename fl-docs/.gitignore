@@ -1,0 +1,6 @@
+# Generated from the installed FL Studio help. Image-Line owns that text: do not commit it.
+data/
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
