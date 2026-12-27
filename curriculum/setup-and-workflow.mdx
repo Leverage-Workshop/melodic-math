@@ -1,0 +1,156 @@
+---
+title: "Setup and workflow"
+description: "Set up FL Studio for the course, import the MIDI files, use the sheet music player, and follow a weekly practice loop."
+icon: "settings"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+Set this up once. It takes one session, and every lab after this assumes it is done.
+
+## What you need
+
+| Item | Needed for | Notes |
+| --- | --- | --- |
+| FL Studio | All labs | Labs use stock plugins unless a page says otherwise. Check that your [edition](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm) includes any plugin a lab names. |
+| Headphones or monitors | All labs | Use the same pair every time so your ears have a reference. |
+| A way to record your voice | Part 1 | A phone is enough until the vocal module. |
+| MIDI keyboard | Optional | Your computer keyboard works too. |
+| A streaming service | Listening | Case studies ask you to play the real recordings. The course does not host them. |
+
+## Prepare FL Studio
+
+<Steps>
+  <Step title="Make a course folder">
+    Create a folder called `pop-rock-course` with two folders inside it, `midi` and `projects`. Save every download from this site into `midi`.
+  </Step>
+  <Step title="Add it to the Browser">
+    Drag the folder from your operating system's file browser onto the FL Studio [Browser](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/browser.htm). FL Studio only searches folders you have added there. You can manage them later in the [file settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm).
+  </Step>
+  <Step title="Load a sound to write with">
+    Add an instrument to the Channel Rack. [FL Keys](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FL%20Keys.htm) opens on a grand piano, which is ideal for judging a melody. A plain sound keeps you honest.
+  </Step>
+  <Step title="Set tempo, metronome and count-in">
+    On the [toolbar](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/toolbar_panels.htm), right-click the tempo display and choose **Type in value** to match the lesson. Then open the **Options** menu and turn on **Metronome** and **Recording precount**. The shortcuts are Ctrl+M and Ctrl+P, but the Playlist and Piano roll use some of the same keys for other jobs. Use the menu if a shortcut does something else.
+  </Step>
+  <Step title="Play without a keyboard">
+    In the **Options** menu, turn on **Typing keyboard to Piano keyboard** (Ctrl+T, except when the Playlist or Piano roll has focus, where it adds a time marker). Turn it off again before you use letter shortcuts.
+  </Step>
+  <Step title="Save a course template">
+    Choose **Save as template** in the [File menu](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm). Module 4 replaces this simple version with a full [routing template](/fl-studio/template-routing-and-busses).
+  </Step>
+</Steps>
+
+## Import a MIDI file
+
+MIDI is note data, not audio. A file makes no sound until an instrument plays it. The manual lists [several ways to import one](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_midiimport.htm). These two cover every lab:
+
+<Tabs>
+  <Tab title="Into one channel">
+    Use this for a single melody, bassline or chord part.
+
+    1. Add an instrument, right-click its channel and choose **Piano roll**.
+    2. Open the Piano roll menu and choose **File**, then **Import MIDI file** (Ctrl+M).
+    3. Pick the file. In the dialog, turn off **Blend with existing data** if you want to replace what is there.
+    4. Accept.
+  </Tab>
+  <Tab title="Drag from the Browser">
+    Use this for quick tests, or for files with several tracks.
+
+    1. Find the file in the Browser, inside your course folder.
+    2. Drop it on the Channel Rack, the Piano roll, or the FL Studio desktop.
+    3. Hold Alt while dropping to force the import dialog to appear, or Shift to skip it.
+    4. Turn on **Create one channel per track** if the file has several parts.
+  </Tab>
+</Tabs>
+
+<Warning>
+  Always set the project tempo by hand from the lesson page. Ctrl+M imports a MIDI file only when the Piano roll has focus. Elsewhere it toggles the metronome.
+</Warning>
+
+### Test it now
+
+Download the [import test MIDI](/public/midi/curriculum/setup-and-workflow.mid), import it at 100 BPM, and compare it with this player:
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Import test
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+C E G c | G E C2 |]`}
+  title="Import test (C major, 100 BPM)"
+/>
+
+You should hear the same seven notes, and see them start on **C5** in the Piano roll.
+
+<Note>
+  **Octave names differ by one.** This course uses the common convention where middle C is C4. FL Studio names the same note [C5](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_scripting_api.htm). When a lesson says A4, look for A5 in the Piano roll. Imported files are already at the right pitch, so do not transpose them.
+</Note>
+
+## Use the sheet music player
+
+Most lessons include a player like the one above.
+
+| Control | Use it to |
+| --- | --- |
+| Play | Hear the example. The first press loads the sound, so allow a moment. |
+| Loop | Repeat it while you clap or sing along. |
+| Restart | Go back to bar 1. |
+| Progress bar | Jump to a section. |
+
+The player and the linked melody file contain the same notes. The player is for hearing an idea quickly, and the MIDI file is for changing it. Chords are usually in a separate file so you can mute them. You do not need to read notation. Follow the shape, and use the MIDI for exact notes.
+
+## Shortcuts you will use every week
+
+These are from the manual's [shortcut list](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm). On macOS, use Cmd in place of Ctrl, and Opt in place of Alt.
+
+| Keys | Where | Action |
+| --- | --- | --- |
+| Space | Anywhere | Play or stop |
+| L | Anywhere | Switch between Pattern and Song mode |
+| Ctrl+B | Piano roll | Duplicate to the right |
+| Ctrl+Up or Ctrl+Down | Piano roll | Move the selection one octave |
+| Shift+Up or Shift+Down | Piano roll | Move the selection one step |
+| Alt+V | Piano roll | Show notes from other channels as ghosts |
+| Alt+T | Piano roll | Add a time marker |
+| Ctrl+N | Project | Save a new numbered version |
+
+For the full set, see [FL Studio shortcuts and chains](/reference/fl-studio-shortcuts-and-chains).
+
+## The weekly practice loop
+
+![Four boxes in a row. Day 1, read and listen with a reference. Day 2, import the MIDI and play it. Days 3 and 4, do the lab in your own key. Day 5, bounce it, wait, and run the self-check.](/public/images/curriculum/setup-and-workflow.png)
+
+One lesson a week is a steady pace. Five short sessions beat one long one, because you hear your work with fresh ears.
+
+| Day | Task | You finish with |
+| --- | --- | --- |
+| 1 | Read the lesson. Play the case-study songs and mark what the tables describe. | A page of notes with times |
+| 2 | Import the MIDI. Loop it, change one note or rhythm, and listen to what breaks. | One sentence on why the example works |
+| 3 and 4 | Do the lab with your own material, in a key that suits your voice. | A finished 8 to 16 bars |
+| 5 | Export it, leave it for a few hours, then listen away from the computer and answer the self-check. | A file named by lesson and date |
+
+<Tip>
+  Press Ctrl+N instead of Ctrl+S whenever you try something risky. You will often want version 3 back.
+</Tip>
+
+### Listening routine for case studies
+
+Play each song three times with one job per pass:
+
+1. **Map it.** Write the time each section starts, and count the bars.
+2. **Follow the voice.** Note where phrases start, and where the highest note is.
+3. **Follow one other part.** Pick drums, bass or guitar, and write down when it enters and leaves.
+
+Song readings in this course come from published analyses, or are worked out from them. If your count differs, trust the recording.
+
+## Ready check
+
+- The import test plays the right seven notes at 100 BPM.
+- Your course folder shows in the Browser.
+- You have a saved template with a piano sound.
+- You can record yourself singing, even on a phone.
+
+Next: [Melodic math rules](/songwriting/melodic-math-rules).

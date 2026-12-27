@@ -1,0 +1,221 @@
+---
+title: "Step-by-step production build"
+description: "Build the capstone track in FL Studio, from the course template to a rough mix, in eight stages with a pass or fail check on each."
+icon: "hammer"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Turn a finished brief into a full FL Studio session on the course template.
+- Work through eight stages in order, and stop at each one until it passes its check.
+- Export a rough mix of the whole 88-bar track, ready to compare with a reference.
+
+## Core Concept & The "Why"
+
+You already know every technique on this page. The new skill is **order**: doing each job once, at the moment when nothing later will undo it.
+
+![Eight boxes in order. 1 import and route. 2 drums, inserts 13 to 17, bus 1, send 11. 3 bass and duck, 19 and 20, bus 2. 4 guitars, 21, 22, 24, bus 3. 5 synths, 25 and 26, bus 4. 6 transitions, 35 and 36, bus 7. 7 vocals, 29 and 31 to 34, busses 5 and 6. 8 rough mix and first bounce.](/public/images/capstone/step-by-step-production-build.png)
+
+| Do this before that | Because |
+| --- | --- |
+| Kick before bass | The kick decides where bass notes start and stop, and how the bass ducks |
+| Bass before guitars | You can hear how much low end the guitars must give up |
+| Guitars before synths | In this track the guitar leads and the synths support it |
+| Transitions before vocals | The singer performs the gap and the drop, so they need to exist |
+| Vocals before mixing | You mix **around** the voice, not under it |
+
+Three rules for the session:
+
+1. **Keep the guide vocal playing.** Leave the LEAD VOX part on a plain sound until stage 7, quietly. Every other part has to leave room for it.
+2. **A failed check stops the line.** Fix it before the next stage. Problems are cheapest where they start.
+3. **Save a new version after each pass** with Ctrl+N (Cmd+N on macOS). Eight stages, eight versions.
+
+This is the course's order. It is a teaching sequence, not a claim about how MXM sessions run.
+
+## Hit Song Breakdown
+
+### "Raise Your Glass": the stages in a documented session
+
+P!nk, 2010. Written by P!nk, Max Martin and Shellback; produced by Martin and Shellback ([credits](https://en.wikipedia.org/wiki/Raise_Your_Glass)). [G major, 122 BPM](https://www.hooktheory.com/theorytab/view/pink/raise-your-glass).
+
+Shellback took the Swedish magazine Studio through [all 87 tracks](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/). Everything in the middle column comes from that walkthrough. The stage numbers are ours.
+
+| Stage | What he describes | What our build borrows |
+| --- | --- | --- |
+| 2 Drums | Nine kick layers. Snare and claps only in the choruses | The snare waits for chorus 1, the clap for chorus 2 |
+| 3 Bass | Three basses doubling one line, one of them with everything below 200 Hz cut | A sub and a mid that share a rhythm |
+| 3 Duck | A silent quarter-note kick used only as a sidechain trigger | The optional trigger on insert 37 |
+| 4 Guitars | Two rock guitars playing only fifths, panned left and right | CHUG L and CHUG R |
+| 5 Synths | Quiet layers under the guitar, because P!nk was not fond of synths | Saw held back until chorus 2 |
+| 7 Vocals | Doubles on last words in the verse, a full stack in the choruses, a new line saved for the end | Low harmony saved for chorus 3 |
+| 8 Space | Four effect sends: three delays and one reverb | The template's short list of sends |
+
+### "Shake It Off": leave the low end empty first
+
+Taylor Swift, 2014. Written by Swift, Martin and Shellback; produced by Martin and Shellback, at [160 BPM](https://en.wikipedia.org/wiki/Shake_It_Off). Engineer Marc Mozart [measured the released mix](http://www.mixedbymarcmozart.com/2014/10/15/mixing-low-end-shake/) and found no bass in the verses, so the kick owns everything up to 150 Hz. He also found a quiet tuned synth kick that joins only in the chorus.
+
+Our verse 1 does the same with fewer parts: kick, muted guitar and voice. The sub enters in the pre-chorus.
+
+## Hands-On Lab
+
+**Goal:** a rough mix of "Kick the Door Down", or of your own brief. For your own song, use the same stages and swap in your parts. Plan one or two stages per session.
+
+You need the [multitrack MIDI](/public/midi/capstone/track-blueprint-and-brief.mid), your [course template](/fl-studio/template-routing-and-busses) and the [section map](/capstone/track-blueprint-and-brief#the-section-map). All settings below are starting points from the lessons. FL Studio shows every note [one octave higher](/curriculum/setup-and-workflow) than the course names it.
+
+<Steps>
+  <Step title="Stage 1: import, route, mark">
+    **Teaches it:** [Template, routing, and busses](/fl-studio/template-routing-and-busses), [Energy curve](/fl-studio/energy-curve-and-8-bar-rules)
+
+    1. Start from your `Course Pop-Rock` template. Type 124 as the tempo. In [Project settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/songsettings_settings.htm) set **Timebase (PPQ)** to 384.
+    2. Drag the multitrack onto the FL Studio desktop. In the [import dialog](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_midiimport.htm), turn **Start new project** off, **Create one channel per track** on and **Set mixer tracks for new channels** off.
+    3. Route the 15 channels:
+
+    | Part | Insert | Part | Insert | Part | Insert |
+    | --- | --- | --- | --- | --- | --- |
+    | KICK | 13 | CRASH | 17 | SAW | 25 |
+    | SNARE | 14 | SUB | 19 | PLUCK | 26 |
+    | CLAP | 15 | BASS MID | 20 | CHORD GUIDE | 28 |
+    | HATS | 16 | CHUG | 21 | HARM LOW | 31 |
+    | OPEN HAT | 16 | RIFF | 24 | LEAD VOX | 33 |
+
+    4. In the Pattern menu choose [Split by channel](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm), then place each pattern at bar 1 on its own Playlist track.
+    5. With the Playlist in focus, add a [time marker](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm) (Alt+T on Windows, Opt+T on macOS) at bars 1, 5, 13, 21, 29, 33, 41, 49, 57, 61, 69, 77 and 85. Mute the chord guide. It is only there to check pitches.
+
+    | Pass | Fail |
+    | --- | --- |
+    | With busses 1 to 7 and sends 8 to 11 muted, playback is silent. With them on, the parts per section match the map | Anything still sounds: that channel or insert goes straight to the Master |
+  </Step>
+  <Step title="Stage 2: drums">
+    **Teaches it:** [Punchy pop drum layering](/fl-studio/punchy-pop-drum-layering)
+
+    1. Bring in your kick and snare Layer channels from the drum lab. Move the KICK and SNARE notes to them. The drum notes sit on the default root key, so samples play at their own pitch.
+    2. Your sub kick is tuned to A, which belongs to C major, so it can stay. Try G (49 Hz) as well, and keep the one that leaves the bass clearer.
+    3. Load samples for clap, hats and crash. Add the DRUM BUS chain on insert 1 and raise the send to CRUSH, insert 11.
+
+    The kick plays 1, the "and" of 2, and 3 in verses and choruses, so it lands with "kick", "the" and "door" in the chorus. The pre-chorus switches to every beat, then drops out.
+
+    | Pass | Fail |
+    | --- | --- |
+    | Chorus 1 feels bigger than the pre-chorus with no fader moved. Beats 3 and 4 of bars 20 and 48 are silent | You reach for the volume, or a tail fills the gap |
+  </Step>
+  <Step title="Stage 3: bass and duck">
+    **Teaches it:** [Shellback bass programming](/fl-studio/shellback-bass-programming), [Sidechain and transient shaping](/fl-studio/sidechain-and-transient-shaping)
+
+    1. Load the sub and mid sounds from the bass lab on the SUB and BASS MID channels.
+    2. Load Fruity Limiter on insert 2 and connect insert 13 with **Sidechain to this track**. Pick KICK in the **SIDECHAIN** selector on the COMP tab.
+    3. Use a hidden duck: about 2 to 4 dB with **REL** between 60 and 120 ms. The two closest kicks are an eighth note apart, 242 ms at this tempo, so the level can recover between them.
+
+    | Pass | Fail |
+    | --- | --- |
+    | With the drums muted, the bass still tells you where the chorus kicks are. In mono it keeps its weight | A note rings under the snare, or mono makes it thin |
+  </Step>
+  <Step title="Stage 4: guitars">
+    **Teaches it:** [Funk guitars and muted chugs](/fl-studio/funk-guitars-and-muted-chugs)
+
+    1. Clone the CHUG channel, send the copy to insert 22 and make it a second take: nudge some notes by up to 6 ms and change velocities by about 5. Better still, play both takes on a guitar.
+    2. Pan insert 21 fully left and 22 fully right. Add the Distructor chain, with a different cabinet on each side.
+    3. Choose **one plain sound** for the RIFF on insert 24. It has to work without effects. In chorus 3b the same riff plays an octave lower, under the voice.
+
+    | Pass | Fail |
+    | --- | --- |
+    | In mono the chugs get narrower but do not turn hollow. You can hum the riff after one listen | The two sides cancel, or the riff needs effects to be interesting |
+  </Step>
+  <Step title="Stage 5: synths">
+    **Teaches it:** [Supersaws, plucks, and arps](/fl-studio/supersaws-plucks-and-arps)
+
+    1. Build the supersaw on insert 25 and the pluck on insert 26 with the MiniSynth settings from the lab. High-pass them near 250 and 300 Hz.
+    2. In the choruses the pluck plays only on beats 3 and 4 of every second bar, after the singer lands. Keep that space if you change the notes.
+    3. Add a Fruity Limiter to insert 4 and sidechain it to the kick. For an even pump instead, use the [quarter-note trigger](/public/midi/fl-studio/sidechain-and-transient-shaping-trigger.mid) on insert 37, repeated through the choruses.
+
+    | Pass | Fail |
+    | --- | --- |
+    | Chorus 2 sounds wider than chorus 1. Muting the saw makes it smaller, not clearer | You cannot tell which chorus is playing, or the guide vocal is harder to follow |
+  </Step>
+  <Step title="Stage 6: transitions and ear candy">
+    **Teaches it:** [Transitions, risers, and ear candy](/fl-studio/transitions-risers-and-ear-candy)
+
+    1. Put a noise riser on insert 35 over the last four bars of each pre-chorus, bars 17 to 20 and 45 to 48. End it with beat 2 of the last bar.
+    2. Reverse a G chord into the same point, and add a short impact on insert 36 at bars 21, 49 and 69.
+    3. Give the bridge its own exit. Bar 68 also stops after beat 2, but with no snare build. Leave it bare, or use one breath.
+    4. Write a change list for bars 49 to 88 and add three one-off details, no more.
+
+    | Pass | Fail |
+    | --- | --- |
+    | Soloing the last bar of a pre-chorus gives you two beats of real silence. The chorus is louder than the riser | Reverb or a riser tail fills the hole |
+  </Step>
+  <Step title="Stage 7: vocals">
+    **Teaches it:** [Comping](/fl-studio/vocal-comping-tuning-and-timing), [stacking](/fl-studio/vocal-stacking-doubles-and-harmonies), [the vocal chain](/fl-studio/vocal-chain-and-master-bus-polish)
+
+    Record the lead first, then comp, time and tune it before you add any layer. Mute the MIDI guides as real takes replace them.
+
+    | Section | Lead 33 | Doubles 29 | Low harmony 31 | Gang 32 | Ad-libs 34 |
+    | --- | --- | --- | --- | --- | --- |
+    | Verses | Yes | Last word of each line, verse 2 only | | | |
+    | Pre-choruses | Yes | Every second line | | | |
+    | Chorus 1 | Yes | Yes | | | |
+    | Chorus 2 | Yes | Yes | | Title | |
+    | Bridge | Yes | | | | |
+    | Chorus 3 | Yes | Yes | Yes | Title | A few |
+
+    The low part follows the chord on long notes, as the player below shows. Then add the vocal chain on insert 33, with sends to ROOM, HALL and DELAY. Automate the sends down before the gaps in bars 20, 48 and 68.
+
+    | Pass | Fail |
+    | --- | --- |
+    | Someone new writes down the title after one play, and can follow the words of verse 1 | They hear a different title, or several singers when you want one |
+  </Step>
+  <Step title="Stage 8: rough mix and bounce">
+    **Teaches it:** [Vocal chain and master bus polish](/fl-studio/vocal-chain-and-master-bus-polish)
+
+    1. Bypass everything on the Master. Set levels in chorus 3b, the fullest section, until the Master peaks around -6 dB.
+    2. Balance in this order: kick, lead vocal, bass, snare, guitars, then the rest. Use the busses first and single inserts second.
+    3. Add the light master chain: 1 to 2 dB of work per stage.
+    4. Switch to Song mode, make sure nothing is selected in the Playlist timeline, and choose **File > Export > Wave file** (Ctrl+R on Windows, Cmd+R on macOS). [Export settings](/capstone/reference-mix-checklist#export-settings) are on the next page.
+
+    | Pass | Fail |
+    | --- | --- |
+    | The file lasts about 2:50 plus the tail. At very low volume you still follow every word and find beat 1 | The render is cut short, or the voice disappears first when you turn down |
+  </Step>
+</Steps>
+
+### Lead and low harmony, chorus 3b
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Chorus 3b, bars 77 to 84
+M:4/4
+L:1/8
+Q:1/4=124
+%%score Lead Low
+V:Lead name="Lead"
+V:Low name="Low"
+K:C
+[V:Lead] "^F"c2 zG A2 c2- | "^C"c4 z4 | "^G"GG AG B2 zA | "^Am"A4 z4 |
+[V:Low] A2 zD F2 G2- | G4 z4 | DD FD G2 zF | E4 z4 |
+[V:Lead] "^F"c2 zG A2 e2- | "^C"e6 z2 | "^G"GG AG B2 zB | "^Am"c4 z4 |]
+[V:Low] A2 zD F2 c2- | c6 z2 | DD FD G2 zG | A4 z4 |]`}
+  title="Lead and low harmony, chorus 3b (original course track, C major, 124 BPM)"
+/>
+
+On the held notes, the low part sings G under C and C under E over the C chord, then E under A and A under C over the A minor chord. Every one is a chord note.
+
+**You are done when** you have eight saved versions and one WAV of the complete song. Do not polish it yet. Leave it overnight, then take it to the [reference mix checklist](/capstone/reference-mix-checklist).
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="At stage 5 the chorus gets muddy. Do you EQ the saw?">
+    First mute the synths and check stage 4 again. If the mud is still there, the problem is in the guitars or bass, and it was passed too early. If it goes away, raise the saw's high-pass or take notes out before you reach for more EQ.
+  </Accordion>
+  <Accordion title="Ear training: which parts enter in chorus 2 that chorus 1 did not have?">
+    Play bars 21 to 28 and then 49 to 56 of the multitrack. Name the new parts before you look at the section map.
+
+    **Answer:** pluck, saw and clap. The pluck arrived one section earlier, in pre-chorus 2, so only the saw and clap are completely new at bar 49.
+  </Accordion>
+  <Accordion title="Your chorus 3 does not feel bigger than chorus 2. What do you try before adding a part?">
+    Look at the bridge. It has three parts, so anything left ringing there makes the return smaller. Check the two silent beats in bar 68 next, then check that you have not used the gang, ad-libs or low harmony too early. Taking something out of chorus 2 is often the quickest fix.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Reference mix checklist](/capstone/reference-mix-checklist).

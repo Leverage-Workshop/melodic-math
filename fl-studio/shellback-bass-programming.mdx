@@ -1,0 +1,161 @@
+---
+title: "Shellback bass programming"
+description: "Program a tight pop bass that locks to the kick, using note length, gaps, octave jumps, ghost notes and slides, then split it into sub and mid layers."
+icon: "audio-waveform"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Lock a bassline to the kick by choosing where each note starts **and** where it stops.
+- Add movement with ghost notes, octave jumps, approach notes and slides without losing the groove.
+- Split one bassline into a clean sub layer and a gritty mid layer with stock synths.
+
+## Core Concept & The "Why"
+
+Two decisions make a pop bass feel tight: which kicks it plays with, and how much silence follows each note. Beginners work on the first and forget the second. A note that rings through the snare makes the snare sound smaller, however well it was mixed.
+
+![A 16-step grid of one bar. The kick hits steps 1, 7 and 11 and the snare hits steps 5 and 13. The sub layer plays A1 on the three kick steps. The mid layer plays the same steps plus a ghost note on step 4, an octave jump on step 15 and a step into the next chord on step 16. Both layers are silent on the snare steps.](/public/images/fl-studio/shellback-bass-programming.png)
+
+### Five tools, in the order to add them
+
+| Tool | What it does | Start with | Too much sounds like |
+| --- | --- | --- | --- |
+| Lock | Bass and kick read as one instrument | A bass note on every kick | A bass with no life of its own |
+| Gap | Leaves room for the snare | Notes 2 or 3 steps long, then silence | Choppy, disconnected chords |
+| Ghost note | Adds push between the main notes | One per bar, about 35% velocity | A busy, muddy line |
+| Octave jump | Lifts the end of a bar | A short note on step 15 | Disco, whether you want it or not |
+| Approach note or slide | Pulls the ear into the next chord | One step before the change | Showing off |
+
+At 124 BPM one step (a sixteenth note) lasts 121 ms. That is the size of the decisions here: shortening a note by one step changes the groove more than most EQ moves.
+
+<Note>
+  "Ghost notes" has two meanings. In playing, it means very quiet notes, as above. In FL Studio's [Piano roll](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm), it means the faint view of notes on **other channels** in the same pattern (Alt+V). That view is ideal here, because you can see the kick while you draw the bass.
+</Note>
+
+### One line, two layers
+
+| Layer | Plays | Sound | Range | Width |
+| --- | --- | --- | --- | --- |
+| Sub (insert 19) | The simple version: roots on the kicks | Sine | Below about 150 Hz | Mono |
+| Mid (insert 20) | The full version, with ghosts and octaves | Saw or bass guitar, some distortion | Above about 150 to 200 Hz | Mostly mono |
+
+Keeping the sub simple matters. A sub that jumps an octave changes from 55 to 110 Hz, so the weight disappears for that note. Let the mid layer do the dancing.
+
+## Hit Song Breakdown
+
+### "Raise Your Glass" (P!nk, 2010): three basses, one line
+
+P!nk, Max Martin and Shellback wrote it, Martin and Shellback produced it, and Shellback is [credited with bass](https://en.wikipedia.org/wiki/Raise_Your_Glass), among other instruments. [G major, 122 BPM](https://www.hooktheory.com/theorytab/view/pink/raise-your-glass). In 2011 he described the bass tracks to [the Swedish magazine Studio](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) (translated here):
+
+| Bass | Treatment | Job |
+| --- | --- | --- |
+| Yamaha CS-01 synth | Everything below 200 Hz cut | The growl |
+| Studio Electronics SE-1 synth | Not described | The really low part |
+| Rickenbacker 4001 bass guitar | Through the AmpFarm amp simulator | A live bass |
+
+All three double each other. That is the layer table above in a real session: one source owns the lows, and another is allowed to be rude because its lows are gone. Shellback does not say what the live bass is there for. In general, a played part brings string noise and small timing differences that a programmed synth lacks.
+
+### "Moves Like Jagger" (Maroon 5, 2011): the late first note
+
+Written by Adam Levine, Benny Blanco, Ammar Malik and Shellback, and [produced by Shellback and Blanco](https://en.wikipedia.org/wiki/Moves_like_Jagger). Max Martin has no credit. B minor, 128 BPM.
+
+Three listeners describe the groove from the outside:
+
+- Producer Bobby Owsinski hears the [foundation as drums and synth bass](http://bobbyowsinski.blogspot.com/2011/08/maroon-5-moves-like-jagger-song.html).
+- Brettworks describes an [8-bar loop](https://brettworks.com/2011/12/29/on-the-trickle-down-of-electronic-dance-music-aesthetics-ii-maroon-5s-move-like-jagger/): four bars of B minor, four of E minor (i and iv), over a kick on every beat, with the bass between the kicks.
+- Mix engineer Mike Senior points out that the [first bass note of each bar comes a sixteenth later](https://themixreview.org/reviews/moves-like-jagger/), relative to the kick, than the other three. He links it to the rhythm guitar, which holds longer on each downbeat.
+
+Put those accounts together. The loop has only two chords in eight bars, so the harmony gives the ear little to follow, and the rhythm has to supply the variety. One displaced note per bar is a cheap way to do that. As Brettworks describes it, this bass **avoids** the kick, where our lab bass **joins** it. Both are locked, because in both cases the kick decides where the bass goes.
+
+<Tip>
+  Listeners disagree about how the swelling bass was made. In [one forum thread](https://gearspace.com/threads/maroon-5-moves-like-jagger.624837/), some hear sidechain compression and others a slow synth attack. We found no session source that settles it. A slow attack is the quicker one to try.
+</Tip>
+
+## Hands-On Lab
+
+**Goal:** one bassline in A minor at 124 BPM, built in four stages, then split into two layers over the beat from [Punchy pop drum layering](/fl-studio/punchy-pop-drum-layering).
+
+The chords are Am, F, C, G, one bar each: i, ♭VI, ♭III, ♭VII, with numerals counted against the major scale. Play all 16 bars and listen for what each stage adds. Notes with an x are ghosts.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:One bassline, four stages
+M:4/4
+L:1/16
+Q:1/4=124
+%%MIDI program 33
+K:Am clef=bass-8
+"^1: Am"A,,2A,,2 A,,2A,,2 A,,2A,,2 A,,2A,,2 | "^F"F,,2F,,2 F,,2F,,2 F,,2F,,2 F,,2F,,2 | "^C"C,2C,2 C,2C,2 C,2C,2 C,2C,2 | "^G"G,,2G,,2 G,,2G,,2 G,,2G,,2 G,,2G,,2 ||
+"^2: Am"A,,3z z2A,,2 z2A,,2 z4 | "^F"F,,3z z2F,,2 z2F,,2 z4 | "^C"C,3z z2C,2 z2C,2 z4 | "^G"G,,3z z2G,,2 z2G,,2 z4 ||
+"^3: Am"A,,2z!style=x!A,, z2A,,2 z2A,,2 z2A,z | "^F"F,,2z!style=x!F,, z2F,,2 z2F,,2 z2F,z | "^C"C,2z!style=x!C, z2C,2 z2C,2 z2Cz | "^G"G,,2z!style=x!G,, z2G,,2 z2G,,2 z2G,z ||
+"^4: Am"A,,2z!style=x!A,, z2A,,2 z2A,,2 z2A,G,, | "^F"F,,2z!style=x!F,, z2F,,2 z2F,,2 z2F,B,, | "^C"C,2z!style=x!C, z2C,2 z2C,2 z2CA,, | "^G"G,,2z!style=x!G,, z2G,,2 z2G,,2 z2G,^G,, |]`}
+  title="One bassline, four stages: straight, locked, ghost and octave, approach notes (original)"
+/>
+
+The small 8 under the clef means the notes sound an octave lower than written. The course calls middle C C4 and FL Studio calls it C5, so our A1 is A2 in your Piano roll. See [Setup and workflow](/curriculum/setup-and-workflow).
+
+All settings are starting points for stock plugins, not a record of what Shellback used. Insert numbers come from the [routing template](/fl-studio/template-routing-and-busses).
+
+<Steps>
+  <Step title="Set up the beat">
+    Set 124 BPM by hand, because importing a MIDI file does not do it for you. Open your drum lab project, or import the [drum MIDI](/public/midi/fl-studio/punchy-pop-drum-layering.mid) into FPC.
+  </Step>
+  <Step title="Build the sub">
+    1. Add [3x Osc](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/3x%20Osc.htm), name it SUB and route it to insert 19. Set OSC 1 to a sine and turn the **Mix Level** of OSC 2 and OSC 3 down.
+    2. On the Envelope / Instrument tab, switch on the volume envelope. Use a very short **ATT** to avoid clicks, full **SUS** and a short **REL**.
+    3. Import the [sub MIDI](/public/midi/fl-studio/shellback-bass-programming-sub.mid) (8 bars, stage 2).
+
+    The last note of each bar ends exactly where the snare begins. If the snare sounds soft, the release is too long.
+  </Step>
+  <Step title="Build the mid">
+    1. Add a second 3x Osc, BASS MID, on insert 20. Set OSC 1 to a saw and OSC 2 to a square, with OSC 2's **Coarse** tuning at +12. Lower the filter cutoff (**MOD X**) until it growls and does not buzz.
+    2. For a bass guitar flavor, try [BooBass](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/BooBass.htm) instead.
+    3. On insert 20, load [Fruity Blood Overdrive](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Blood%20Overdrive.htm) lightly, then Fruity Parametric EQ 2 with a high-pass near 180 Hz. EQ goes last, so it also removes lows the distortion creates.
+    4. Import the [mid MIDI](/public/midi/fl-studio/shellback-bass-programming-mid.mid) (8 bars, stage 4).
+  </Step>
+  <Step title="Tune the gaps by ear">
+    Loop two bars. In the mid layer, select the first note of each bar and shorten it a little at a time (hold Alt to ignore the snap grid). Then lengthen it past step 4. Stop where the snare sounds biggest.
+
+    Next, change the ghost notes: hover over one and turn the mouse wheel with Alt held to set its velocity. You should miss a ghost when it is muted, and hardly notice it when it plays.
+  </Step>
+  <Step title="Add one slide">
+    MIDI files do not carry FL Studio's slide notes, so draw this one yourself. It works on [native instruments only](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm#Pianoroll_slides).
+
+    1. In bar 4 of the mid layer, delete the short note on step 16.
+    2. Stretch the octave note on step 15 to two steps.
+    3. With the Piano roll focused, press **S** to turn on Slide. Draw a one-step note on step 16, one octave lower (G2 in FL Studio), in the same note color.
+    4. Press **S** again to turn Slide off.
+
+    The octave now falls back down into the next bar. The slide note's length sets how long the fall takes.
+  </Step>
+  <Step title="Balance the layers">
+    Mute the mid and set the sub against the kick. Then bring the mid up until you can follow the notes on a phone speaker. Finally, sum the BASS BUS (insert 2) to mono. If the bass gets weaker, use the **Invert Switch** on the mid's oscillators, or raise the high-pass a little.
+  </Step>
+  <Step title="Check the result">
+    Mute the drums. The bass alone should still tell you where the kick is. Now mute the bass: the snare should not get noticeably bigger. If it does, a note is still ringing through it.
+  </Step>
+</Steps>
+
+The [16-bar MIDI](/public/midi/fl-studio/shellback-bass-programming.mid) contains all four stages, if you want to compare them inside your project.
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: where does the bass step on the snare?">
+    Play [this 8-bar MIDI](/public/midi/fl-studio/shellback-bass-programming-ear-test.mid) on your SUB channel with the drums. One bass note rings through a snare hit. Find the bar and the beat.
+
+    **Answer:** bar 6, beat 4. The note that starts on step 11 lasts until the end of the bar. The snare loses its edge and the groove leans forward for a moment. In a song you could do this on purpose, for example in the last bar before a chorus.
+  </Accordion>
+  <Accordion title="Your bass sounds huge on headphones and vanishes on a phone. Which layer do you fix?">
+    The mid layer. The lowest root in this lab is F1, about 44 Hz, and a phone can hardly play it. The ear follows the bass through its overtones, so raise the mid layer or add gentle distortion to it. Turning up the sub only uses headroom.
+  </Accordion>
+  <Accordion title="Challenge: turn the lab bass into an off-beat bass">
+    Put a kick on every beat, then move each bass note to the "and" between two kicks, two steps long. Now delay only the first note of each bar by one step. Compare the two versions.
+
+    **What to notice:** the even version bounces. The displaced version has a hook, because one event per bar breaks the pattern. That is the idea Senior describes in "Moves Like Jagger", applied to your own notes.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Sidechain and transient shaping](/fl-studio/sidechain-and-transient-shaping).

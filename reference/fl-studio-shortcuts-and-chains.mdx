@@ -1,0 +1,171 @@
+---
+title: "FL Studio shortcuts and chains"
+description: "The keys, Mixer map and plugin chains used in this course, with the window each shortcut needs."
+icon: "keyboard"
+---
+
+Only what the lessons use. Keys were checked against the manual's [shortcut list](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm), which has many more. Plugin settings are the course's starting points, not anyone's published preset.
+
+## Before you press anything
+
+- **Click the window first.** The same key does different things in different windows.
+- **On macOS** the manual swaps two keys: Ctrl becomes **Cmd**, and Alt becomes **Opt**. Shift and the F keys stay the same.
+- **Typing keyboard on?** Then single letters play notes. Add Shift, or click the Channel Rack and turn it off with Ctrl+T (Cmd+T), to reach a tool such as S or C.
+
+### Keys that change with the window
+
+| Windows | macOS | Mixer | Channel Rack | Playlist | Piano roll |
+| --- | --- | --- | --- | --- | --- |
+| S | S | Solo track | | Slip edit tool | Slide note on or off |
+| Alt+M | Opt+M | | Mixer track selectors | Mute selection | Mute selection |
+| Alt+R | Opt+R | Render armed tracks | | | Randomizer |
+| Alt+S | Opt+S | Alt solo | | | Strum |
+| Ctrl+B | Cmd+B | Blend notes | Blend notes | Duplicate to the right | Duplicate to the right |
+| Ctrl+M | Cmd+M | Metronome | Metronome | Metronome | Import MIDI file |
+| Ctrl+P | Cmd+P | Recording count-in | Recording count-in | **Performance Mode** | Recording count-in |
+
+<Warning>
+  With the Playlist in focus, Ctrl+P switches Performance Mode instead of the count-in, and Ctrl+T adds a time marker there and in the Piano roll instead of switching the typing keyboard. Click the Channel Rack first, or use the buttons on the toolbar.
+</Warning>
+
+## Shortcuts by window
+
+### Anywhere
+
+| Windows | macOS | Action | Used in |
+| --- | --- | --- | --- |
+| Space | Space | Play or stop | [Setup](/curriculum/setup-and-workflow) |
+| L | L | Switch Pattern and Song mode | [Setup](/curriculum/setup-and-workflow) |
+| Ctrl+N | Cmd+N | Save new version | [Setup](/curriculum/setup-and-workflow) |
+| Ctrl+S | Cmd+S | Save | [Setup](/curriculum/setup-and-workflow) |
+| Ctrl+R | Cmd+R | Export wave file | [Build](/capstone/step-by-step-production-build) |
+| F4 | F4 | Next empty pattern, and name it | [Groove](/fl-studio/tempo-groove-and-swing) |
+| F5 | F5 | Playlist | All of Part 2 |
+| F6 | F6 | Channel Rack | All of Part 2 |
+| F7 | F7 | Piano roll | All of Part 2 |
+| F9 | F9 | Mixer | All of Part 2 |
+
+### Piano roll focused
+
+| Windows | macOS | Action | Used in |
+| --- | --- | --- | --- |
+| Ctrl+M | Cmd+M | Import MIDI file | [Setup](/curriculum/setup-and-workflow) |
+| Ctrl+B | Cmd+B | Duplicate to the right | [Setup](/curriculum/setup-and-workflow) |
+| Ctrl+Up or Down | Cmd+Up or Down | Move selection one octave | [Setup](/curriculum/setup-and-workflow) |
+| Shift+Up or Down | Shift+Up or Down | Move selection one step | [Setup](/curriculum/setup-and-workflow) |
+| Alt+V | Opt+V | Ghost notes from other channels | [Bass](/fl-studio/shellback-bass-programming) |
+| Alt+T | Opt+T | Add time marker | [Setup](/curriculum/setup-and-workflow) |
+| Alt+Q | Opt+Q | Quantizer, for groove templates | [Groove](/fl-studio/tempo-groove-and-swing) |
+| Alt+R | Opt+R | Randomizer, for velocity | [Groove](/fl-studio/tempo-groove-and-swing) |
+| Alt+S | Opt+S | Strum | [Guitars](/fl-studio/funk-guitars-and-muted-chugs) |
+| Alt+A | Opt+A | Arpeggiator | [Synths](/fl-studio/supersaws-plucks-and-arps) |
+| S | S | Slide on or off for new notes | [Bass](/fl-studio/shellback-bass-programming) |
+
+### Playlist focused
+
+| Windows | macOS | Action | Used in |
+| --- | --- | --- | --- |
+| Alt+T | Opt+T | Add time marker | [Build](/capstone/step-by-step-production-build) |
+| Shift+Up or Down | Shift+Up or Down | Move selected clips up or down a track | [Comping](/fl-studio/vocal-comping-tuning-and-timing) |
+| Shift+F | Shift+F | Show clip fades | [Comping](/fl-studio/vocal-comping-tuning-and-timing) |
+| Alt+double-click a clip | Opt+double-click a clip | Clip Properties | [Stacking](/fl-studio/vocal-stacking-doubles-and-harmonies) |
+| Ctrl+drag on the timeline | Cmd+drag on the timeline | Select a time range to loop | [Checklist](/capstone/reference-mix-checklist) |
+
+### Channel Rack or Mixer focused
+
+| Window | Windows | macOS | Action | Used in |
+| --- | --- | --- | --- | --- |
+| Channel Rack | Alt+M | Opt+M | Show mixer track selectors | [Template](/fl-studio/template-routing-and-busses) |
+| Mixer | F2 | F2 | Rename, color and icon | [Template](/fl-studio/template-routing-and-busses) |
+| Mixer | Ctrl+Shift+click | Cmd+Shift+click | Select several tracks | [Template](/fl-studio/template-routing-and-busses) |
+| Mixer | Shift+Ctrl+L | Shift+Cmd+L | Link selected channels, starting from the selected track | [Template](/fl-studio/template-routing-and-busses) |
+| Mixer | S | S | Solo the selected track | [Checklist](/capstone/reference-mix-checklist) |
+
+## The Mixer template map
+
+Full build: [Template, routing, and busses](/fl-studio/template-routing-and-busses).
+
+| Bus | Insert | Sources on it |
+| --- | --- | --- |
+| DRUM BUS | 1 | 13 KICK, 14 SNARE, 15 CLAP, 16 HATS, 17 CYMBALS, 18 PERC |
+| BASS BUS | 2 | 19 SUB, 20 BASS MID |
+| GTR BUS | 3 | 21 CHUG L, 22 CHUG R, 23 GTR FUNK, 24 GTR LEAD |
+| SYNTH BUS | 4 | 25 SAW, 26 PLUCK, 27 ARP, 28 KEYS |
+| BGV BUS | 5 | 29 DOUBLES, 30 HARM HIGH, 31 HARM LOW, 32 GANG |
+| LEAD BUS | 6 | 33 LEAD VOX, 34 ADLIBS |
+| FX BUS | 7 | 35 RISERS, 36 IMPACTS |
+
+| Send | Insert | Fed by |
+| --- | --- | --- |
+| ROOM | 8 | Single sources, to taste |
+| HALL | 9 | Single sources, to taste |
+| DELAY | 10 | Single sources, to taste |
+| CRUSH | 11 | DRUM BUS |
+| SPARE | 12 | Empty, for a fifth send |
+
+- Sources go **only** to their bus. Busses and sends go to the Master.
+- Extra tracks start at 37, for example SC TRIGGER.
+- Never use **Trim unused tracks** here. It deletes empty inserts and renumbers the rest.
+
+## Plugin chains
+
+Read each chain from the top slot down. Links in the last column lead to the full settings and the reasons.
+
+### Drums and bass
+
+| Where | Chain | Starting point | Lesson |
+| --- | --- | --- | --- |
+| Insert 1, DRUM BUS | Fruity Parametric EQ 2, Fruity Limiter (COMP), Fruity Soft Clipper | Dip 1 to 2 dB near 300 Hz if boxy. 3:1, ATT 20 ms, REL 120 ms, 2 to 3 dB. THRES just touching the loudest snares | [Drums](/fl-studio/punchy-pop-drum-layering) |
+| Insert 11, CRUSH | Fruity Limiter (COMP) | 10:1, ATT 5 ms, REL 60 ms, at least 10 dB of reduction. Send near 80% | [Drums](/fl-studio/punchy-pop-drum-layering) |
+| Insert 14, SNARE | Fruity Limiter (COMP) | 4:1, REL 80 ms, about 4 dB. Sweep ATT from 0 to 30 ms | [Transients](/fl-studio/sidechain-and-transient-shaping) |
+| Insert 20, BASS MID | Fruity Blood Overdrive, Fruity Parametric EQ 2 | Light drive, then a high-pass near 180 Hz | [Bass](/fl-studio/shellback-bass-programming) |
+| Inserts 2 and 4 | Fruity Limiter (COMP), SIDECHAIN set to KICK | 4:1, ATT 1 to 3 ms, CURVE 3. Hidden: 2 to 4 dB, REL 60 to 120 ms. Pump: 6 to 12 dB, REL about 180 ms | [Sidechain](/fl-studio/sidechain-and-transient-shaping) |
+
+For every Fruity Limiter used only as a compressor, set the limiter's CEIL to maximum and its ATT to 0.
+
+**Sidechain in three moves:** select KICK (13), right-click the send switch on the target bus and choose **Sidechain to this track**, then pick KICK in the **SIDECHAIN** selector on the limiter's COMP tab.
+
+### Guitars and synths
+
+| Where | Chain | Starting point | Lesson |
+| --- | --- | --- | --- |
+| Inserts 21 and 22, chugs | Distructor: Blood overdrive, AMP/CAB, High pass 12 | Mix 100% on AMP/CAB, a different cabinet per side, high-pass near 90 Hz. Pan hard left and right | [Guitars](/fl-studio/funk-guitars-and-muted-chugs) |
+| Insert 23, GTR FUNK | Fruity Parametric EQ 2, Fruity Filter | High-pass near 200 Hz. Automate the filter for thin verses | [Guitars](/fl-studio/funk-guitars-and-muted-chugs) |
+| Insert 25, SAW | MiniSynth, then Fruity Parametric EQ 2 | SuperSaw, Poly. High-pass near 250 Hz | [Synths](/fl-studio/supersaws-plucks-and-arps) |
+| Insert 26, PLUCK | MiniSynth, then Fruity Parametric EQ 2 | Saw with a short Filter Envelope. High-pass near 300 Hz | [Synths](/fl-studio/supersaws-plucks-and-arps) |
+| Insert 27, ARP | Fruity Parametric EQ 2 | High-pass near 600 Hz | [Synths](/fl-studio/supersaws-plucks-and-arps) |
+| Insert 35, RISERS | 3x Osc noise, then Fruity Filter | Low Pass. Automate Cutoff Freq and the insert fader | [Transitions](/fl-studio/transitions-risers-and-ear-candy) |
+
+### Vocal and Master
+
+| Where | Chain | Starting point | Lesson |
+| --- | --- | --- | --- |
+| Insert 33, LEAD VOX | 1. Pitcher, only for a live effect | Skip it if you tuned by hand | [Vocal chain](/fl-studio/vocal-chain-and-master-bus-polish) |
+| | 2. Fruity Parametric EQ 2 | High-pass at 80 Hz for low voices, 100 to 120 Hz for high ones | |
+| | 3. Fruity Limiter (COMP) | 4:1, ATT 5 to 10 ms, REL 80 to 150 ms, about 3 dB | |
+| | 4. Fruity Parametric EQ 2 | Cut 200 to 500 Hz if muddy. Add 1 to 2 dB at 2 to 5 kHz, and a small shelf from 10 kHz | |
+| | 5. Maximus | Preset "De-esser Split Band" | |
+| Master | 1. Pressure | Neutral, 2:1, 1 to 2 dB | [Master](/fl-studio/vocal-chain-and-master-bus-polish) |
+| | 2. Fruity Parametric EQ 2 | Moves of 1 dB or less | |
+| | 3. Emphasizer | 1 to 2 dB on peaks. Output gain -1 dB, or -2 dB for a loud master | |
+
+### Sends
+
+| Insert | Plugin | Starting point |
+| --- | --- | --- |
+| 8 ROOM | Fruity Reeverb 2 | DRY 0%, WET 100%. Small SIZE, DEC about 0.6 s, L.CUT about 250 Hz |
+| 9 HALL | Fruity Reeverb 2 | DRY 0%, WET 100%. Large SIZE, DEC about 2.4 s, DELAY about 40 ms, L.CUT about 300 Hz |
+| 10 DELAY | Fruity Delay 3 | Tempo Sync on, Time 4 steps, Feedback about 25%, Output Dry at zero |
+
+## If a plugin is missing
+
+Some of these need a higher [edition](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm) of FL Studio.
+
+| Plugin or feature | First edition with it | Use instead |
+| --- | --- | --- |
+| Pressure | Producer | Fruity Limiter (COMP) at 2:1 |
+| Maximus | Producer | Clip gain on single S sounds |
+| Audio recording, Edison, Pitcher | Producer | Import finished vocal files |
+| NewTone, Gross Beat | Signature | A new take, or a volume automation clip |
+
+Next: [MIDI library index](/reference/midi-library-index).

@@ -1,0 +1,143 @@
+---
+title: "Range escalation and lift"
+description: "Give each section its own vocal range so the chorus lifts, and save the top note for the moment that needs it."
+icon: "trending-up"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Plan a lowest and highest note for every section before you finish the melody.
+- Make a chorus lift by raising its floor, its ceiling, or the average pitch of its notes.
+- Hold back the top note of the song for one late, important moment.
+
+## Core Concept & The "Why"
+
+High notes take effort, and listeners hear the effort as intensity. If your verse already visits the top of the range, your chorus has nowhere to go. So treat pitch like a budget: spend a little in the verse, more in the chorus, and the last of it once.
+
+Martin describes the wider aim in his [Di interview](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/). He likes a song to be "like a journey", with songs that "start out smaller than they end". Range is one of the cheapest ways to do that, because it costs no extra tracks.
+
+### Three ways to lift
+
+| Lever | What you do | How it sounds |
+| --- | --- | --- |
+| Raise the ceiling | The highest note goes up | A clear peak |
+| Raise the floor | The lowest note goes up, so the voice stops dropping back | Constant energy, even without a new top note |
+| Raise the average | More notes sit near the top, and they last longer | The whole section feels higher |
+
+Beginners usually think only of the ceiling. The floor often does more, as both songs below show.
+
+Two commentators back this up. Gary Ewer advises writers to [avoid identical ranges in neighboring sections](https://www.secretsofsongwriting.com/2017/11/16/the-role-of-melodic-range-in-good-songwriting/): move the verse down, the chorus up, or both. Asaf Peres says Martin will [often save the highest note for the second half of a section](https://www.musicbusinessworldwide.com/how-max-martins-songwriting-techniques-are-used-to-write-hit-after-hit-after-hit/).
+
+### Range by section
+
+![Bar chart of vocal range by section. Perfect: verse G3 to A4, chorus D4 to B4, bridge G3 to D5. Payphone: verse A sharp 3 to B4, chorus B3 to C sharp 5. Course melody: verse A3 to E4, pre-chorus D4 to A4, chorus F sharp 4 to B4, last chorus F sharp 4 to D5.](/public/images/songwriting/range-escalation-and-lift.png)
+
+<Note>
+  C4 is middle C. FL Studio labels middle C (MIDI note 60) as [C5](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_scripting_api.htm), so a note called A4 on this page appears as A5 in the Piano roll. The pitch is the same.
+</Note>
+
+## Hit Song Breakdown
+
+The section ranges below come from Hooktheory, where [users transcribe songs by ear](https://www.hooktheory.com/theorytab/view/pink/fuckin-perfect). Treat them as good evidence, not as an official score.
+
+### "Perfect" (P!nk, 2010)
+
+This is the clean title of the single. P!nk, Max Martin and Shellback wrote it, and Martin and Shellback produced it. It is in G major at 92 BPM, on I, V, vi, IV ([credits, key and tempo](https://en.wikipedia.org/wiki/Fuckin%27_Perfect)).
+
+| Section | [Range](https://www.hooktheory.com/theorytab/view/pink/fuckin-perfect) | Span | Compared with the section before |
+| --- | --- | --- | --- |
+| Verse and pre-chorus | G3 to A4 | Major 9th | |
+| Chorus | D4 to B4 | Major 6th | Floor up a 5th, ceiling up one step |
+| Bridge | G3 to D5 | An octave and a 5th | Floor back down, ceiling up a minor 3rd |
+
+The chords are the same in all three sections, so harmony is not providing the lift. Look at the chorus. The top note rises by only a step, but the low notes are gone. The voice stays up.
+
+Then the bridge does the opposite of a chorus. It drops back to the lowest note of the song and also reaches the highest, so the biggest contrast arrives last. The top note was held back until then.
+
+### "Payphone" (Maroon 5 featuring Wiz Khalifa, 2012)
+
+Adam Levine, Wiz Khalifa, Benny Blanco, Ammar Malik, Robopop and Shellback wrote it, and Blanco and Shellback produced it, with additional production by Robopop. Max Martin has no writing credit. He was the album's executive producer and [adjusted the chorus](https://en.wikipedia.org/wiki/Payphone_(song)). The recording is in B major at 110 BPM, and the loop is IV, I, vi, V throughout.
+
+| Section | [Range](https://www.hooktheory.com/theorytab/view/maroon-5/payphone) | Span | Compared with the section before |
+| --- | --- | --- | --- |
+| Verse and pre-chorus | A♯3 to B4 | Minor 9th | |
+| Chorus | B3 to C♯5 | Major 9th | Floor up a semitone, ceiling up one step |
+
+On paper, this chorus barely lifts. The two ranges are almost the same size and nearly overlap. That is a useful warning: **range is only the outline**. What matters is where the notes spend their time, and when the high ones arrive.
+
+Ewer uses "Payphone" as an example of a chorus whose highest notes come [right at, or near, its start](https://www.secretsofsongwriting.com/2017/11/16/the-role-of-melodic-range-in-good-songwriting/). So the lift is one of placement. A listener hears height at the first moment of the section, not on average over it.
+
+<Tip>
+  "So What" is the clearest floor lift in this module. Hooktheory's [verse range](https://www.hooktheory.com/theorytab/view/pink/so-what) is F♯3 to A4, and the chorus is F♯4 to C♯5. The lowest note jumps a full octave.
+</Tip>
+
+## Hands-On Lab
+
+**Goal:** a range plan for your singer, and a 16-bar melody that follows it.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Four sections, four ceilings
+M:4/4
+L:1/8
+Q:1/4=96
+K:D
+"^Verse  D"A,B, DD B,D E2 | "^A"C2 A,2 z4 | "^Bm"A,B, DD B,D E2 | "^G"D2 B,2 z4 |
+"^Pre  D"z2 DE F4 | "^A"z2 EF G4 | "^Bm"z2 FG A4 | "^G"A6 z2 |
+"^Chorus  D"B3A3 F2 | "^A"A4 z2 FA | "^Bm"B3A3 F2 | "^G"G6 z2 |
+"^Last chorus  D"B3A3 F2 | "^A"A4 z2 AB | "^Bm"d6 B2 | "^G"B8 |]`}
+  title="Four sections, four ceilings (original example, D major, 96 BPM)"
+/>
+
+| Section | Range | Average pitch, roughly | Ceiling |
+| --- | --- | --- | --- |
+| Verse, bars 1 to 4 | A3 to E4 | C4 | E4 |
+| Pre-chorus, bars 5 to 8 | D4 to A4 | F♯4 | A4 |
+| Chorus, bars 9 to 12 | F♯4 to B4 | G♯4 | B4 |
+| Last chorus, bars 13 to 16 | F♯4 to D5 | A♯4 | D5 |
+
+The loop is D, A, Bm, G (I, V, vi, IV) every time, so all of the lift comes from the melody.
+
+<Steps>
+  <Step title="Find the singer's real range">
+    Sing or play up and down. Write down the lowest comfortable note, the highest note you can hold for two beats, and the highest note you can hit once. The third is your **top note**. In the example they are A3, B4 and D5.
+  </Step>
+  <Step title="Load the example">
+    Import the [melody MIDI](/public/midi/songwriting/range-escalation-and-lift.mid) and [chord MIDI](/public/midi/songwriting/range-escalation-and-lift-chords.mid) at 96 BPM. Watch the notes climb the screen as it plays.
+  </Step>
+  <Step title="Mark the limits in the Piano roll">
+    Add a time marker at the start of each section with Alt+T, from the [Piano roll menu](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm). Type the section name and its limits, such as "Verse A3-E4".
+  </Step>
+  <Step title="Write inside the fence">
+    Write four bars for each section over the loop. Keep every note inside its limits. If the verse feels cramped, that is the point. Use rhythm to make it interesting.
+  </Step>
+  <Step title="Test each lever">
+    Duplicate the pattern and make three versions of the chorus: one with a higher ceiling only, one with a higher floor only, and one with longer high notes only. Loop verse into chorus for each, and pick the strongest.
+  </Step>
+  <Step title="Spend the top note once">
+    In the last chorus, copy bars 9 to 12 and change only the second half so it reaches your top note. Put it on a stressed syllable with an open vowel, and hold it. See [Vowel openness and singability](/lyrics/vowel-openness-and-singability).
+  </Step>
+  <Step title="Check the plan">
+    Select each section's notes and read off the lowest and highest. Every ceiling should be higher than the one before, and the top note should appear in one section only. Then sing the whole thing twice in a row. If your voice tires, move it all down a step and test again.
+  </Step>
+</Steps>
+
+<Warning>
+  Do not judge range from a synth. A synth plays every note with the same effort, so a melody can look dramatic and be unsingable, or look flat and be thrilling in a real voice.
+</Warning>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Your verse is A3 to B4 and your chorus is A3 to C♯5, and the chorus feels flat. What do you change first?">
+    Raise the floor. The chorus keeps falling back to A3, so it never settles in a higher place. Rewrite the lowest chorus notes so nothing goes below D4 or E4. If you need more, put the C♯5 nearer the start of the chorus.
+  </Accordion>
+  <Accordion title="In the example, which section has the highest floor, and why is that not a fault?">
+    The chorus and last chorus share it, F♯4. Keeping the floor steady between the two lets the new ceiling, D5, stand out as the only change. If both had moved, the top note would feel less special.
+  </Accordion>
+  <Accordion title="Ear training: find the peak">
+    Play a song from this module and hum its highest vocal note. Write down the time it first appears and the section it is in. Do that for three songs. Then check your own demo: does the top note arrive too early, or more often than it needs to?
+  </Accordion>
+</AccordionGroup>

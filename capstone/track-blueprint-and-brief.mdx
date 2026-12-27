@@ -1,0 +1,224 @@
+---
+title: "Track blueprint and brief"
+description: "Plan one original pop-rock track in seven decisions, with a finished example and MIDI you can build from."
+icon: "clipboard-list"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Make seven song decisions in an order where each one narrows the next.
+- Read a finished brief for "Kick the Door Down", the original course track for this capstone.
+- Write a one-page brief for your own track that you can produce without stopping to rewrite.
+
+## Core Concept & The "Why"
+
+A brief is a list of answers. You settle the song on one page, so that in the session you only make sound decisions. If you skip it, you end up rewriting the chorus while you should be choosing a snare.
+
+The order matters. A title has a rhythm, the rhythm suggests a tempo, and the tempo tells you how many bars fit into three minutes. Changing decision 1 later can undo decisions 2 to 7.
+
+| # | Decide | "Kick the Door Down" | Lesson |
+| --- | --- | --- | --- |
+| 1 | **Title** and where it goes | First line of each half of the chorus. Hard attacks on K, D and D, and a wide vowel on "down" | [Title placement](/lyrics/hook-title-placement), [consonants](/lyrics/consonant-percussion) |
+| 2 | **Tempo** and feel | 124 BPM, straight, snare on 2 and 4 | [Tempo and groove](/fl-studio/tempo-groove-and-swing) |
+| 3 | **Key** | C major. The top note, E5, is sung once | [Range](/songwriting/range-escalation-and-lift) |
+| 4 | **Loop** | Verse Am, F, C, G. Chorus F, C, G, Am: the same four chords, started on IV | [Loops and bass](/architecture/diatonic-loops-and-bass-movement) |
+| 5 | **Range plan** | Verse B3 to E4, pre-chorus D4 to B4, chorus G4 to C5, last chorus up to E5 | [Range](/songwriting/range-escalation-and-lift) |
+| 6 | **Section map** | 88 bars in 13 blocks, 2 parts at the start and 12 at the peak | [Energy curve](/fl-studio/energy-curve-and-8-bar-rules) |
+| 7 | **Lyric grid** | Verse lines of 7 syllables, pre-chorus lines of 3, title of 4 | [Syllable symmetry](/songwriting/syllable-symmetry-and-cadence) |
+
+![Two charts on one 88-bar timeline. Top: parts playing in 13 sections, 2, 3, 5, 7, 7, 5, 6, 10, 10, 3, 11, 12 and 10. Bottom: the sung range climbs from B3 to E4 in the verse, to D4 to B4 in the pre-chorus, G4 to C5 in the chorus, and G4 to E5 in the last chorus.](/public/images/capstone/track-blueprint-and-brief.png)
+
+<Note>
+  Martin calls his own methods [a toolbox](https://www.youtube.com/watch?v=ehI0h63qlXk), not a formula. The same goes for this page. If a melody or lyric arrives first, start there and fill in the rest around it. The seven-step order is the course's, not his.
+</Note>
+
+## Hit Song Breakdown
+
+You can write a brief for a finished record too. Here are two from earlier lessons, filled in from the same sources. They describe the result, not how the writers worked.
+
+| Decision | "So What" (P!nk, 2008) | "Payphone" (Maroon 5 featuring Wiz Khalifa, 2012) |
+| --- | --- | --- |
+| Credits | Written by P!nk, Max Martin and Shellback; produced by Martin ([source](https://en.wikipedia.org/wiki/So_What_(Pink_song))) | Written by Adam Levine, Wiz Khalifa, Benny Blanco, Ammar Malik, Robopop and Shellback; produced by Blanco and Shellback, with additional production by Robopop. Martin was executive producer only ([source](https://en.wikipedia.org/wiki/Payphone_(song))) |
+| Title | First in the chorus, and again to open its second half | First line of the chorus |
+| Tempo | 126 BPM | 110 BPM |
+| Key | F♯ minor verse, A major chorus | B major |
+| Loop | One chord, then [I, iii, vi, IV, V](http://songdna.blogspot.com/2009/10/so-what-pink-harmony.html) | [IV, I, vi, V](https://www.hooktheory.com/theorytab/view/maroon-5/payphone) throughout |
+| Range | [F♯3 to A4, then F♯4 to C♯5](https://www.hooktheory.com/theorytab/view/pink/so-what) | [A♯3 to B4, then B3 to C♯5](https://www.hooktheory.com/theorytab/view/maroon-5/payphone) |
+| Sections | Verse 8, "na na" 4, chorus 16 | Chorus 8, verse 8, pre-chorus 8, chorus 16 |
+
+For "So What", the 8 + 4 verse comes from the harmony analysis linked above. We converted the 16-bar chorus from [estimated section times](https://songparts.com/songs/p-nk/so-what), and the "Payphone" bars from the times in a [published analysis](https://recordingartsresearch.wordpress.com/2012/06/12/payphone-maroon-5-wiz-khalifa-a-production-and-compositional-analysis/). Count along and correct them. There is more on them in the [case studies](/architecture/case-studies-shellback-martin-kotecha) and the [energy lesson](/fl-studio/energy-curve-and-8-bar-rules).
+
+Now look for the one row that does most of the work:
+
+- **"So What": loop and range.** Twelve bars on one chord, then a real progression, with the lowest sung note up an octave.
+- **"Payphone": sections.** Loop and range barely change. The first big chorus is twice as long as the sections before it, and the full band arrives with it.
+
+**What to take from it:** a brief needs one loud contrast, not seven. In our example that job goes to range and part count. The chords are shared on purpose.
+
+## Hands-On Lab
+
+**Goal:** a finished one-page brief for your track. Start by hearing the example.
+
+### The example track
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Kick the Door Down, bars 5 to 32 (original course track)
+M:4/4
+L:1/8
+Q:1/4=124
+K:C
+"^Verse  Am"CC DC E2 zD | "^F"C4 z4 | "^C"CC DC E2 zC | "^G"B,4 z4 |
+w: Paint is peel-ing off the frame Same old num-ber, same old name
+"^Am"CC DC E2 zD | "^F"C4 z4 | "^C"CC DC E2 zC | "^G"D4 z4 |
+w: Ev-ery key I tried was wrong Been out knock-ing way too long
+"^Pre  Dm"z2 D3E F2- | "^F"F6 z2 | "^G"z2 E3F G2- | "^G/B"G6 z2 |
+w: Count to ten * Hold your breath *
+"^Dm"z2 F3G A2- | "^F"A6 z2 | "^G"z2 G3A B2- | "^G"B4 z4 |
+w: One more step * Noth-ing left *
+"^Chorus  F"c2 zG A2 c2- | "^C"c4 z4 | "^G"GG AG B2 zA | "^Am"A4 z4 |
+w: Kick the door down * Let the day-light hit the ground
+"^F"c2 zG A2 c2- | "^C"c4 z4 | "^G"GG AG B2 zB | "^Am"c4 z4 |
+w: Kick the door down * Splin-ters fly-ing all a-round
+"^Post (guitar)  F"c2 zG A2 c2 | "^C"c2 zG A2 c2 | "^G"d2 zG B2 d2 | "^Am"c2 zG A4 |]`}
+  title="Kick the Door Down: verse, pre-chorus, chorus and riff (C major, 124 BPM)"
+/>
+
+Four melodies carry the whole song: verse, pre-chorus, chorus and riff. They share material, too:
+
+- The second chorus line is the verse tune moved up a fifth, with a new last note.
+- The riff is the title melody without words. Its cell repeats, moves up, then lands.
+- The bridge is the pre-chorus tune with new words and almost no band.
+
+All files start at bar 1 and use 124 BPM, so they line up:
+
+| File | Contents |
+| --- | --- |
+| [Multitrack](/public/midi/capstone/track-blueprint-and-brief.mid) | All 15 parts on named tracks. Use this one for the [build](/capstone/step-by-step-production-build) |
+| [Chords](/public/midi/capstone/track-blueprint-and-brief-chords.mid) | Bass note and triad in every bar |
+| [Bass](/public/midi/capstone/track-blueprint-and-brief-bass.mid) | Two tracks, SUB and BASS MID |
+| [Drums](/public/midi/capstone/track-blueprint-and-brief-drums.mid) | One General MIDI track: kick 36, snare 38, clap 39, closed hat 42, open hat 46, crash 49 |
+| [Topline](/public/midi/capstone/track-blueprint-and-brief-topline.mid) | Lead vocal guide |
+| [Hook](/public/midi/capstone/track-blueprint-and-brief-hook.mid) | The guitar riff |
+
+### The section map
+
+Parts are counted as in the energy lesson. The voice is one part, however many layers you record. The crash, the open hat and the short snare build are not counted.
+
+| Section | Bars | Starts | Chords | Parts | What changes |
+| --- | --- | --- | --- | --- | --- |
+| Intro | 1 to 4 | 0:00 | F, C, G, Am | 2 | Riff, kick |
+| Verse 1 | 5 to 12 | 0:07 | Am, F, C, G, twice | 3 | Riff out. Voice and muted chug in |
+| Pre-chorus 1 | 13 to 20 | 0:23 | Dm, F, G, G/B, Dm, F, G, G | 5 | + sub, hats. Kick stops for two bars, then two beats of silence |
+| Chorus 1 | 21 to 28 | 0:38 | F, C, G, Am, twice | 7 | + snare, mid bass |
+| Post-chorus 1 | 29 to 32 | 0:54 | F, C, G, Am | 7 | Riff replaces voice |
+| Verse 2 | 33 to 40 | 1:01 | as verse 1 | 5 | Riff, snare and mid bass out. Sub and hats stay |
+| Pre-chorus 2 | 41 to 48 | 1:17 | as pre-chorus 1 | 6 | + pluck |
+| Chorus 2 | 49 to 56 | 1:32 | as chorus 1 | 10 | Snare and mid bass back, + saw, clap |
+| Post-chorus 2 | 57 to 60 | 1:48 | as post-chorus 1 | 10 | Riff replaces voice |
+| Bridge | 61 to 68 | 1:56 | as pre-chorus 1 | 3 | Only pluck, saw, voice |
+| Chorus 3a | 69 to 76 | 2:11 | as chorus 1 | 11 | Everything back, + low harmony |
+| Chorus 3b | 77 to 84 | 2:27 | as chorus 1 | 12 | + riff under the voice, and the top note |
+| Post-chorus 3 | 85 to 88 | 2:42 | F, C, G, **C** | 10 | The loop ends on I for the first time |
+
+In numerals the verse is vi, IV, I, V, the chorus is IV, I, V, vi and the pre-chorus is ii, IV, V, V6, ii, IV, V, V. The pre-chorus never plays C, so home is held back until the chorus.
+
+### The lyric grid
+
+Every matched line has the same count and the same strong syllables (1).
+
+| Section | Syllables and stress | Verse 1 or first pass | Verse 2 or bridge |
+| --- | --- | --- | --- |
+| Verse | 7: 1 0 1 0 1 0 1 | Paint is peeling off the frame | Now I hear you down the hall |
+| | | Same old number, same old name | Boots and laughter shake the wall |
+| | | Every key I tried was wrong | Every lock I ever made |
+| | | Been out knocking way too long | Only taught me how to stay |
+| Pre-chorus, bridge | 3: 1 0 1 | Count to ten | Hear the lock |
+| | | Hold your breath | Hear it crack |
+| | | One more step | Take my hand |
+| | | Nothing left | No way back |
+| Chorus | 4: 1 0 1 1 | Kick the door down | same |
+| | 7: 1 0 1 0 1 0 1 | Let the daylight hit the ground | same |
+| | 4: 1 0 1 1 | Kick the door down | same |
+| | 7: 1 0 1 0 1 0 1 | Splinters flying all around | same |
+
+"Every" is sung as two syllables, EV-ry. A dictionary tool may count three, so check it by singing. Pre-chorus 2 repeats the words of pre-chorus 1. Every line ends on a wide or middle vowel, and "down", "ground" and "around" share one.
+
+### Write your brief
+
+<Steps>
+  <Step title="1. Title">
+    Write ten titles of two to five syllables. Keep the one that has a clear stress pattern, a hard consonant or two, and an open vowel on the syllable you want to hold. Then choose first line, last line or post-chorus.
+
+    **Check:** say it in rhythm over a click. Someone else can clap it back.
+  </Step>
+  <Step title="2. Tempo">
+    Loop a kick and speak the title over it. Move the tempo until it feels natural, then try half time as well. Set the number by hand.
+
+    **Check:** you can say your longest line in one breath at this speed.
+  </Step>
+  <Step title="3. Key">
+    Hum the title until it sits where you sound excited but not strained. That pitch is your chorus ceiling. Pick the key that puts it on a chord note of your chorus.
+
+    To move the example, transpose every pitched part by the same amount and leave the drums alone. If you have a low voice, sing the lead an octave down and leave the key as it is.
+
+    **Check:** you can sing the chorus ceiling ten times in a row.
+  </Step>
+  <Step title="4. Loop">
+    Choose three or four chords from the key and start the chorus on any chord but I. Give the verse the same chords in another order, and leave I out of the pre-chorus.
+
+    **Check:** play verse into chorus with piano only. You can name the bar where the chorus reaches I.
+  </Step>
+  <Step title="5. Range plan">
+    Write the lowest and highest note for each section, and one top note for the last chorus. Note names here use middle C = C4, which FL Studio shows as [C5](/curriculum/setup-and-workflow).
+
+    **Check:** every ceiling is higher than the one before, and the top note appears in one section only.
+  </Step>
+  <Step title="6. Section map">
+    List sections in blocks of 4 or 8 bars, and count the parts in each. Length in seconds is bars × 240 ÷ BPM. For the example, 88 × 240 ÷ 124 = 170 seconds, or 2:50.
+
+    **Check:** the last chorus has the most parts. You can point to at least two places where parts leave.
+  </Step>
+  <Step title="7. Lyric grid">
+    Write counts and stresses first, words second. Match lines in pairs. Put your busiest lines in the verse and your fewest syllables in the pre-chorus or on the title.
+
+    **Check:** speak the matched lines over one clap pattern. If a word sounds wrong, move the line, not the stress.
+  </Step>
+  <Step title="Put it on one page">
+    Copy this into your project notes and fill it in.
+
+    ```text
+    TITLE        ____________   first line / last line / post-chorus / both ends
+    TEMPO        ____ BPM       straight / swung / half time
+    KEY          ____           top note ____ , sung once, on the word ________
+    LOOP         verse ____________  pre ____________  chorus ____________
+    RANGE        verse ____-____     pre ____-____     chorus ____-____
+    SECTIONS     name / bars / parts / what changes
+    LYRIC GRID   verse ____ syllables   pre ____   title ____
+    MAIN LIFT    The chorus lifts because ______________________
+    HELD BACK    New in chorus 2: ________   new in chorus 3: ________
+    ```
+  </Step>
+</Steps>
+
+You are done when every line is filled, and MAIN LIFT has **one** reason in it. Then record a voice memo of the whole song over the chords. If it holds up there, go to the [production build](/capstone/step-by-step-production-build).
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: what is different about the title in chorus 3b?">
+    Load the topline over the chords and listen from bar 69. The title comes four times, in bars 69, 73, 77 and 81. One of them is not like the others.
+
+    **Answer:** the last one. "Down" jumps to E5 instead of C5, and it lasts four beats instead of three. That is the only E5 in the lead. It enters on beat 4, one beat before the C chord it belongs to.
+  </Accordion>
+  <Accordion title="The verse and chorus of the example use the same four chords. What makes the chorus feel like a new section?">
+    Four things: the loop starts on F instead of Am, the lowest sung note rises from B3 to G4, the snare and mid bass enter, and the pre-chorus in between avoids C. If you built only one of these, the join would be weaker, but you could still hear it.
+  </Accordion>
+  <Accordion title="You finish your brief and then find a better title. What do you check again?">
+    The syllable count and stress of the title line, the vowel on its longest note, and the rhythm of anything that copies it. In the example, the kick plays with "kick", "the" and "door", and "down" lands on the snare, so a new title could mean a new drum pattern. Tempo and key usually survive.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Step-by-step production build](/capstone/step-by-step-production-build).

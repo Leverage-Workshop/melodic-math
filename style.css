@@ -1,0 +1,5 @@
+/* The course name is too long for the default text logo, which wraps and clips in the navbar. */
+.nav-logo {
+  font-size: 1.05rem;
+  line-height: 1.3;
+}

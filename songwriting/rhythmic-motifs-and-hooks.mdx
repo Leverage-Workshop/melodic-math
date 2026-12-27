@@ -1,0 +1,137 @@
+---
+title: "Rhythmic motifs and hooks"
+description: "Build an 8-bar hook from one short rhythmic cell by repeating it, varying it, and choosing where in the bar it starts."
+icon: "repeat"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Write a one-bar rhythmic cell that people recognize with the pitches removed.
+- Stretch one cell across eight bars with five simple treatments.
+- Choose whether a phrase starts before, on, or after beat 1, and use that choice to separate sections.
+
+## Core Concept & The "Why"
+
+A **rhythmic cell** is a short pattern of long and short notes, usually one bar or less. Clap it, and a listener should know which song it belongs to. Pitch adds emotion. Rhythm makes it recognizable.
+
+Shellback was a drummer first. He told journalist Jan Gradvall that being a drummer [affects how he writes songs](http://gradvall.se/artiklar.asp?entry_id=1188), and that it helps to play drums, or at least understand them.
+
+One cell does two jobs. Repetition makes it stick, and variation keeps it from wearing out. You need both, in that order.
+
+### Five treatments
+
+![Rhythm chart of the lab melody. Bars 1 to 3 repeat one four-note cell starting on beat 1, bar 4 adds a busier ending, bars 5 and 6 start the same cell on beat 2, bar 7 fills the bar without a rest, and bar 8 ends on a long note.](/public/images/songwriting/rhythmic-motifs-and-hooks.png)
+
+| Treatment | What changes | What stays | Bars |
+| --- | --- | --- | --- |
+| Repeat | Nothing, or only the chord underneath | Rhythm and pitch | 2, 6 |
+| Move up | Pitch | Rhythm | 3 |
+| New tail | The second half of the bar | The first half | 4 |
+| Start late | Position in the bar | Rhythm and pitch | 5 |
+| Cut the rest | The breathing space, so phrases crowd together | The first three note lengths | 7 |
+
+### Where the phrase starts
+
+The same cell feels different when you slide it. Mark the start of every phrase in one of three ways:
+
+| Start | Name | Feel |
+| --- | --- | --- |
+| Before beat 1 | Pickup | Leans forward into the bar |
+| On beat 1 | Downbeat | Direct and firm |
+| After beat 1 | Late start | The track speaks first, then the voice answers |
+
+This is a common repair in the MXM circle. Ilya [describes the check](https://www.musicweek.com/interviews/read/ilya-on-the-genius-ariana-grande-mentorship-and-grammys-hopes-for-hate-that-i-made-you-love-me/095630) like this: "the verse starts on the one", the pre-chorus does too and uses the same notes, so perhaps "we should push it back so it's not on the one". Martin makes the same point about contrast when he suggests a second section [that might not start on the same beat](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/).
+
+## Hit Song Breakdown
+
+### "Moves Like Jagger" (Maroon 5 featuring Christina Aguilera, 2011)
+
+This one is a Shellback song with no Max Martin credit. Adam Levine, Benny Blanco, Ammar Malik and Shellback wrote it, and Shellback and Blanco [produced it](https://en.wikipedia.org/wiki/Moves_like_Jagger). It is in B minor at 128 BPM. Blanco recalls that the rough idea Shellback played him already had [the title phrase](https://grantland.com/hollywood-prospectus/benny-blancos-six-step-plan-for-becoming-superproducer-at-23/) and [the whistle](https://www.musictimes.com/articles/103410/20240514/story-behind-maroon-5s-moves-like-jagger-according-co-writer-producer.htm).
+
+The track uses [only two chords](http://bobbyowsinski.blogspot.com/2011/08/maroon-5-moves-like-jagger-song.html), which are i7 and iv7 in [Hooktheory's transcription](https://www.hooktheory.com/theorytab/view/maroon-5/moves-like-jagger). With harmony that still, the hook has to do the work. Songwriting author Gary Ewer [traces how far one fragment travels](https://www.secretsofsongwriting.com/2011/09/20/moves-like-jagger-developing-melodies-from-a-killer-hook/):
+
+| Place | What happens to the whistle hook |
+| --- | --- |
+| Intro | Stated in full: a jump up a 5th, a drop of a 5th at the end, a syncopated finish, one octave wide |
+| Verse | Least similar. It borrows only two important notes, F♯ and B, for a rest from the hook |
+| End of the verse | Comes back almost note for note, now with words |
+| Chorus opening | The same fragment, but starting from the top note |
+| Chorus ending | An exact repeat |
+
+Mike Senior notes that you are [never more than 15 seconds](https://themixreview.org/reviews/moves-like-jagger/) from a reminder of the chorus. At 128 BPM, 15 seconds is exactly 8 bars. That is a useful target: let your cell return at least once every 8 bars.
+
+### "I Knew You Were Trouble" (Taylor Swift, 2012)
+
+Written by Swift, Max Martin and Shellback, and produced by Martin and Shellback ([credits](https://en.wikipedia.org/wiki/I_Knew_You_Were_Trouble)). [Hooktheory lists](https://www.hooktheory.com/theorytab/view/taylor-swift/i-knew-you-were-trouble) F♯ major at about 154 BPM, with the chorus centered on D♯ minor and felt at half speed, 77 BPM.
+
+Here the cell lives in the drums as well as the voice. Composer Justin Morell [points to the kick](https://www.justinmorell.com/2013/03/09/rhythmic-diminution-in-taylor-swifts-trouble/): a one-bar pattern repeats before the chorus. Then, inside the hook, the same pattern returns with every note half as long, packed into two beats. The musical term is **diminution**. He does not know if it was planned, but the ear hears the link either way.
+
+The vocal hook is even smaller. After the main chorus, the lyric shrinks to two short exclamations and the word "trouble" three times. A [Hit Songs Deconstructed report](https://docslib.org/doc/10448354/i-knew-you-were-trouble-span-class-orangetitle) times this section at half the length of the main chorus and counts "trouble" on its own 24 times across the song. One word, one rhythm, over and over.
+
+<Tip>
+  Listen to both songs with a pencil. At the start of each vocal phrase write P for pickup, 1 for downbeat, or L for late. Then see whether the letters change when the section changes. This is your own reading, so count along and trust your ears.
+</Tip>
+
+## Hands-On Lab
+
+**Goal:** an 8-bar hook made from one cell, plus proof that the rhythm works without pitch.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:One cell, five treatments
+M:4/4
+L:1/16
+Q:1/4=126
+K:Em
+"^1 Cell  Em"E3G3A2 B4 z4 | "^2 Repeat  C"E3G3A2 B4 z4 |
+"^3 Move up  G"G3A3B2 d4 z4 | "^4 New tail  D"E3G3A2 B2A2 F4 |
+"^5 Start late  Em"z4 E3G3A2 B4 | "^6 Repeat  C"z4 E3G3A2 B4 |
+"^7 Cut the rest  G"B3A3G2 B3A3G2 | "^8 Land  Em"A3G3F2 E8 |]`}
+  title="One cell, five treatments (original example, E minor, 126 BPM)"
+/>
+
+The chords are Em, C, G, D, then Em, C, G, Em. That is i, ♭VI, ♭III, ♭VII, then i, ♭VI, ♭III, i. In this course minor-key numerals are measured against the major scale, so C in E minor is ♭VI.
+
+<Steps>
+  <Step title="Load the example">
+    Import the [melody MIDI](/public/midi/songwriting/rhythmic-motifs-and-hooks.mid) and [chord MIDI](/public/midi/songwriting/rhythmic-motifs-and-hooks-chords.mid) at 126 BPM. Loop bars 1 and 2 and clap along until the pattern is automatic: long, long, short, longer, rest.
+  </Step>
+  <Step title="Clap a cell of your own">
+    Loop a kick on every beat. Clap a pattern of 3 to 5 hits, with at least one hit off the beat and at least one full beat of rest. The rest matters. It is where the listener repeats the hook in their head.
+  </Step>
+  <Step title="Program the rhythm on one note">
+    In the [Piano roll](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm), set snap to **1/4 beat**, which the manual lists as 16th notes. Enter your cell on a single pitch. If it is boring on one note, change the rhythm before you touch the pitches.
+  </Step>
+  <Step title="Add pitches from a five-note scale">
+    In E minor, use E, G, A, B and D. Keep the cell within a fifth or so. Press Ctrl+B to duplicate it to the right.
+  </Step>
+  <Step title="Apply the treatments in order">
+    - Bar 3: select the notes and move the phrase up with Shift+Up, then fix any note that leaves the scale.
+    - Bar 4: keep the first half and write a new tail.
+    - Bars 5 and 6: move the whole cell one beat later.
+    - Bar 7: remove the rest and repeat the first three notes.
+    - Bar 8: finish on E and hold it.
+  </Step>
+  <Step title="Try a diminution">
+    Copy your cell to an empty bar, select it, and drag the **Stretch Handle** until it takes half the time. Use it as a drum fill or a synth answer in bar 8.
+  </Step>
+  <Step title="Run the one-note test">
+    Flatten all eight bars onto one pitch and play them for someone who has heard the hook once. If they recognize it, the cell is strong. Undo, and save the version with pitches.
+  </Step>
+</Steps>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Bars 1 and 5 of the example use the same notes and note lengths. Why does bar 5 feel different?">
+    It starts on beat 2, so every note meets a different part of the beat pattern. The last note now lands on beat 4 instead of beat 3, and the rest moves from the end of the bar to the front. Position is part of the rhythm.
+  </Accordion>
+  <Accordion title="A quarter, quarter, eighth, eighth, quarter pattern goes through a diminution. What do you get?">
+    Eighth, eighth, sixteenth, sixteenth, eighth. Every value is halved, so the four-beat pattern now lasts two beats, and you can fit it in twice per bar. The proportions stay the same, which is why it still sounds related.
+  </Accordion>
+  <Accordion title="Your hook repeats perfectly for eight bars and gets dull by bar 5. What is the smallest fix?">
+    Change one thing at bar 5. Slide the start by a beat, or change the tail in bar 4 so bar 5 sounds like a return. Do not write a second cell yet. New material is the largest possible change, so try it last.
+  </Accordion>
+</AccordionGroup>

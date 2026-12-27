@@ -1,0 +1,167 @@
+---
+title: "Tempo, groove, and swing"
+description: "Choose a tempo and a feel, control swing in FL Studio, build your own groove template, and add velocity and timing variation that you can hear."
+icon: "timer"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Choose a tempo by feel, and use half time to make a fast song sound heavy.
+- Apply swing with the Channel Rack or with a groove template, and know how late each note becomes.
+- Turn a stiff loop into a playable groove using note placement, velocity and small timing changes.
+
+## Core Concept & The "Why"
+
+Groove comes from four separate controls. Work through them in this order, because each one depends on the one before.
+
+| Control | Question | FL Studio tool |
+| --- | --- | --- |
+| Tempo and feel | Where does the listener nod? | Tempo display, snare placement |
+| Placement | Which steps have notes, and which stay empty? | Step sequencer, Piano roll |
+| Swing | How late are the in-between 16ths? | Swing knob, Quantizer |
+| Variation | Which hits are soft, and which are slightly early or late? | Velocity, Randomizer |
+
+The songs in this course cover a wide range of tempos: "Blank Space" at 96 BPM, "Raise Your Glass" at 122, "Shake It Off" at 160. Max Martin told [Di Weekend](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/) that there was a period when everything had to be 128 BPM. He also said, "The most crucial thing is always how it feels." So choose the tempo with the vocal, not from a list.
+
+### Half time: same speed, bigger steps
+
+Put the snare on beats 2 and 4 and the song feels as fast as its BPM. Put it only on beat 3 and it feels half as fast, while hats and vocals can still move quickly.
+
+![Two rows of one bar at 170 BPM. Full time has kick on 1, snare on 2, kick on 3 and snare on 4. Half time has kick on 1 and snare on 3, with 2 and 4 empty.](/public/images/fl-studio/tempo-groove-and-swing-half-time.png)
+
+A half-time song can be written at 85 or 170. They sound the same, but the grid changes. FL Studio's swing acts on every second **step**. The steps at 85 are twice as long as the steps at 170, so the same knob swings different notes.
+
+### Swing: how late is late?
+
+Producers often describe swing as a percentage: how much of each pair of 16ths the first note takes. This is a general convention, not a term from the FL Studio manual.
+
+![One beat with four 16th notes in four rows. Straight at 50 percent has even spacing. At 54, 58 and 67 percent, the notes on e and a sit progressively later while the notes on 1 and the and stay in place.](/public/images/fl-studio/tempo-groove-and-swing.png)
+
+| Swing | Late by, at 100 BPM | At 128 BPM | At 170 BPM |
+| --- | --- | --- | --- |
+| 50% (straight) | 0 ms | 0 ms | 0 ms |
+| 54% | 12.5 ms | 9.8 ms | 7.4 ms |
+| 58% | 25 ms | 19.5 ms | 14.7 ms |
+| 67% (triplet) | 50 ms | 39.1 ms | 29.4 ms |
+
+The faster the song, the smaller the delay. A swing that is obvious at 90 BPM can disappear at 160.
+
+Listen to the difference with 8th notes. The first two bars are straight, and the next two play the same riff with a triplet swing.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Straight, then swung
+M:4/4
+L:1/8
+Q:1/4=120
+K:Am
+"^Straight"A,A, CD ED CA, | G,G, B,C D4 |
+"^Triplet swing"(3:2:2A,2A, (3:2:2C2D (3:2:2E2D (3:2:2C2A, | (3:2:2G,2G, (3:2:2B,2C D4 |]`}
+  title="One riff, straight then swung (original, A minor, 120 BPM)"
+/>
+
+To compare the note positions in the Piano roll, download the [riff MIDI](/public/midi/fl-studio/tempo-groove-and-swing.mid) and set the project to 120 BPM.
+
+## Hit Song Breakdown
+
+### "Moves Like Jagger" (Maroon 5 ft. Christina Aguilera, 2011)
+
+Written by Adam Levine, Benny Blanco, Ammar Malik and Shellback, and produced by Shellback and Blanco ([credits](https://en.wikipedia.org/wiki/Moves_like_Jagger)). Max Martin has no credit. It is in B minor at 128 BPM.
+
+The kick plays [four-on-the-floor](https://brettworks.com/2011/12/29/on-the-trickle-down-of-electronic-dance-music-aesthetics-ii-maroon-5s-move-like-jagger/) under an 8-bar loop. That pattern can easily sound mechanical. The [Mix Review analysis](https://themixreview.org/reviews/moves-like-jagger/) explains why this one does not:
+
+| Layer | What the analysis hears | What it does |
+| --- | --- | --- |
+| Bass | Seems to be plain offbeats, but in each bar the first note sits a 16th later against the kick than the other three | One late note per bar breaks the symmetry |
+| Rhythm guitar | A longer, sustained part on each downbeat | Fills the gap that the late bass leaves |
+| Kick roll at 1:29 | Timing and velocity are judged so the groove is not disturbed | A fill that does not pull the tempo |
+
+We found no source that says whether the 16ths are straight or swung. Decide for yourself by counting "1 e & a" with the guitar. What the analysis documents is **placement**: a whole 16th at 128 BPM is 117 ms, far more than any swing setting in the table above.
+
+Blanco told [Sound on Sound](https://www.soundonsound.com/people/benny-blanco?page=2), "We wanted to keep it very simple and not overproduce it."
+
+### "Bad Blood" (Taylor Swift, 2014)
+
+Written by Swift, Max Martin and Shellback, and produced by Martin and Shellback. Shellback's [credits](https://en.wikipedia.org/wiki/Bad_Blood_(Taylor_Swift_song)) include drums, percussion and "sounds (stomps and knees)".
+
+This is half time in practice. For Taylor's Version, [Hooktheory](https://www.hooktheory.com/theorytab/view/taylor-swift/bad-blood-%28taylors-version%29) gives the intro 170 BPM and the other sections 85. The [published sheet music](https://www.musicnotes.com/sheetmusic/taylor-swift/bad-blood/MN0144659) is marked "Moderately fast with a half-time feel".
+
+| Layer | Pulse | Effect |
+| --- | --- | --- |
+| Stomping, hip-hop-influenced drums | Slow, 85 | Weight |
+| Acoustic guitar strums and tambourine in [8th notes](https://en.wikipedia.org/wiki/Bad_Blood_(Taylor_Swift_song)) | Faster | Keeps the song moving |
+
+So ask two questions of any song: where is the backbeat, and what is the fastest steady layer? A slow answer to the first and a fast answer to the second gives you this kind of heavy pop.
+
+<Tip>
+  For a real shuffle, listen to P!nk's "So What", written with Martin and Shellback. Hooktheory notates its verse in [12/8](https://www.hooktheory.com/theorytab/view/pink/so-what), so each beat divides into three. Shellback told [Studio](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) (in Swedish) that they tried tightening her timing on that song, and it only got worse. They have left her phrasing alone since.
+</Tip>
+
+## Hands-On Lab
+
+**Goal:** the same four bars in a straight and a swung version, plus a groove template you can reuse. Allow about 45 minutes.
+
+The loop is original: A minor, 100 BPM, with the chords i, ♭VI, ♭III, ♭VII (Am, F, C, G).
+
+<Steps>
+  <Step title="Load the straight version">
+    Open a project from your [course template](/fl-studio/template-routing-and-busses) and type 100 as the tempo. Import the [straight loop](/public/midi/fl-studio/tempo-groove-and-swing-straight.mid) with **Create one channel per track** on, and **Start new project** and **Set mixer tracks for new channels** off. Select an empty pattern before every import in this lab, because an import overwrites the selected pattern.
+
+    Give each channel a sound and route it: KICK to 13, SNARE to 14, HATS to 16, BASS MID to 20, KEYS to 28. Every note is on the grid at the same velocity. It should sound stiff.
+  </Step>
+  <Step title="Try the Swing knob">
+    Press **F4** to move to the next empty pattern, and enter 16 hi-hat steps in the Channel Rack. Turn up the [Swing knob](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm) at the top of the Channel Rack and listen to every second step move later.
+
+    Each channel also has its own **Swing** amount in its [Miscellaneous settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm), under **Time**. The two multiply. Set the kick's to 0% to keep it straight while the hats swing.
+
+    The manual describes this knob for steps, and does not say which percentage each position equals. For notes in the Piano roll, use the next step instead, because it is exact. Turn the knob back to zero before you go on, so you never swing twice.
+  </Step>
+  <Step title="Make a groove template">
+    Press **F4** again, then import the [groove template MIDI](/public/midi/fl-studio/tempo-groove-and-swing-template.mid) as a new channel. It contains 16th notes with a 58% swing. Open it in the Piano roll and choose **File > Save score as...** from the Piano roll menu. Name it `Swing 58`.
+
+    You now have an .fsc file that the Quantizer can read. Delete that channel and go back to the loop's pattern.
+  </Step>
+  <Step title="Swing the loop">
+    Open the HATS channel in the Piano roll and press **Alt+Q** for the [Quantizer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_qnt.htm). Click **Browse** and load `Swing 58`. Choose **Leave duration**. Turn **Start time** and **Sensitivity** fully right, and leave the **Levels** knobs fully left. Press **Accept**.
+
+    Repeat for KICK, BASS MID and KEYS. The snare hits only beats 2 and 4, so it does not move.
+
+    For less swing, undo and set **Start time** to about half. That should land near 54%.
+  </Step>
+  <Step title="Shape the velocities">
+    In the HATS Piano roll, set the velocities in each beat to about 100, 52, 84 and 60 percent of your loudest hit. Hold **Alt** and turn the mouse wheel over a note to change it.
+
+    Then select all the hats and press **Alt+R** for the [Randomizer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_random.htm). Turn the **Pattern** section off, or it will write new notes. In **Levels**, turn on **Bipolar**, turn off **Reset Before Processing**, and set velocity to about 5%.
+  </Step>
+  <Step title="Move one part, not all of them">
+    Go to the snare's Miscellaneous settings and raise **Shift** very slightly. The knob's full range is one 16th, which is 150 ms at 100 BPM, so a small turn is enough. A late snare feels relaxed. Keep the kick on the grid as the reference.
+  </Step>
+  <Step title="Compare">
+    Import the [finished swung loop](/public/midi/fl-studio/tempo-groove-and-swing-swung.mid) and compare it with yours. It has the 58% swing and shaped velocities, with no random changes and no snare shift.
+  </Step>
+  <Step title="Test half time">
+    Import the [full-time drums](/public/midi/fl-studio/tempo-groove-and-swing-full-time-170.mid) and the [half-time drums](/public/midi/fl-studio/tempo-groove-and-swing-half-time-170.mid) as two patterns, and set the tempo to 170. Nod along and switch between them. The tempo never changes, but your head should slow down by half.
+
+    The [85 BPM version](/public/midi/fl-studio/tempo-groove-and-swing-half-time-85.mid) of the half-time drums sounds identical when you set the project to 85.
+  </Step>
+</Steps>
+
+**You are done when** you can switch between your straight and swung patterns and name, without looking, which one is playing.
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: three hi-hat feels">
+    Set the tempo to 100 and play the [ear-test drums](/public/midi/fl-studio/tempo-groove-and-swing-ear-test.mid). The hats change feel every two bars. Name each feel before you look: straight, medium swing or triplet swing.
+
+    **Answer:** bars 1 and 2 are straight. Bars 3 and 4 are triplet swing, 67%. Bars 5 and 6 are medium swing, 58%. The kick and snare never change. If 58% was hard to hear, solo the hats.
+  </Accordion>
+  <Accordion title="You swing the hats but the groove sounds messy. What probably went wrong?">
+    Another part still plays straight 16ths against them. At 100 BPM and 58% swing, the bass and hats would land 25 ms apart on every "e" and "a". Swing all the parts that play those 16ths by the same amount, or take those notes out of one part.
+  </Accordion>
+  <Accordion title="Your 150 BPM song feels frantic, but the vocal needs that speed. What can you change without touching the tempo?">
+    Try half time: move the snare from beats 2 and 4 to beat 3, and thin out the kick. The vocal rhythm stays exactly the same while the backbeat drops to a felt 75. You can also save this for one section, so the change of feel becomes part of your [energy curve](/fl-studio/energy-curve-and-8-bar-rules).
+  </Accordion>
+</AccordionGroup>

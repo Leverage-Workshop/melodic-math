@@ -1,0 +1,160 @@
+---
+title: "Phonetic rhymes and prosody"
+description: "Rhyme by sound instead of spelling, keep word stress on strong beats, and know when a wrong stress is worth it."
+icon: "ear"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Use five kinds of rhyme, and choose them by the stressed vowel instead of the spelling.
+- Line up stressed syllables with strong beats, and fix a line that fights the melody.
+- Decide whether a wrong stress is a mistake or a choice, using three quick tests.
+
+## Core Concept & The "Why"
+
+Listeners catch a lyric at speed, once, through a mix. Two things help them: **rhyme** tells them where a line ends, and **prosody**, the match between spoken stress and musical stress, tells them what the words are.
+
+### Rhyme starts at the stressed vowel
+
+A rhyme is a repeat of the last stressed vowel, plus as much of what follows as you want. Spelling is irrelevant: *night* and *bite* rhyme, *love* and *move* do not.
+
+| Type | What matches | Pair | Sounds | Feels |
+| --- | --- | --- | --- | --- |
+| Perfect | Vowel and everything after it | night / light | `AY T` / `AY T` | Closed, final |
+| Family (slant) | Vowel, plus a related consonant | time / line | `AY M` / `AY N` | Natural, conversational |
+| Assonance | Vowel only | bed / kept | `EH D` / `EH P T` | Loose, modern |
+| Consonance | End consonant only | back / luck | `AE K` / `AH K` | A hint, not a rhyme |
+| Internal | Any of these, inside the line | *I **left** my jacket on your **bed*** | `EH` / `EH` | Momentum |
+
+The codes come from the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict). Look up both words and compare from the vowel marked `1` to the end.
+
+Family rhymes work because related consonants are hard to tell apart when sung. M and N are both hums. T and D are the same mouth shape with and without voice. So *outside* and *tonight* pass for a rhyme in most mixes, and you get a far bigger pool of words that do not sound like greeting cards.
+
+### Stress belongs on the beat
+
+English words have a fixed stress: JACK-et, to-NIGHT, MES-sage. Short sentences have one too: the words that carry meaning are strong, and the small grammar words (*a, of, the, your*) are weak. In 4/4, beats 1 and 3 are strongest, then 2 and 4, then the off-beats.
+
+![Two settings of the line I left my jacket on your bed. In setting A the weak syllables I, my, et and your fall on beats 1 to 4. In setting B the whole line starts an eighth note before the bar, so left, jack, on and bed fall on beats 1 to 4.](/public/images/lyrics/phonetic-rhymes-and-prosody.png)
+
+Setting A puts every weak syllable on a beat. Setting B has the same words and the same notes, but starts one eighth note before the bar. Nothing was rewritten.
+
+**Try this order when a line fights the beat:**
+
+1. Shift the start by an eighth note.
+2. Add or remove a small word at the front (*and, but, oh, 'cause*).
+3. Swap the word that has the stress in the wrong place.
+4. Change the melody last.
+
+### When a wrong stress is a choice
+
+Pop bends stress all the time. Max Martin has said that when one word makes more sense but the other sounds cool, ["I will always pick the one that sounds appealing to me."](https://variety.com/2019/music/news/max-martin-speaks-interview-telegraph-1203407590/) He was talking about word choice, but the trade is the same: you give up some sense to gain some sound. Before you make it, ask three questions:
+
+| Test | Pass | Fail |
+| --- | --- | --- |
+| Does the forced syllable have a full vowel? | mon-**DAY** ("ay") | cor-**NER** (a neutral "er") |
+| Can people still tell what the word is? | Common word, clear context | Rare word, or it now sounds like another one |
+| Do you do it the same way every time? | It returns in each chorus | It happens once, in verse 2 |
+
+Three passes and it is a hook. Any fail and it is probably an accident.
+
+## Hit Song Breakdown
+
+### "Blank Space": the price of one misplaced beat
+
+Taylor Swift, 2014. [Written by Taylor Swift, Max Martin and Shellback](https://en.wikipedia.org/wiki/Blank_Space), at 96 BPM over F, Dm7, B♭, C (I, vi7, IV, V in F major).
+
+The line "Got a long list of ex-lovers" became famous for being misheard as something about "Starbucks lovers". Linguist Mark Liberman explained why on [Language Log](https://languagelog.ldc.upenn.edu/nll/?p=16169): the setting is unusual because it "puts one of the line's three beats on the weak word 'of'".
+
+| Syllable | In speech | In the song | What the ear does |
+| --- | --- | --- | --- |
+| list | Strong, carries the meaning | Before the beat | Lets it slide by |
+| of | Weak | On a beat | Assumes it must be part of an important word |
+
+Your ear expects a stressed syllable on the beat, so it goes looking for a word that has one.
+
+Was it deliberate? No source we found has the writers saying so. What we can say is what it cost and what it did not: many people missed the words, and the song still spent [seven weeks at number one](https://en.wikipedia.org/wiki/Blank_Space) on the Billboard Hot 100. One bent line inside a clear chorus will not sink a song. Check that yours is not the line that carries the title.
+
+### "Payphone": a title that rhymes on its second half
+
+Maroon 5 featuring Wiz Khalifa, 2012. [Written by Adam Levine, Wiz Khalifa, Ammar Malik, Benny Blanco, Shellback and Robopop](https://en.wikipedia.org/wiki/Payphone_(song)), at 110 BPM. Max Martin is not a credited writer. He was executive producer of the album, and the same page says he adjusted the chorus.
+
+- **Internal family rhyme.** The chorus opens with the title and closes the same line on *home*. The match is "oh" plus a hum: `OW N` against `OW M`. It is a rhyme by sound, not by spelling.
+- **The title carries it.** *Payphone* has its main stress on *pay* and a lighter one on *phone*. That second syllable still has a full, open vowel, so it is strong enough to rhyme on. A title ending in "-er" would not be.
+- **The idea and the sound agree.** The two rhyming words are also the two ends of the phone call.
+
+**Listen for it.** Play the first four chorus lines and write down only the stressed vowel at the end of each half-line. Count how often "oh" or a close neighbor comes back.
+
+## Hands-On Lab
+
+You will hear a line set wrongly and rightly, fix one yourself, then write a rhymed pair and test it.
+
+<SheetMusicPlayer title="Setting A: the line starts on beat 1, stress off the beat (original example)" abc={`X:1
+M:4/4
+L:1/8
+Q:1/4=96
+K:Am
+EG EA Gc BA- | Az7 |
+w: I left my jack-et on your bed *
+EG EA Gc AG- | Gz7 |]
+w: You left a mes-sage that I kept *`} />
+
+<SheetMusicPlayer title="Setting B: the same notes with an eighth-note pickup, stress on the beat" abc={`X:1
+M:4/4
+L:1/8
+Q:1/4=96
+K:Am
+z7E | GE AG cB A2 |
+w: I left my jack-et on your bed
+z7E | GE AG cA G2 |]
+w: You left a mes-sage that I kept`} />
+
+<Steps>
+  <Step title="Load the loop and both settings">
+    Download the [chord loop](/public/midi/lyrics/phonetic-rhymes-and-prosody.mid) (Am, F, C, G, played twice). In A minor that is i, ♭VI, ♭III, ♭VII, with the numerals counted against the major scale. Add [Setting A](/public/midi/lyrics/phonetic-rhymes-and-prosody-stress-off.mid) and [Setting B](/public/midi/lyrics/phonetic-rhymes-and-prosody-stress-on.mid), and set the project to 96 BPM.
+  </Step>
+  <Step title="Sing A, then B">
+    Clap on every beat while you sing. In Setting A you clap on *I, my, -et, your*. In Setting B you clap on *left, jack-, on, bed*. Notice which one you could follow if you did not know the words.
+  </Step>
+  <Step title="Make the fix yourself">
+    Open Setting A in the Piano roll. Select the eight notes of the second line and move them one eighth note (two 16th steps) earlier, by dragging or with [**Shift + Left Arrow**](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm). The first note now sits just before the bar. You have turned A into B.
+  </Step>
+  <Step title="Choose a rhyme vowel, not a rhyme word">
+    Pick one stressed vowel, such as "oh". List ten words that contain it in their stressed syllable, whatever the last letters are. Cross out the obvious ones.
+  </Step>
+  <Step title="Write your pair">
+    Write two lines of eight syllables with this stress pattern, where the last syllable rhymes by family or assonance:
+
+    ```text
+    da  DUM  da  DUM  da  DUM  da  DUM
+    I   LEFT my  JACK et  ON   your BED
+    you LEFT a   MESS age THAT  I   KEPT
+    ```
+
+    For extra pull, put the same vowel somewhere earlier in one of the lines, as *left*, *mess-* and *kept* do here.
+  </Step>
+  <Step title="Test it on someone">
+    Record your lines over the loop using Setting B's rhythm. Play the recording once to someone who has not seen the words and ask them to write down what they heard.
+  </Step>
+</Steps>
+
+<Check>
+**You are done when** your listener writes down at least 14 of your 16 syllables correctly. Look at every miss: it will usually be a weak word on a strong beat, or a rhyme word that was hard to predict.
+</Check>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Your line is &quot;Tonight is over&quot; and the melody starts on beat 1. What goes wrong, and what is the fastest fix?">
+    *Tonight* is to-NIGHT, so the weak syllable gets the strongest beat. Start the line an eighth or a quarter note early so NIGHT lands on beat 1. If the melody cannot move, change the word: *Midnight's over* starts with its stress.
+  </Accordion>
+  <Accordion title="Do &quot;fade&quot; and &quot;rain&quot; rhyme well enough for a chorus?">
+    They share the stressed vowel "ay", so it is assonance: `EY D` against `EY N`. It works if both words are held and the lines match in rhythm, because the vowel fills most of the note. If the words are short, choose a closer family, such as *fade* and *late* (D and T) or *rain* and *name* (N and M).
+  </Accordion>
+  <Accordion title="Ear training: find one bent stress">
+    Pick a chorus you know by heart. Speak the words as normal speech, then sing them, and note any word whose stress moves. Run the three tests on it: full vowel, still understandable, repeated each time. Decide whether you would have kept it.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Hook and title placement](/lyrics/hook-title-placement) decides where your best line goes.

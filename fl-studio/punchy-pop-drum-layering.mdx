@@ -1,0 +1,194 @@
+---
+title: "Punchy pop drum layering"
+description: "Give each kick, snare and clap layer one job, line them up in tune, phase and time, and glue them on a drum bus with stock plugins."
+icon: "drum"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Assign every kick, snare and clap layer one job: sub, body, attack or width.
+- Tune, phase-check and time-align layers so that adding one makes the hit bigger, not thinner.
+- Build layered drums in the Channel Rack and process them on the DRUM BUS with stock plugins.
+
+## Core Concept & The "Why"
+
+One sample rarely does everything. A kick with a deep sub often has a dull front, and a kick with a sharp click often has no weight. Layering joins the parts you want. It fails when two layers do the same job, because they mask or cancel each other.
+
+![Chart of drum layers by job. The kick has a tuned synth sine for sub, a punchy sample for body and a click with no lows for attack. The snare has a main sample for body and a bright one for attack. The clap covers attack and width. A stomp or room hit covers width only.](/public/images/fl-studio/punchy-pop-drum-layering.png)
+
+### The four jobs
+
+| Job | Listen for | Rough range | Keep it |
+| --- | --- | --- | --- |
+| Sub | Weight you feel | 30 to 80 Hz | Mono, tuned, one layer only |
+| Body | The note or knock of the drum | 80 to 250 Hz | Mono, close to the original sample |
+| Attack | Click, crack, stick | 2 to 6 kHz | Short, with the lows cut |
+| Width | Room, claps, air | Above 150 to 300 Hz, on the sides | Quieter than you think |
+
+The ranges are starting points, not rules. Small speakers reproduce little sub, so body and attack are what people hear on a phone.
+
+### Three checks for every new layer
+
+Do them in this order, with both layers at the level you plan to use.
+
+| Check | What goes wrong | Fix in FL Studio |
+| --- | --- | --- |
+| Tuning | The kick's note rubs against the bass | Read the sub layer with [Tuner](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Tuner.htm), then turn the channel's **PITCH** knob |
+| Phase | Two layers push in opposite directions and the low end shrinks | Try **Reverse polarity** in the [Sampler channel settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_sampler.htm) on one layer. Keep the version with more low end |
+| Timing | A blurred front, or a double hit | Trim silence with **SMP START**, or delay a layer with the **Shift** knob in the [Miscellaneous settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm) |
+
+Phase and timing are linked. At 55 Hz (the note A1) one full wave lasts 18 ms, so a layer that is 9 ms late is upside down at that pitch. Up in the click range, the same delay is just a small smear. That is why only **one** layer should own the sub.
+
+<Note>
+  This course calls middle C C4. FL Studio calls the same note C5, so its A2 is our A1. The Hz value is the same either way. See [Setup and workflow](/curriculum/setup-and-workflow).
+</Note>
+
+## Hit Song Breakdown
+
+### "Raise Your Glass" (P!nk, 2010): nine kicks
+
+Written by P!nk, Max Martin and Shellback, and [produced by Martin and Shellback](https://en.wikipedia.org/wiki/Raise_Your_Glass). [G major, 122 BPM](https://www.hooktheory.com/theorytab/view/pink/raise-your-glass). It gets extra space here because the evidence is unusually good: Shellback went through the session [track by track with the Swedish magazine Studio](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) in 2011. The descriptions below are translated from Swedish. The "Job" column is not his: we inferred it from those descriptions.
+
+| Session tracks | What Shellback describes | Job |
+| --- | --- | --- |
+| 2 to 4 | Three dirty live kicks with real room, most of the bass cut | Attack, width |
+| 5 to 8 | Four steady hip-hop kicks with bottom and punch | Sub, body |
+| 9 and 10 | Two longer hip-hop kicks with room, low end trimmed | Tail |
+| 11 | A hard, dirty closed hat on 2 and 4, replacing the snare in the pre-chorus | Backbeat, thin |
+| 12 to 15 | One sampled snare part doubled over four tracks, choruses only | Backbeat, full |
+| 16 and 17 | One clap on 2 and 4, a second clap only on 4, choruses only | Attack, width |
+
+Two things to copy. First, five of the nine kicks had low end **removed**. Second, the kick stack never changes, but the backbeat does: hat in the pre-chorus, then snare and claps in the chorus. So the chorus gains new drum layers, instead of only a louder copy of the old ones.
+
+You do not need nine kicks. The article itself wonders whether listeners could tell seven from nine. Three with clear jobs will teach you the same skill.
+
+### "Shake It Off" (Taylor Swift, 2014): one loop, two spaces
+
+Written by Swift, Martin and Shellback, and produced by Martin and Shellback, at 160 BPM. The opening stomp-and-clap pattern came from Martin and Shellback [banging their feet on a wooden floor](https://en.wikipedia.org/wiki/Shake_It_Off). Shellback is credited with drums, percussion and programming.
+
+Engineer Marc Mozart [took the released mix apart](http://www.mixedbymarcmozart.com/2014/10/15/mixing-low-end-shake/) by cancelling the repeating drum loop against itself. These are his measurements, made from the finished file:
+
+| Mozart's finding | Why it can help |
+| --- | --- |
+| A 4-bar live drum loop repeats through the song | The groove stays constant while the rest changes |
+| The direct kick sits in the center, the room mics only on the sides | Punch and space do not compete |
+| Nothing below 100 Hz on the sides | The low end is mono |
+| No bass in the verses, so the kick owns everything up to 150 Hz | A big kick needs an empty low end |
+| A quiet synth kick joins in the chorus, at 49.5 Hz | The song is in G, and G1 is 49 Hz: a tuned sub layer |
+
+The last row is a sub layer in the wild. Mozart calls it "almost unhearable". He finds it only in the chorus, tuned to the root of the key.
+
+### "So What" (P!nk, 2008): choose the kit first
+
+Written by P!nk, Martin and Shellback, and [produced by Martin](https://en.wikipedia.org/wiki/So_What_(Pink_song)), at 126 BPM. Shellback told [the same magazine](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) that his demo beat was closer to "Seven Nation Army". Martin suggested hip-hop drums instead, and that turned it into a P!nk song. We found no layer list for this one. The lesson is about order: layering improves the right drum choice and cannot rescue the wrong one.
+
+## Hands-On Lab
+
+**Goal:** an 8-bar beat with a three-layer kick, a two-layer snare and a wide clap, at 124 BPM. You will reuse it in the next two lessons.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Verse, then chorus
+M:4/4
+L:1/8
+Q:1/4=124
+%%percmap F bass-drum-1
+%%percmap c acoustic-snare
+%%percmap e hand-clap triangle
+%%percmap g closed-hi-hat x
+%%percmap a open-hi-hat x
+K:C clef=perc
+F2 cF2F c2 | F2 cF2F cF | F2 cF2F c2 | F2 cF2F cF |
+[Fg]g [ceg][Fg] g[Fg] [ceg]a | [Fg]g [ceg][Fg] g[Fg] [ceg][Fa] | [Fg]g [ceg][Fg] g[Fg] [ceg]a | [Fg]g [ceg][Fg] g[Fg] [ceg][Fa] |]`}
+  title="Four bars of verse, four bars of chorus (original pattern, 124 BPM)"
+/>
+
+![Drum routing. The kick layers go to insert 13, the snare layers to 14, claps and stomps to 15 and hats to 16. All four feed insert 1, the DRUM BUS, which goes to the Master. A send from the DRUM BUS feeds insert 11, CRUSH, which is blended in at the Master.](/public/images/fl-studio/punchy-pop-drum-layering-routing.png)
+
+The insert numbers come from the course [routing template](/fl-studio/template-routing-and-busses). All settings are starting points for stock plugins. None of them is a claim about what MXM used.
+
+<Steps>
+  <Step title="Hear the pattern">
+    Set the tempo to 124 BPM. Load [FPC](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FPC.htm) with any kit, and import the [full drum MIDI](/public/midi/fl-studio/punchy-pop-drum-layering.mid) into its Piano roll. If a pad plays the wrong sound, set its **Play Key** to match: kick 36, snare 38, clap 39, closed hat 42, open hat 46. Mute FPC when you know the beat.
+  </Step>
+  <Step title="Pick three kicks">
+    Drop two kick samples on the Channel Rack: one with a solid middle (body) and one with a sharp click (attack). For the sub, add [BassDrum](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/BassDrum.htm) and set the MAIN oscillator's **BASE** near 55 Hz. Turn the CLICK section's **LEVEL** down.
+
+    Listen to each one alone and name its job out loud. If you cannot, choose another sample.
+  </Step>
+  <Step title="Join them with a Layer channel">
+    Add a [Layer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_layer.htm) channel, name it KICK and keep its window open. Deselect all channels, right-click the Channel selector of each kick, then click **Set children** in the Layer window.
+
+    Import the [kick MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-kick.mid) into the **Layer** channel's Piano roll. The notes sit on FL Studio's C5, the default root key, so samples play at their original pitch. Route all three children to insert 13.
+  </Step>
+  <Step title="Remove overlap">
+    Open the click sample's Envelope / Instrument tab. In the [filter section](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_ins.htm) choose **HP** and raise **MOD X** until only the click is left. Do the same to the body sample, gently, until the sub layer owns the bottom.
+
+    If you want a visible curve, give a layer its own insert at the end of the template (37 or higher), route that insert to 13, and use [Fruity Parametric EQ 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Parametric%20EQ%202.htm).
+  </Step>
+  <Step title="Tune, flip, align">
+    1. **Tune.** Solo the sub layer, put Tuner on insert 13 and switch on its **Bass** option. Adjust until it reads A, the key of the next two labs.
+    2. **Flip.** Play sub and body together in mono (turn insert 13's Stereo separation knob fully clockwise). Toggle **Reverse polarity** on the body sample. One position has clearly more low end. Keep it.
+    3. **Align.** Zoom in on each waveform and trim any silence before the hit with **SMP START**.
+  </Step>
+  <Step title="Build the backbeat">
+    Make a second Layer channel, SNARE, from a full snare and a bright one with its lows removed. Send both to insert 14 and import the [snare MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-snare.mid).
+
+    Put a clap on insert 15 with the [clap MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-clap.mid), which plays only in bars 5 to 8. Cut it below about 300 Hz. If it is a stereo sample, turn the insert's Stereo separation knob left to widen it. For a homemade layer, record yourself stomping on a floor and add it here, quietly.
+
+    Copy the hats from the FPC pattern to your own hat channels on insert 16.
+  </Step>
+  <Step title="Glue it on the DRUM BUS">
+    Add these to insert 1, in order. Change one at a time and match the level when you compare.
+
+    | Plugin | Start with | Listen for |
+    | --- | --- | --- |
+    | Fruity Parametric EQ 2 | A wide 1 to 2 dB dip around 300 Hz, only if it sounds boxy | Less cardboard, same weight |
+    | [Fruity Limiter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm), COMP tab | RATIO 3:1, ATT 20 ms, REL 120 ms, THRESH low enough for 2 to 3 dB of reduction | The hits hold together and the front stays sharp |
+    | [Fruity Soft Clipper](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Soft%20Clipper.htm) | THRES just touching the loudest snares | Louder, not fuzzy |
+
+    On the LIMIT tab, set **CEIL** to maximum and **ATT** to 0, so that only the compressor works and no look-ahead delay is added.
+  </Step>
+  <Step title="Fill the CRUSH insert">
+    The template left insert 11 empty, with the send from insert 1 turned fully down. This is parallel compression: a flattened copy of the drums, mixed in under the clean ones.
+
+    1. Load a Fruity Limiter on insert 11. On the LIMIT tab, set **CEIL** to maximum and **ATT** to 0, as before.
+    2. On the COMP tab, set RATIO 10:1, ATT 5 ms and REL 60 ms.
+    3. Select insert 1 and turn its send knob on insert 11 up to about 80%. Pull insert 11's own fader down.
+    4. Lower THRESH until the compressor takes off 10 dB or more. Solo insert 11 for a moment: it should sound squashed, with loud tails.
+    5. Un-solo it. Raise insert 11's fader until you notice more room and body, then pull it back a little.
+
+    Switch insert 11 on and off. The hits should stay equally sharp while the space between them fills up. If the drums get smaller, there is too much.
+
+    When you like it, copy the plugin settings into your course template, with the send turned down again.
+  </Step>
+  <Step title="Check the result">
+    Export 8 bars and play them on a phone. You pass if you can still follow every kick, the chorus sounds bigger with no fader moved, and each layer makes a difference you can name when you mute it. Delete any layer that fails the last test.
+  </Step>
+</Steps>
+
+<Warning>
+  Louder always sounds better for a moment. When you add a layer, turn the Layer channel down until the stack is as loud as the single sample was, and then decide.
+</Warning>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="You add a second deep kick and the low end gets smaller. What happened, and what do you try first?">
+    The two waves partly cancel. Flip the polarity of one layer and compare in mono. If neither position is good, the pitches or lengths differ, so the relationship changes during the hit. High-pass one of them and let the other own the sub.
+
+    **Prove it to yourself:** clone a kick channel, turn on **Reverse polarity** in the clone, and play both at the same level. You should hear silence, or close to it.
+  </Accordion>
+  <Accordion title="Ear training: which backbeat is late?">
+    Import [this 4-bar MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-ear-test.mid) into FPC at 124 BPM. The snare and clap play together on every 2 and 4 except once, where the clap is 35 ms late. Find it before you read on.
+
+    **Answer:** beat 4 of bar 3. It sounds like a double hit, or flam. Producers sometimes do this on purpose, but then it is on every backbeat, not one.
+  </Accordion>
+  <Accordion title="Your chorus drums do not lift, although you turned them up 2 dB. What would you change?">
+    Change the layers. Hold something back in the verse or pre-chorus (the clap, the bright snare, the open hat, the tuned sub) and let it enter on the first chorus downbeat. "Raise Your Glass" keeps its snare and claps for the chorus. "Shake It Off" adds a tuned synth kick there.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Shellback bass programming](/fl-studio/shellback-bass-programming).

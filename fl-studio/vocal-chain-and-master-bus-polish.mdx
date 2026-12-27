@@ -1,0 +1,185 @@
+---
+title: "Vocal chain and master bus polish"
+description: "Build a stock-plugin vocal chain in a sensible order, add space with sends, and finish with a light master chain and a loudness check."
+icon: "sliders-horizontal"
+---
+
+## Learning Objectives
+
+- Build a five-stage lead vocal chain and explain why each stage sits where it does.
+- Add room, hall and delay on sends, and ride them by section.
+- Set a master chain that does 1 to 2 dB of work per stage, then measure loudness and peaks.
+
+## Core Concept & The "Why"
+
+A vocal chain keeps every word audible without making the singer sound processed. Each stage changes what the next one hears, so order matters.
+
+John Hanes works with mixer Serban Ghenea, and is credited on "Blank Space", "Into You", "Payphone" and "Send My Love (To Your New Lover)". In a [long Q&A](https://gearspace.com/threads/interview-with-john-hanes.1362525/) he gave his usual order: "Vocal channels generally get Compressor, then EQ, then De-Esser." Any low-frequency cleanup goes before the compressor. He also said there is no "secret or a special plugin" behind the sound, and that the vocals reach them from many different producers, studios and microphones.
+
+### The stock-plugin version
+
+![Signal path. Insert 33, LEAD VOX, runs through Pitcher if used live, EQ 2 high pass, Limiter COMP tab, EQ 2 tone and Maximus de-esser, then into insert 6, LEAD BUS. Post-fader sends feed ROOM 8, HALL 9 and DELAY 10. The Master holds Pressure, EQ 2 and Emphasizer, each doing small moves.](/public/images/fl-studio/vocal-chain-and-master-bus-polish.png)
+
+This follows that order with FL Studio plugins. The settings are our starting points, not theirs.
+
+| Slot | Plugin | Job | Why here |
+| --- | --- | --- | --- |
+| 1 | [Pitcher](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Pitcher.htm), if you use it live | Pitch | It tracks best on a clean signal |
+| 2 | [Fruity Parametric EQ 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Parametric%20EQ%202.htm) | Remove rumble and thumps | Otherwise a thump makes the compressor duck the voice |
+| 3 | [Fruity Limiter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm), COMP tab | Even out words | Later stages get a steady level |
+| 4 | Fruity Parametric EQ 2 again | Tone and presence | Your boosts are not pushed back down by the compressor |
+| 5 | [Maximus](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Maximus.htm), de-esser preset | Soften S and T | It catches harshness that stages 3 and 4 brought up |
+
+If you tuned the vocal in NewTone, skip slot 1.
+
+<Note>
+  Pitcher, Maximus and Pressure (used later on the Master) need the [Producer Edition or higher](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm). In the Fruity Edition, turn down single S sounds by hand in place of Maximus, and use Fruity Limiter's COMP tab at 2:1 in place of Pressure.
+</Note>
+
+### Inserts or sends?
+
+Pitch, EQ, compression and de-essing change the voice itself, so they go **on** the insert. Reverb and delay add something **beside** the voice, so they go on sends. The dry vocal stays untouched, one reverb can serve many tracks, and you can automate how much space each section gets.
+
+"Raise Your Glass" shows how few effects a big record can need. Shellback lists [four effect sends](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) for the session: two different quarter-note delays, a half-note delay and one reverb.
+
+### Restraint on the master
+
+Hanes gives rough numbers for a mid-tempo song: 1.5 to 2 dB on a compressor, then another 1 to 2 dB of compression and limiting at the end of the chain. If the last stage nears 3 dB, he looks again at the levels inside the mix. They also mix **through** the chain from the beginning, so it never changes the balance at the last minute.
+
+## Hit Song Breakdown
+
+### "Blank Space" (Taylor Swift, 2014)
+
+Written by Swift, Max Martin and Shellback, and produced by Martin and Shellback, in F at [96 BPM](https://en.wikipedia.org/wiki/Blank_Space). Ghenea mixed it, Hanes engineered the mix, and Tom Coyne mastered it.
+
+Swift described the aim to the [Recording Academy](https://www.grammy.com/news/taylor-swift-1989-oral-history/): "It's a very sparse track. We just wanted it to be about the lyric and the vocal." The production makes room, so the vocal chain does not have to fight for it.
+
+| Listen for | What to learn from it |
+| --- | --- |
+| How little plays behind the verse vocal | Muting a part can do more for a vocal than an EQ boost |
+| Where extra voices and echoes appear | Space is an event, not a constant setting |
+| The [brief silence and pen click](https://en.wikipedia.org/wiki/Blank_Space) in the refrain | A gap works only if reverb and delay tails get out of the way |
+
+The vocal plugins on this record are not documented in the sources we checked. Treat any "Blank Space vocal preset" as a guess.
+
+### "Into You" (Ariana Grande, 2016)
+
+Written by Max Martin, Savan Kotecha, Alexander Kronlund, Ilya Salmanzadeh and Grande, and produced by Martin and Ilya. Shellback was not involved. It is in [F♯ minor at 108 BPM](https://en.wikipedia.org/wiki/Into_You_(Ariana_Grande_song)). The credits show how much care went into the voice: Peter Karlsson is listed for [vocal editing alone](https://www.discogs.com/release/8516187-Ariana-Grande-Dangerous-Woman).
+
+An engineer's [review on puremix](https://www.puremix.com/blog/ariana-grande-into-you) follows the vocal through the song:
+
+| Section | What the review hears | How to try it |
+| --- | --- | --- |
+| Verse 1 | The voice starts far back in a very long reverb and moves closer, phrase by phrase | Automate the HALL send down across the verse |
+| Chorus | Wide unison voices with no center focal point, which leaves the middle to the drums | Lift BGV BUS and ease LEAD BUS back |
+| Between phrases | Delay feedback fills the holes | Raise the DELAY send on last words only |
+| Last chorus | Less growth than expected, which the reviewer blames on loud mastering | Leave the limiter some room |
+
+Ilya recalls in a [2026 podcast](https://www.youtube.com/watch?v=E9btaKkPCq4) that he and Martin reopened the track after a few weeks on other songs, while preparing it for Ghenea. With fresh ears they heard what was missing and added sounds, including the glass effects. Time away is a mixing tool too.
+
+## Hands-On Lab
+
+**Goal:** a finished eight-bar chorus mix with a clear vocal, moving space and a measured master.
+
+Use the lead from [the comping lesson](/fl-studio/vocal-comping-tuning-and-timing) and the layers from [the stacking lesson](/fl-studio/vocal-stacking-doubles-and-harmonies). Import the [backing guide](/public/midi/fl-studio/vocal-chain-and-master-bus-polish.mid) at 120 BPM with one channel per track. It adds chords, bass and drums. Load your own drum kit on the drum channel (kick 36, snare 38, closed hat 42). Delete its three vocal guide tracks once your own voice is in place.
+
+<Steps>
+  <Step title="Set levels before plugins">
+    Route the drums, bass and chords to their inserts in the [course template](/fl-studio/template-routing-and-busses). Turn everything down until the Master peaks around -6 dB with no plugins on it.
+
+    Even out the lead with clip gain first. Raise quiet words and lower shouted ones, so the compressor has less to do.
+  </Step>
+  <Step title="Slot 2: clean the lows">
+    On insert 33, **LEAD VOX**, load Fruity Parametric EQ 2. Set one band to High Pass at about 80 Hz for a low voice or 100 to 120 Hz for a high one. Raise it until the voice gets thin, then back off.
+
+    The lowest note of the guide is C♯4, about 277 Hz, or 139 Hz an octave down. The filter should stay well below your lowest note.
+  </Step>
+  <Step title="Slot 3: compress">
+    Load Fruity Limiter. On the **LIMIT** tab turn **CEIL** to maximum so only the compressor works. On the **COMP** tab start here:
+
+    | Control | Start | Listen for |
+    | --- | --- | --- |
+    | RATIO | 4:1 | Words staying level |
+    | ATT | 5 to 10 ms | Too fast dulls consonants, too slow lets them jump out |
+    | REL | 80 to 150 ms | Recovery between words without pumping |
+    | THRESH | Lower until loud words drop about 3 dB | Steady, not flat |
+    | GAIN | Match the bypassed level | An honest comparison |
+
+    For a voice right in your face, Hanes goes as far as 10 dB with a different compressor. Another option is two gentle stages. The "Raise Your Glass" vocal was recorded through two compressors in a row, an 1176 and an LA-2A. For the second stage, try Fruity Compressor with its **Vintage** knee, which the manual says [follows the LA-2A's curve](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Compressor.htm).
+  </Step>
+  <Step title="Slot 4: shape the tone">
+    Load a second EQ. Play the whole mix, not the solo vocal.
+
+    - **Muddy or boxy:** cut 2 to 3 dB somewhere between 200 and 500 Hz.
+    - **Words unclear:** boost 1 to 2 dB between 2 and 5 kHz.
+    - **Dull:** a high shelf of 1 to 3 dB from 10 kHz.
+
+    If you need more than 4 dB anywhere, something in the band is probably masking the voice. Cut that instead.
+  </Step>
+  <Step title="Slot 5: de-ess">
+    Load Maximus and open the preset **De-esser Split Band**. The [manual's tutorial](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/Maximus_Tutorials.htm) explains it: only the MID band compresses, and it covers the sibilance range. Set that band's lower edge near 5 kHz and adjust it to the voice. Raise the PRE gain until S sounds trigger it, and lower POST by the same amount.
+
+    Stop before the singer lisps. Turn down the few worst sounds by hand with clip gain. Hanes combines the two methods for the same reason.
+  </Step>
+  <Step title="Add space on sends">
+    Select insert 33 and click the send switch on each destination. Start the send knobs low.
+
+    | Insert | Plugin | Start |
+    | --- | --- | --- |
+    | 8 ROOM | [Fruity Reeverb 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Reeverb%202.htm) | DRY 0%, WET 100%, small SIZE, DEC under 1 s |
+    | 9 HALL | Fruity Reeverb 2 | DRY 0%, WET 100%, DEC 2 to 3 s, DELAY 30 to 60 ms, L.CUT 200 Hz or more |
+    | 10 DELAY | [Fruity Delay 3](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Delay%203.htm) | Tempo Sync on, Time 4 steps (a quarter note, 500 ms here), output Dry 0, low feedback |
+
+    Set each one so you notice it only when you mute it. The gap before the reverb, set by its DELAY control, keeps consonants clear.
+  </Step>
+  <Step title="Automate the space">
+    Draw three moves: more HALL in the first two bars, less by bar 5, and a DELAY throw on "night" in bar 8. If your song stops dead anywhere, pull the sends down before the stop, or the tails will fill it.
+  </Step>
+  <Step title="Optional: parallel compression">
+    Rename insert 12, **SPARE**, to VOX PAR and send the lead to it. Load a Fruity Limiter with a high ratio and 10 dB or more of reduction. Bring the send up until quiet words come forward, then lower it slightly. Hanes says they do little parallel processing, so skip this if the vocal already holds its place.
+  </Step>
+  <Step title="Build the master chain">
+    1. [Pressure](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Pressure.htm): **Neutral**, **Feedforward**, fully linked **Stereo**, ratio 2:1. Move Attack toward **Overshoot** to keep the snare. Lower Threshold until the loudest hits lose 1 to 2 dB.
+    2. Fruity Parametric EQ 2: wide moves of 1 dB or less. Leave it flat if nothing bothers you.
+    3. [Emphasizer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Emphasizer.htm), last: **Emphasis** at 0, **Level Matching** on. Raise **Input Gain** until gain reduction shows 1 to 2 dB on peaks. Set **Output gain** to -1 dB, then turn Level Matching off.
+
+    Bypass each stage at matched volume. If you cannot hear an improvement, remove it.
+  </Step>
+  <Step title="Measure">
+    Play the whole piece once without stopping, and read **LUFS-Integrated** in Emphasizer. Double-click the meter to reset it before the next pass. Write down the number and the highest peak.
+  </Step>
+  <Step title="Check three ways">
+    Listen very quietly. Hanes does this, and asks whether he can still understand the words. Then listen in mono, then from the next room. Fix what fails, export a WAV, and leave it overnight before the final decision.
+  </Step>
+</Steps>
+
+### Reading the loudness number
+
+| Reference | Integrated loudness |
+| --- | --- |
+| [Spotify playback level](https://support.spotify.com/us/artists/article/loudness-normalization/), normal setting | -14 LUFS |
+| Typical music range in the [FL Studio manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Emphasis.htm) | -12 to -9 LUFS |
+
+Spotify turns louder masters down. It asks for true peaks below -1 dB, or below -2 dB if your master is louder than -14 LUFS. A master at -9 plays 5 dB lower, so any punch you gave up for loudness is lost for good.
+
+Hanes says their mixes reach about -6 LUFS in the loudest part, driven by competition between demos, rough mixes and other hits. He adds that not everyone needs to do this if it hurts the mix. Aim for the best-sounding version, not the biggest number.
+
+<Note>
+  Emphasizer comes with every edition, but its manual page does not mention true-peak limiting. Emphasis, in the All Plugins Edition, has a True Peak option. With Emphasizer alone, use an Output gain of -2 dB on loud masters for extra safety. Sending your mix to a mastering engineer? Export a version without the limiter, peaking a few dB below 0.
+</Note>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="You add presence with EQ, then the S sounds hurt. What do you change?">
+    Do not remove the presence first. Check that the de-esser comes **after** the tone EQ, and set it again, because the boost changed what it receives. Then lower the worst S sounds with clip gain. If it still hurts, reduce the boost.
+  </Accordion>
+  <Accordion title="Ear training: what does the limiter cost?">
+    Export the chorus twice, with 2 dB and with 8 dB of gain reduction in Emphasizer. Lower the louder file until both show the same LUFS. Ask a friend to play them in random order.
+
+    **Listen for:** the snare. In the 8 dB version it should sit further back, and the space between hits should fill up. If the vocal seems to dip with every kick, that is the limiter as well.
+  </Accordion>
+  <Accordion title="Your master measures -8 LUFS. What will Spotify do, and what should you check?">
+    On the normal setting it turns the song down by 6 dB. Check that true peaks stay below -2 dB. Then compare it, at matched volume, with a version around -11 LUFS. If the quieter master hits harder, use that one.
+  </Accordion>
+</AccordionGroup>

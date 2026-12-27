@@ -1,0 +1,193 @@
+---
+title: "Funk guitars and muted chugs"
+description: "Build 16th-note funk strums and palm-muted power-chord chugs, then double them left and right with a stock-plugin amp chain."
+icon: "guitar"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Program a 16th-note funk strum and an eighth-note chug that sound played, not typed.
+- Choose between recording a guitar, chopping samples and programming notes.
+- Build a wide left and right pair from two different takes and shape it with stock plugins.
+
+## Core Concept & The "Why"
+
+A pop-rock rhythm guitar is a percussion part that happens to have pitch. What you leave out matters as much as the chords: muted strokes, short notes and gaps create the groove.
+
+| | Funk strum | Muted chug |
+| --- | --- | --- |
+| Grid | 16ths, hand moving down and up | Eighths, all down |
+| Voicing | 3 notes, middle and high strings | Root, fifth, octave, low strings |
+| Tone | Clean, bright, little low end | Distorted, thick |
+| Groove comes from | Dead strokes between short chords | Open accents between muted notes |
+| Place in the mix | One part, center or off to one side | Two takes, hard left and hard right |
+| Works well under | A melodic verse, a dance beat | A chorus lift, a shouted hook |
+
+![Two rhythm grids. Top: a two-bar 16th-note funk strum with alternating down and up strokes, where each step is a ringing chord, a short hit, a muted x or empty. Bottom: an eighth-note chug, all down strokes, open on beat 1, the and of 2, and beat 4, muted elsewhere, shown as separate left and right takes with small timing differences.](/public/images/fl-studio/funk-guitars-and-muted-chugs.png)
+
+### Three things that make programmed guitar sound fake
+
+1. **All notes of a chord start together.** A pick crosses the strings one at a time. Down strokes hit low strings first, up strokes hit high strings first.
+2. **Mutes are missing.** The quiet "x" strokes tell the ear that a hand is moving.
+3. **The double is a copy.** The same clip on both sides is just one louder guitar in the middle. Width needs two performances that differ.
+
+### Record, chop or program?
+
+| Source | Best for | Watch out for |
+| --- | --- | --- |
+| Record a real guitar | Strums, bends, slides, chugs. Always try this first if you or a friend can play | Audio recording needs the [Producer Edition or higher](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm) |
+| Chop a sampled or recorded loop | A tight, repeated pop riff | Key, tempo and license of the loop |
+| Program notes | Sketches, and hooks that are meant to sound synthetic | Exposed, sustained parts give it away |
+
+FL Studio has an old guitar instrument, FL Slayer, but the manual marks it as [deprecated](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FL%20Slayer.htm). Among current stock instruments, [Plucked!](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Plucked%21.htm) models a plucked string. [FLEX](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FLEX.htm) may offer guitar presets, depending on the packs you have installed.
+
+## Hit Song Breakdown
+
+### "Moves Like Jagger": played, chopped, played again, chopped again
+
+Maroon 5 featuring Christina Aguilera, 2011. Written by Adam Levine, Benny Blanco, Ammar Malik and Shellback; produced by Shellback and Blanco. B minor, 128 BPM ([credits](https://en.wikipedia.org/wiki/Moves_like_Jagger)). Max Martin is not credited.
+
+Guitarist James Valentine gives Shellback most of the credit for the intro guitar. He told [Jude Gold](https://www.judegold.com/gp_valentine.html) that Shellback "played the scratch guitar part, sampled it, and chopped it up." Valentine then replayed it his way, and it was chopped again. So the record is neither a pure performance nor pure programming.
+
+| Detail | Source |
+| --- | --- |
+| The harmony is two minor seventh chords, i7 and iv7 | [Hooktheory](https://www.hooktheory.com/theorytab/view/maroon-5/moves-like-jagger) |
+| The strumming hand keeps a 16th-note motion, with ghost strokes and slides | [TheGuitarLesson](https://www.theguitarlesson.com/guitar-lessons/moves-like-jagger-guitar-lesson-maroon-5/) |
+| The verse guitar opens through a "gradual filter sweep", in Valentine's words | [Jude Gold interview](https://www.judegold.com/gp_valentine.html) |
+| At 0:15 the same part returns low-pass filtered, which adds variety and clears high frequencies for the vocal | [Mike Senior](https://themixreview.org/reviews/moves-like-jagger/) |
+| Rhythm guitar and kick carry the song; the rest of the kit waits for the chorus | [Bobby Owsinski](http://bobbyowsinski.blogspot.com/2011/08/maroon-5-moves-like-jagger-song.html) |
+
+**Copy this:** write one two-chord strum good enough to loop, then get your sections from filtering it and dropping it out.
+
+### "So What": one riff, then plain power chords
+
+P!nk, 2008. Written by P!nk, Max Martin and Shellback; produced by Martin. 126 BPM, with the verse in F♯ minor and the chorus in A major ([credits](https://en.wikipedia.org/wiki/So_What_%28Pink_song%29)). Shellback came up with the [main riff](https://stereogum.com/2221461/the-number-ones-pinks-so-what/columns/the-number-ones) while touring with his band.
+
+| Section | Guitar job | Source |
+| --- | --- | --- |
+| Verse | Riff over one chord for 12 bars | [Song DNA](http://songdna.blogspot.com/2009/10/so-what-pink-harmony.html) |
+| Into the chorus | A rising guitar drone | [Stereogum](https://stereogum.com/2221461/the-number-ones-pinks-so-what/columns/the-number-ones) |
+| Chorus | Power chords on I, iii, vi, IV and V, with a shuffle feel | [Guitar teacher's chart](https://guitarlone.com/2016/04/chords-tutorial-so-what-pink/) |
+| Bridge | One power chord, palm-muted | [Same chart](https://guitarlone.com/2016/04/chords-tutorial-so-what-pink/) |
+
+The chart is one teacher's arrangement, not a session document. Still, the plan is clear: a single-note riff leaves space for the verse, wide chords mark the chorus, and muting shrinks the guitar again for the bridge. That is dynamics without touching a fader.
+
+### A documented double: "Raise Your Glass"
+
+Shellback described the 2010 session, which he and Martin produced for P!nk, track by track in [Studio magazine](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) (in Swedish). Several guitar jobs share its chorus:
+
+- The riff, played low and an octave up.
+- Two crunchy guitars on open chords.
+- **Two rock guitars playing only fifths, panned right and left.**
+- Two acoustic guitars on open chords, also right and left.
+
+Each pair has one job and its own register or tone. He did not stack four copies of one part.
+
+## Hands-On Lab
+
+**Goal:** an 8-bar guitar arrangement at 120 BPM: a funk strum for four bars, then a doubled chug for four bars.
+
+Set the project to 120 BPM by hand. Names below use middle C = C4. FL Studio shows the same key as C5, so E2 appears as **E3** in the Piano roll ([why](/curriculum/setup-and-workflow)).
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Two-chord funk strum
+M:4/4
+L:1/16
+Q:1/4=120
+K:Em
+"^Em7"[DGB]2.[DGB][DGB] z2.[DGB][DGB]2.[DGB]z2 .[DGB].[DGB][DGB]2 | [DGB].[DGB]z[DGB]2.[DGB].[DGB]z [DGB]2.[DGB][DGB] z.[DGB][DGB]2 |
+"^A9"[^CGB]2.[^CGB][^CGB] z2.[^CGB][^CGB]2.[^CGB]z2 .[^CGB].[^CGB][^CGB]2 | [^CGB].[^CGB]z[^CGB]2.[^CGB].[^CGB]z [^CGB]2.[^CGB][^CGB] z.[^CGB][^CGB]2 |]`}
+  title="Funk strum, i7 to IV9 in E minor (original example, 120 BPM). Dots mark muted strokes"
+/>
+
+From Em7 to A9 only one finger moves: D drops a semitone to C♯. The bass or the listener's ear supplies the missing roots. Small movement keeps the hand relaxed and the loop smooth.
+
+<Steps>
+  <Step title="Raise the timing resolution">
+    Strums are only a few milliseconds wide. At the default **Timebase (PPQ)** of 96, one tick lasts about 5 ms at 120 BPM, so small offsets get rounded. In [Project settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/songsettings_settings.htm), set it to 384 before you import anything.
+  </Step>
+  <Step title="Load the flat version">
+    Add **Plucked!** and send it to insert 23, **GTR FUNK**, in the [course template](/fl-studio/template-routing-and-busses). Open the Piano roll, press **Ctrl+M** and import the [funk grid MIDI](/public/midi/fl-studio/funk-guitars-and-muted-chugs-funk-grid.mid). Every chord is on the grid at one velocity. Listen once: it is correct and lifeless.
+
+    In Plucked!, turn **Gate** on so notes stop when they end. Without it, the mutes ring.
+  </Step>
+  <Step title="Shape the velocities">
+    With **Alt** held, turn the mouse wheel over a note to change its velocity. Aim for three levels: about 108 for accents, 92 for normal hits and 45 for mutes. FL Studio may show percent instead; that is roughly 85%, 72% and 35%.
+  </Step>
+  <Step title="Strum it">
+    Select the chords that start on a number or "&". These are down strokes. Open the [Strum tool](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_strum.htm) with **Alt+S**. In the **Start** section, move **Time** slightly positive, so notes sound from low to high, and give **Velocity** a small positive value, so later strings are softer.
+
+    Then select the chords on "e" and "a", the up strokes, and use a small negative **Time**. Stop when you feel the strum but cannot hear separate notes. The [finished version](/public/midi/fl-studio/funk-guitars-and-muted-chugs-funk.mid) uses 7 ms between strings.
+
+    The tool also has **Alternate direction**, but it flips every chord in turn. This pattern has gaps, so choosing strokes by their place on the grid is safer.
+  </Step>
+  <Step title="Thin the funk tone">
+    On insert 23, add [Fruity Parametric EQ 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Parametric%20EQ%202.htm) and set band 1 to a high pass near 200 Hz. For a verse, add [Fruity Filter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Filter.htm) and lower **Cutoff Freq** until the pick noise disappears. Automate it back up later.
+  </Step>
+  <Step title="Load two different chug takes">
+    Clone the guitar channel twice. Send one to insert 21, **CHUG L**, and one to 22, **CHUG R**. Import the [left take](/public/midi/fl-studio/funk-guitars-and-muted-chugs-chug-left.mid) and the [right take](/public/midi/fl-studio/funk-guitars-and-muted-chugs-chug-right.mid). Pan insert 21 fully left and 22 fully right.
+
+    To make your own pair, start from the [chug grid](/public/midi/fl-studio/funk-guitars-and-muted-chugs-chug-grid.mid). Nudge some notes by up to 6 ms, change velocities by about 5, and do it separately for each side.
+  </Step>
+  <Step title="Add the amp">
+    On insert 21, load [Distructor](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Distructor.htm). It is in every edition and holds four modules, running left to right.
+
+    | Slot | Module | Start here | Listen for |
+    | --- | --- | --- | --- |
+    | 1 | Distortion, **Blood overdrive** | Moderate drive | Accents growl, mutes still thump |
+    | 2 | **AMP/CAB** | Any guitar cabinet, **Mix** at 100% | Fizz disappears |
+    | 3 | Filter, **High pass 12** | Cutoff near 90 Hz | Low end stops fighting the bass |
+
+    Copy the chain to insert 22, then pick a different cabinet. Two tones add more width than one. Owners of the Signature Edition or higher can use [Hardcore](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Hardcore.htm), a pedalboard with a cabinet section, instead.
+  </Step>
+  <Step title="Arrange and check in mono">
+    Place the funk strum on bars 1 to 4 and both chugs on bars 5 to 8. Then turn the **Stereo separation** knob on insert 3, **GTR BUS**, fully right to hear mono. The chugs should get narrower, not vanish or turn hollow. Return the knob to the center and save.
+  </Step>
+</Steps>
+
+### The chug part
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Eighth-note chug, accents on 1, 2-and, 4
+M:4/4
+L:1/16
+Q:1/4=120
+K:Em clef=bass
+"^E5"[E,,B,,E,]2.[E,,B,,]2 .[E,,B,,]2[E,,B,,E,]2 .[E,,B,,]2.[E,,B,,]2 [E,,B,,E,]2.[E,,B,,]2 | "^C5"[C,G,C]2.[C,G,]2 .[C,G,]2[C,G,C]2 .[C,G,]2.[C,G,]2 [C,G,C]2.[C,G,]2 |
+"^G5"[G,,D,G,]2.[G,,D,]2 .[G,,D,]2[G,,D,G,]2 .[G,,D,]2.[G,,D,]2 [G,,D,G,]2.[G,,D,]2 | "^D5"[D,A,D]2.[D,A,]2 .[D,A,]2[D,A,D]2 .[D,A,]2.[D,A,]2 [D,A,D]4 |]`}
+  title="Eighth-note chug, i, ♭VI, ♭III, ♭VII in E minor (original example, 120 BPM). Dots mark palm mutes"
+/>
+
+The accents fall on 1, the "and" of 2, and 4. That is 3 + 3 + 2 eighths, so the rhythm pushes even though the hand plays straight eighths. Mutes have only root and fifth, last less than half their eighth note and sit about 45 velocity points below the accents. Numerals here are measured against the major scale.
+
+### If you have a guitar
+
+- **Record it dry.** With Producer Edition or higher, use the [One click recording](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm) button and choose the Playlist audio clip option. Add Distructor afterward, so you can change the amp later. Valentine calls going straight into the board an [old Nile Rodgers funk technique](https://www.judegold.com/gp_valentine.html).
+- **Play the double again.** Do not duplicate the clip. Tune before each take with the stock [Tuner](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Tuner.htm).
+- **Then chop.** Keep the best bar, slice it, and repeat it. Leave small gaps where the hand would mute.
+
+<Tip>
+  Use less gain than you want. Two moderately distorted guitars sound bigger than two very distorted ones, because the attack of each stroke survives.
+</Tip>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: which half was played by a hand?">
+    Load [this 8-bar MIDI](/public/midi/fl-studio/funk-guitars-and-muted-chugs-ear-test.mid) on Plucked!. Bars 1 to 4 and 5 to 8 use the same chords and rhythm. Decide which half sounds more human, and name two reasons.
+
+    **Answer:** bars 1 to 4. The strings are offset by 7 ms in stroke direction, and the muted strokes are much softer. Bars 5 to 8 are fully quantized at one velocity.
+  </Accordion>
+  <Accordion title="You panned two copies of one chug left and right, and it still sounds narrow. Why?">
+    Identical signals on both sides add up to a mono image in the center. Record or program a second take with its own timing and velocity, and use a different cabinet. Then check in mono.
+  </Accordion>
+  <Accordion title="The chorus guitars bury the vocal. What do you try before turning them down?">
+    First, let them play fewer notes: open accents only, no mutes, while the singer is busy. Second, check that nothing sits in the center except vocal, kick, snare and bass. Third, cut the guitars gently between 2 and 4 kHz with a wide EQ band. Lower the bus only after that.
+  </Accordion>
+</AccordionGroup>
+
+**Next:** [Supersaws, plucks, and arps](/fl-studio/supersaws-plucks-and-arps) adds the synth layers around these guitars.

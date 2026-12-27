@@ -3,7 +3,26 @@
     "fl-docs": {
       "type": "stdio",
       "command": "uv",
-      "args": ["run", "--quiet", "--project", "fl-docs", "fl-docs", "serve"]
+      "args": [
+        "run",
+        "--quiet",
+        "--project",
+        "fl-docs",
+        "fl-docs",
+        "serve"
+      ]
+    },
+    "youtube-transcript": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/jkawamoto/mcp-youtube-transcript",
+        "mcp-youtube-transcript"
+      ]
+    },
+    "mintlify": {
+      "url": "https://mcp.mintlify.com",
+      "type": "http"
     }
   }
 }

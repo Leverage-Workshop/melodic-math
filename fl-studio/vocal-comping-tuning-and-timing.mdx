@@ -1,0 +1,192 @@
+---
+title: "Vocal comping, tuning, and timing"
+description: "Record several takes into the Playlist, build one lead vocal from the best lines, then fix only the pitch and timing that distract."
+icon: "scissors"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Loop-record four or more takes into the Playlist on one Mixer insert.
+- Build a comp from one base take and a few patches, with cuts nobody can hear.
+- Correct pitch and timing by ear, and decide what to leave alone.
+
+## Core Concept & The "Why"
+
+A comp (short for composite) is one vocal assembled from several takes. It lets the singer perform without fear, because no single take has to be perfect.
+
+People who work with Max Martin and Shellback describe the habits behind it:
+
+| Habit | Source |
+| --- | --- |
+| The producer runs the session and knows every take | Martin: "I want to know exactly what went on and I need to be able to recall it all" ([2016 interview](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/)) |
+| Comping gets real time | Dr. Luke on Martin: "Max loves comping. He'll do it for hours" ([The New Yorker](https://www.newyorker.com/magazine/2013/10/14/the-doctor-is-in)) |
+| Every take is saved | Their recording engineer Michael Ilbert says the first take may have the magic, so the setup is tested before the singer arrives ([interview, in Swedish](https://www.musikindustrin.se/2017/02/21/grammis-michael-ilbert-under-medieradar-i-berlin/)) |
+
+Ilbert's example is Adele's "Send My Love (To Your New Lover)". He recalls that she sang it in about an hour, backing vocals included, and that some comping followed. A short, prepared session gave them enough to choose from.
+
+### Work in this order
+
+![Grid of four takes and four lines. Take 3 is kept for lines 1, 2 and 4, and take 2 is kept for line 3. A comp row below shows the four chosen pieces joined, with line 3 marked as a patch.](/public/images/fl-studio/vocal-comping-tuning-and-timing.png)
+
+1. **Comp** first. A better take beats any repair.
+2. **Time** second. Moving a clip is quick and does no harm to the sound.
+3. **Tune** last, on the finished comp, so you never correct a line you later drop.
+
+Choose lines in this order too: feeling, then diction, then timing, then pitch. Pitch comes last because it is the easiest to fix.
+
+### Which edition do you need?
+
+| Task | Tool | [Editions that include it](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm) |
+| --- | --- | --- |
+| Record audio | Playlist or Edison | Producer and up |
+| Edit pitch note by note | [NewTone](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Newtone.htm) | Signature Bundle, All Plugins Edition |
+| Correct pitch live | [Pitcher](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Pitcher.htm) | Producer and up |
+| Warp timing inside a phrase | [NewTime](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Newtime.htm) | Producer and up |
+
+Fruity Edition cannot record audio. If you have it, record in another app and drag the files in. It allows eight Audio Clips.
+
+## Hit Song Breakdown
+
+### "Raise Your Glass" (P!nk, 2010)
+
+Written by P!nk, Max Martin and Shellback, and produced by Martin and Shellback, in [G major at 122 BPM](https://www.hooktheory.com/theorytab/view/pink/raise-your-glass). Shellback went through the session track by track with the Swedish magazine [Studio](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/). Three details matter here:
+
+| What he describes | What to take from it |
+| --- | --- |
+| They no longer touch P!nk's own rhythms. They tried tightening them on "So What" and it got worse. | Timing edits can remove the reason you liked the take. |
+| She sings a chorus and it is a keeper at once. Ad-libs also come in one pass. | How much you comp depends on the singer. |
+| In the breakdown she comes in a bar early for the chorus, notices and swears. They kept it. | A mistake with personality can beat a clean line. |
+
+He describes the breakdown as twelve bars plus one more with a snare pickup. The early entry falls in bar twelve. Count it on the record.
+
+### "Shake It Off" (Taylor Swift, 2014)
+
+Written by Swift, Martin and Shellback, produced by Martin and Shellback, in [G at 160 BPM](https://en.wikipedia.org/wiki/Shake_It_Off). Sam Holland recorded in Los Angeles and Michael Ilbert in Stockholm. We could not find a published account of how this vocal was comped or tuned. What follows is about the writing, and what it asks of an editor.
+
+Martin uses the song to explain contrast. After the busy verse, he says, "you need a few longer notes in order to take it all in, otherwise it's simply too much information" ([2016 interview](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/)).
+
+That tells you where to spend your time:
+
+- **Busy verse:** rhythm carries it. Late syllables blur the words, so check timing first.
+- **Long notes before the chorus:** pitch is exposed. Check tuning first.
+
+Tempo matters as well. The same slip is a bigger share of the beat in a fast song:
+
+| Song | BPM | One 16th note | A 30 ms slip is |
+| --- | --- | --- | --- |
+| "Send My Love (To Your New Lover)" | [82](https://en.wikipedia.org/wiki/Send_My_Love_(To_Your_New_Lover)) | 183 ms | 16% of a 16th |
+| "Raise Your Glass" | 122 | 123 ms | 24% |
+| "Shake It Off" | 160 | 94 ms | 32% |
+
+## Hands-On Lab
+
+**Goal:** a comped, lightly corrected lead vocal for an original eight-bar chorus. You will stack and mix it in the next two lessons.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Leave the light on
+M:4/4
+L:1/8
+Q:1/4=120
+K:E
+"E"G3 F G3 E | "B"F2 G F3 D z | "C#m"G3 F G3 E | "A"E2 F E3 C z |
+w: Turn it up and leave the light on, We were nev-er made for qui-et.
+"E"G3 A B3 G | "B"B2 A B3 F z | "A"c4 A4 | "E"G6 z2 |]
+w: Say it once and say it loud-er. Stay all night.`}
+  title="Leave the light on (original example, E major, 120 BPM)"
+/>
+
+<Steps>
+  <Step title="Load the guide">
+    Set the tempo to 120 BPM by hand. Import the [lead guide](/public/midi/fl-studio/vocal-comping-tuning-and-timing.mid) and the [chords](/public/midi/fl-studio/vocal-comping-tuning-and-timing-chords.mid) on two channels. Place both patterns at bar 2 of the Playlist, so bar 1 stays empty.
+
+    The melody runs from C♯4 to C♯5, which FL Studio labels [one octave higher](/curriculum/setup-and-workflow). If it does not suit your voice, select all notes in both files and transpose them by the same amount.
+  </Step>
+  <Step title="Connect the Playlist to the Mixer">
+    Open your [course template](/fl-studio/template-routing-and-busses). Right-click an empty Playlist track header and choose **Track mode > Audio track**, then insert 33, **LEAD VOX**. Recordings now play back through that insert.
+
+    Pick your microphone from the **mono** part of the input menu. Leave the pickup selector on **EXT**, which [records the dry input](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm). Wear headphones, and aim for peaks around -12 dB.
+  </Step>
+  <Step title="Loop-record four to six takes">
+    - Switch to Song mode. Turn on **Loop record** and turn off **Blend recording**, so earlier takes are muted.
+    - Right-click the record button and check that **Audio** is ticked.
+    - Hold Ctrl and drag along the Playlist timeline to select bars 1 to 9. The empty bar gives you time to breathe, and hides any glitch at the loop point.
+    - Record. Each pass becomes a new clip on a sub-track. Stop before your voice tires.
+  </Step>
+  <Step title="Score the takes">
+    Listen to each take once without stopping. Mark every line +, ok or -. Choose the take with the most + marks as your **base**. Patch only its weak lines.
+  </Step>
+  <Step title="Cut and assemble">
+    Use the [Slice tool](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm) (C) and cut in the breaths between lines. Hold Alt to ignore snap. Turn on **Zero-cross** in the audio clip options to avoid clicks.
+
+    Unmute the winners with the Mute tool (T). Select them and use Shift+Up or Shift+Down to move them onto one track named COMP. They keep their place in time.
+  </Step>
+  <Step title="Hide the joins">
+    Press Shift+F to show [fades](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm). Extend neighboring clips until they overlap slightly in the breath, then right-click a fade handle and choose **Create crossfade**. Match levels with the clip gain handle. Keep one breath per join, not two or none.
+  </Step>
+  <Step title="Fix timing by ear">
+    Listen with the chords and a beat, not in solo. Where a line drags, use Slip Edit (S) with Alt held to slide the audio inside its clip.
+
+    Line up the **vowel** with the beat, not the consonant. In "stay", the "st" should come just before the beat. If one word is late inside a good phrase, slice around it or use a warp marker in NewTime.
+  </Step>
+  <Step title="Consolidate">
+    Save a new version first. Right-click the COMP track header and choose **Consolidate this track > From track start**. In the render dialog, leave master effects off. The insert should have no effects yet, because they would be printed into the file.
+
+    FL Studio routes the new clip to the Master. Open its channel settings and set it back to insert 33.
+  </Step>
+  <Step title="Tune only what distracts">
+    <Tabs>
+      <Tab title="NewTone">
+        In the clip's channel settings, right-click the waveform and choose **Edit in pitch corrector**.
+
+        1. Listen through and note the words that bother you.
+        2. Turn on **Snap to scale** with E major selected, and move only those notes.
+        3. Hold Alt while dragging for a partial correction. Often half the distance is enough.
+        4. Leave **Variation** near its starting point. It flattens vibrato and natural drift.
+        5. Send the result to the Playlist, check that it is routed to insert 33, and mute the original.
+      </Tab>
+      <Tab title="Pitcher">
+        Load it in the first slot of insert 33. The manual asks for a clean input ahead of other effects.
+
+        1. Set **Scale** to Major and **Key** to E, or to your transposed key.
+        2. Raise **Min** as far as your voice allows, to ignore rumble.
+        3. Start with a slow **Correction Speed**. Speed it up until you hear steps between notes, then back off.
+        4. For one bad word, automate it on for that word only.
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Check the result">
+    Play the comp and the untouched base take back to back at the same level. The comp should sound like the same person on a better day. Ask someone to point to a cut. If they can, reopen that join.
+  </Step>
+</Steps>
+
+### What to leave imperfect
+
+| Leave it | Fix it |
+| --- | --- |
+| Scoops and slides into a note | A long note that settles flat |
+| A push or drag that repeats every time | One random late word |
+| Vibrato and breath in the tone | Clicks, bumps and doubled breaths |
+| A crack on an emotional word | A crack that hides the word |
+
+<Warning>
+  Do not quantize every syllable. If you plan to stack this vocal, the lead sets the timing for all the layers, so its feel is worth protecting.
+</Warning>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: which line is late?">
+    Import [this test](/public/midi/fl-studio/vocal-comping-tuning-and-timing-ear-test.mid) at 120 BPM with one channel per track. It has the melody and a click. One of the four lines is late. Decide which before you read on, and do not look at the Piano roll.
+
+    **Answer:** line 3, bars 5 and 6. Every note is 70 ms late, a little over half of a 16th note at this tempo. Move the whole line, because its inner rhythm is fine.
+  </Accordion>
+  <Accordion title="Take 2 is in tune but dull. Take 4 is exciting but two notes are flat. Which is your base?">
+    Take 4. Two flat notes take a minute in NewTone. No tool adds excitement. Check take 2 for a patch before you correct anything, since a real note usually sounds better than a moved one.
+  </Accordion>
+  <Accordion title="Your comp sounds like two different singers at one join. What do you check?">
+    First the level, then the distance from the microphone, which changes the bass in the voice. Then check the energy of the lines on both sides. If the tone still jumps, move the cut to the end of the section, or use a line from a neighboring take recorded a minute later.
+  </Accordion>
+</AccordionGroup>

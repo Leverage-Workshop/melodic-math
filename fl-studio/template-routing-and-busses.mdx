@@ -1,0 +1,200 @@
+---
+title: "Template, routing, and busses"
+description: "Build the reusable FL Studio pop-rock template that every later lab in this course uses: 36 named inserts, seven busses and four sends."
+icon: "network"
+---
+
+## Learning Objectives
+
+- Route any sound from the Channel Rack to a Mixer insert, then to a bus, then to the Master.
+- Build the course template with fixed insert numbers, names and colors, and save it so new projects open with it.
+- Read a real 87-track pop-rock session as seven groups, and explain what each group is for.
+
+## Core Concept & The "Why"
+
+A **bus** is a Mixer track that receives other tracks. Send every drum to one bus, and one fader turns the whole kit down, one mute removes it, and one effect treats it as a unit.
+
+FL Studio has a route with one more step than many DAWs. Playlist tracks are [not tied to Mixer tracks](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm). A sound's route is set on its channel, not on the Playlist track where its clip sits.
+
+**Channel Rack** (makes the sound) > **insert** (shapes one sound) > **bus** (shapes a family) > **Master**
+
+![Routing map. Seven gray groups of source inserts feed seven blue busses: drums, bass, guitar, synth, backing vocals, lead and FX. All seven busses feed the orange Master. Four green sends, room, hall, delay and crush, also return to the Master.](/public/images/fl-studio/template-routing-and-busses.png)
+
+### Why use a template at all
+
+John Hanes prepares sessions for mixer Serban Ghenea. In a [Gearspace Q&A](https://gearspace.com/threads/interview-with-john-hanes.1362525/) he gives his order: "drums at the top, percussion, bass, guitars, keys, synths, BGV, Adlibs, Lead Vocals." Everything is labelled and grouped, so the mixer only has to think about "the artistic decisions of mixing". He also splits lead vocals and backing vocals into separate busses if they arrive on one.
+
+The course template follows that order. It is not a copy of an MXM session. Hanes himself makes busses only when a mix needs them, and does not add a drum bus to programmed drums by default. Here the busses exist so that a learner always knows where to look.
+
+### The standard insert map
+
+Later modules and the capstone refer to these numbers. Busses come first, so their numbers never change when you add tracks at the end.
+
+| Insert | Name | What goes there | Sends to | Color |
+| --- | --- | --- | --- | --- |
+| 1 | DRUM BUS | Inserts 13 to 18 | Master | Orange `#e8590c` |
+| 2 | BASS BUS | Inserts 19 and 20 | Master | Purple `#9c36b5` |
+| 3 | GTR BUS | Inserts 21 to 24 | Master | Green `#2f9e44` |
+| 4 | SYNTH BUS | Inserts 25 to 28 | Master | Blue `#1971c2` |
+| 5 | BGV BUS | Inserts 29 to 32 | Master | Pink `#d6336c` |
+| 6 | LEAD BUS | Inserts 33 and 34 | Master | Red `#e03131` |
+| 7 | FX BUS | Inserts 35 and 36 | Master | Gray `#868e96` |
+| 8 | ROOM | Send: short reverb | Master | Teal `#0c8599` |
+| 9 | HALL | Send: long reverb | Master | Teal |
+| 10 | DELAY | Send: delay in time with the song | Master | Teal |
+| 11 | CRUSH | Send: heavily compressed copy of the drums | Master | Teal |
+| 12 | SPARE | Empty | Master | None |
+| 13 | KICK | Every kick layer | 1 | Orange |
+| 14 | SNARE | Every snare layer | 1 | Orange |
+| 15 | CLAP | Claps, snaps, stomps | 1 | Orange |
+| 16 | HATS | Closed and open hats | 1 | Orange |
+| 17 | CYMBALS | Crashes, rides | 1 | Orange |
+| 18 | PERC | Toms, tambourine, shaker | 1 | Orange |
+| 19 | SUB | Low bass layer | 2 | Purple |
+| 20 | BASS MID | Mid or picked bass layer | 2 | Purple |
+| 21 | CHUG L | Left rhythm guitar | 3 | Green |
+| 22 | CHUG R | Right rhythm guitar | 3 | Green |
+| 23 | GTR FUNK | Clean and muted guitar | 3 | Green |
+| 24 | GTR LEAD | Riffs and licks | 3 | Green |
+| 25 | SAW | Supersaws and pads | 4 | Blue |
+| 26 | PLUCK | Plucks | 4 | Blue |
+| 27 | ARP | Arpeggios | 4 | Blue |
+| 28 | KEYS | Piano, organ, other keys | 4 | Blue |
+| 29 | DOUBLES | Lead vocal doubles | 5 | Pink |
+| 30 | HARM HIGH | Harmonies above the lead | 5 | Pink |
+| 31 | HARM LOW | Harmonies below the lead | 5 | Pink |
+| 32 | GANG | Group shouts and chants | 5 | Pink |
+| 33 | LEAD VOX | The lead vocal | 6 | Red |
+| 34 | ADLIBS | Ad-libs | 6 | Red |
+| 35 | RISERS | Risers and sweeps | 7 | Gray |
+| 36 | IMPACTS | Hits, reverses, ear candy | 7 | Gray |
+
+<Warning>
+  Need more tracks? Add them at 37 and up. A track inserted in the middle shifts every number after it. For the same reason, do not use **Trim unused tracks** on this template, because it deletes empty inserts.
+</Warning>
+
+### Bus or send?
+
+| | Bus | Send |
+| --- | --- | --- |
+| Signal | The whole sound passes through | A copy goes out, and the original carries on |
+| Source's Master switch | Off, or you hear it twice | Not affected |
+| Typical job | Balance, mute or glue a family | Share one reverb or delay between many sounds |
+| Effect mix | Any | 100% wet, no dry signal |
+
+## Hit Song Breakdown
+
+### "Raise Your Glass" (P!nk, 2010)
+
+Written by P!nk, Max Martin and Shellback, and produced by Martin and Shellback ([credits](https://en.wikipedia.org/wiki/Raise_Your_Glass)). It is in G major at [122 BPM](https://www.hooktheory.com/theorytab/view/pink/raise-your-glass).
+
+This is a rare case where the session is documented. Shellback walked the Swedish magazine Studio through [all 87 tracks](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) (in Swedish). The track list is his. The sorting into course busses is ours.
+
+| Course bus | Tracks | What he describes |
+| --- | --- | --- |
+| 1 Drums | 31 | Nine kicks, four layers of the same snare, claps, hats, tambourines, crashes |
+| 2 Bass | 3 | Two synth basses and a Rickenbacker, all doubling one line |
+| 3 Guitar | 18 | The riff in two octaves, left and right fifths, acoustic pairs |
+| 4 Synth | 9 | String machines, two synths, an organ, three pianos |
+| 5 Backing vocals | 17 | Doubles, chorus harmonies, and four people shouting the title together |
+| 6 Lead | 4 | Separate leads for verse and chorus, ad-libs, spoken asides |
+| 7 FX | 4 | Three "lasers" and a sampled band hit |
+| Sidechain trigger | 1 | A kick that only drives the ducking on other parts |
+
+Three things to copy:
+
+- **Many tracks, few jobs.** All nine kicks play one part. In our template they would share insert 13.
+- **A short list of sends.** He lists four: two quarter-note delays, a half-note delay and one reverb.
+- **Space comes from what is absent.** The article notes that the first verse is only guitar and kick under the voice, although it uses nine kick layers.
+
+### "Shake It Off" (Taylor Swift, 2014)
+
+Written by Swift, Martin and Shellback, and produced by Martin and Shellback, at [160 BPM](https://en.wikipedia.org/wiki/Shake_It_Off). The credits give Shellback drums, percussion, bass, acoustic guitar, keyboards and backing vocals.
+
+| Element | Source | Course bus |
+| --- | --- | --- |
+| Live drum take, first played as a sketch and kept | [Shellback, Café interview, fan translation](https://www.swedishsongs.de/smf/index.php?topic=2989.0) | 1 |
+| Low "sax" riff, really a [Mellotron](https://www.grammy.com/news/taylor-swift-1989-oral-history/) | Saxophonist Jonas Thander | 4 |
+| Real saxes, trumpet and trombone | [Credits](https://en.wikipedia.org/wiki/Shake_It_Off) | 4, or a new horn track at 37 |
+| Call-and-response and harmony vocals | [Mike Senior, Sound on Sound](https://www.soundonsound.com/people/mix-review-22) | 5 |
+
+Senior also points to the start of verse 2. The drums drop out at 1:06 and return at 1:12. Six seconds at 160 BPM is 16 beats, or four bars. With a drum bus, you can try that same move by muting **one** track. We do not know how it was done in the original session, but this is why a bus makes arranging faster.
+
+## Hands-On Lab
+
+**Goal:** a saved template that passes a meter test. Allow about an hour. You do this once.
+
+<Steps>
+  <Step title="Open a clean project">
+    Choose **File**, then **New from template**, and pick a project from **Minimal**. In the [Mixer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm), check that you have at least 36 inserts. If not, right-click the **+** (Add insert mixer track) and choose **Add multiple...**.
+  </Step>
+  <Step title="Name and color the inserts">
+    Select insert 1 and press **F2** for **Rename, color & icon**. Type the name, click the color square, and enter the HTML color from the table. Turn off **Lock to safe colors** first, or FL Studio may shift the shade. Repeat for all 36.
+  </Step>
+  <Step title="Route the sources to their busses">
+    Hold **Ctrl+Shift** and click the name area of inserts 13 to 18, and also insert 1. Keep holding the keys and right-click insert 1. Choose **Track routing**, then **Route selected to this track only**. "Only" switches off each source's direct path to the Master.
+
+    Repeat for each family: 19 and 20 to 2, 21 to 24 to 3, 25 to 28 to 4, 29 to 32 to 5, 33 and 34 to 6, 35 and 36 to 7.
+  </Step>
+  <Step title="Set up the sends">
+    These are starting points. Adjust them by ear in later modules.
+
+    | Insert | Plugin | Starting settings |
+    | --- | --- | --- |
+    | 8 ROOM | [Fruity Reeverb 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Reeverb%202.htm) | DRY 0%, WET 100%, small SIZE, DEC about 0.6 s, L.CUT about 250 Hz |
+    | 9 HALL | Fruity Reeverb 2 | DRY 0%, WET 100%, large SIZE, DEC about 2.4 s, DELAY about 40 ms, L.CUT about 300 Hz |
+    | 10 DELAY | [Fruity Delay 3](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Delay%203.htm) | Tempo Sync on, Time 4 steps (a quarter note), Feedback Level about 25%, Output Dry at zero |
+    | 11 CRUSH | None yet | Module 5 fills this in. Leave it empty. |
+
+    Now select insert 33 and click the send switch at the bottom of inserts 8, 9 and 10. Turn each new send knob low. Select insert 1, make a send to 11, and turn its knob fully down until Module 5.
+  </Step>
+  <Step title="Tidy the view">
+    Select inserts 1 to 7, right-click, and choose **Dock to**, then **Left**, so the busses stay visible while the rest scrolls. Turn on **View > Routing cables** in the Mixer menu to see your work. Then select each family of sources and use **Create group...** to put separators around it.
+  </Step>
+  <Step title="Prepare the Channel Rack and Playlist">
+    Press **Alt+M** to show the [mixer track selectors](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm) beside the channels. Add FL Keys and drag its selector to 28. In the Playlist, name and color a few tracks in the same order as the busses, so clips and faders share colors.
+  </Step>
+  <Step title="Save it">
+    Choose **File**, then **Save as template**, and call it `Course Pop-Rock`. In the [General settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_general.htm), set it as the **Default template**.
+  </Step>
+  <Step title="Run the roll call">
+    Start a new project from your template and set it to 120 BPM. Drag the [roll-call MIDI](/public/midi/fl-studio/template-routing-and-busses.mid) onto the FL Studio desktop. In the [import dialog](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_midiimport.htm), turn **Start new project** off, **Create one channel per track** on, and **Set mixer tracks for new channels** off. Set **Channel type** to FLEX for placeholder sounds.
+
+    The file has 15 parts, in the same order as inserts 13 to 27. Select all 15 new channels, click insert 13, and press **Shift+Ctrl+L** to link them to separate tracks starting there. If your import lists the parts in another order, drag the selectors to match the map.
+
+    Play the pattern and watch the busses:
+
+    | Bars | Only this bus should move |
+    | --- | --- |
+    | 1 and 2 | 1 DRUM BUS |
+    | 3 and 4 | 2 BASS BUS |
+    | 5 and 6 | 3 GTR BUS |
+    | 7 and 8 | 4 SYNTH BUS |
+    | 9 to 12 | All four |
+  </Step>
+</Steps>
+
+**You are done when** muting inserts 1, 2, 3 and 4 silences the roll call completely. If anything still plays, that source still goes straight to the Master.
+
+<Tip>
+  Load no more sounds into the template than you use in every song. Shellback's own reason for playing most parts himself is that it is [the fastest way](https://www.swedishsongs.de/smf/index.php?topic=2989.0). A template should serve the same aim: less setup between an idea and a sound.
+</Tip>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="You turn the DRUM BUS fader all the way down and still hear the snare. What are the two likely causes?">
+    1. The snare insert still has its Master send switched on, so it reaches the Master by two paths. Select insert 14 and switch off the send on the Master.
+    2. The snare channel is not routed to insert 14 at all. New channels go to the Master by default, shown as `---` in the selector.
+
+    A quiet, distant snare points to a third path: a send from insert 14 to ROOM or HALL does not pass through the bus fader.
+  </Accordion>
+  <Accordion title="Why should the reverb on a send be 100% wet?">
+    The dry sound already reaches the Master through its bus. Any dry signal leaving the send adds a second copy, which raises the level and can blur the sound. With the send fully wet, the send knob controls only the amount of reverb.
+  </Accordion>
+  <Accordion title="Ear training: sort 'Raise Your Glass' into busses">
+    Play verse 1, pre-chorus 1 and chorus 1. For each, write the numbers of the busses you hear. Then compare with Shellback's track list.
+
+    **Answer:** under the voice, verse 1 has only guitar and kick, so busses 1 and 3, plus 6. Doubles on the last word of the verse touch bus 5. The pre-chorus stays lean but adds a hard hi-hat on beats 2 and 4, plus tambourines. The chorus brings in the snare, claps, extra guitars, string machine, pianos and harmonies, so all seven busses are working.
+  </Accordion>
+</AccordionGroup>
