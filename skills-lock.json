@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "skills": {
+    "mintlify": {
+      "source": "mintlify.com",
+      "sourceUrl": "https://mintlify.com/docs",
+      "sourceType": "well-known",
+      "computedHash": "53a37f11b0212430f8e98bd5c2b267502400b323aeb84de18bc7278ee600f0ac",
+      "wellKnownDigest": "sha256:8bbd71773e65895c4ac40a1453f4d38bb89c372fc236cfc6bd339161c988094f"
+    }
+  }
+}

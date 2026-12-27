@@ -1,0 +1,13 @@
+[project]
+name = "max-martin-mintlify-course"
+version = "0.1.0"
+description = "Music theory, Melodic Math lyric analysis, and MIDI helper tooling for The Cheiron & MXM Blueprint course"
+requires-python = ">=3.11"
+dependencies = [
+    "music21>=9.1.0",
+    "mingus>=0.6.1",
+    "mido>=1.3.2",
+    "pretty-midi>=0.2.10",
+    "pronouncing>=0.2.0",
+    "setuptools>=70.0.0",
+]

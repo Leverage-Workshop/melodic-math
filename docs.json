@@ -1,0 +1,121 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "The Shellback & MXM Pop-Rock Blueprint",
+  "colors": {
+    "primary": "#6366F1",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Part 1: Melodic Math & Songwriting",
+        "icon": "music",
+        "groups": [
+          {
+            "group": "Orientation",
+            "expanded": true,
+            "pages": [
+              "index",
+              "curriculum/setup-and-workflow"
+            ]
+          },
+          {
+            "group": "Module 1: Melodic Math Fundamentals",
+            "pages": [
+              "songwriting/melodic-math-rules",
+              "songwriting/syllable-symmetry-and-cadence",
+              "songwriting/rhythmic-motifs-and-hooks",
+              "songwriting/range-escalation-and-lift"
+            ]
+          },
+          {
+            "group": "Module 2: Lyric Craft & Phonetics",
+            "pages": [
+              "lyrics/vowel-openness-and-singability",
+              "lyrics/consonant-percussion",
+              "lyrics/phonetic-rhymes-and-prosody",
+              "lyrics/hook-title-placement"
+            ]
+          },
+          {
+            "group": "Module 3: Harmony & Pop-Rock Architecture",
+            "pages": [
+              "architecture/diatonic-loops-and-bass-movement",
+              "architecture/the-pre-chorus-tension-engine",
+              "architecture/post-chorus-and-drop-hooks",
+              "architecture/case-studies-shellback-martin-kotecha"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Part 2: FL Studio Pop-Rock Labs",
+        "icon": "sliders-horizontal",
+        "groups": [
+          {
+            "group": "Module 4: Session Setup & Arrangement",
+            "pages": [
+              "fl-studio/template-routing-and-busses",
+              "fl-studio/energy-curve-and-8-bar-rules",
+              "fl-studio/tempo-groove-and-swing"
+            ]
+          },
+          {
+            "group": "Module 5: Drums, Bass & Low-End",
+            "pages": [
+              "fl-studio/punchy-pop-drum-layering",
+              "fl-studio/shellback-bass-programming",
+              "fl-studio/sidechain-and-transient-shaping"
+            ]
+          },
+          {
+            "group": "Module 6: Guitars, Synths & Ear Candy",
+            "pages": [
+              "fl-studio/funk-guitars-and-muted-chugs",
+              "fl-studio/supersaws-plucks-and-arps",
+              "fl-studio/transitions-risers-and-ear-candy"
+            ]
+          },
+          {
+            "group": "Module 7: Vocal Production & Mix Polish",
+            "pages": [
+              "fl-studio/vocal-comping-tuning-and-timing",
+              "fl-studio/vocal-stacking-doubles-and-harmonies",
+              "fl-studio/vocal-chain-and-master-bus-polish"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Capstone & Reference",
+        "icon": "disc",
+        "groups": [
+          {
+            "group": "Full Pop-Rock Track Build",
+            "pages": [
+              "capstone/track-blueprint-and-brief",
+              "capstone/step-by-step-production-build",
+              "capstone/reference-mix-checklist"
+            ]
+          },
+          {
+            "group": "Cheat Sheets & MIDI Vault",
+            "pages": [
+              "reference/melodic-math-cheat-sheet",
+              "reference/fl-studio-shortcuts-and-chains",
+              "reference/midi-library-index"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

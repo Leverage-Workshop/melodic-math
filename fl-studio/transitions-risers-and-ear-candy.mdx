@@ -1,0 +1,172 @@
+---
+title: "Transitions, risers, and ear candy"
+description: "Connect sections with fills, risers, reverse sounds and gaps, then add one-off details that keep a loop fresh."
+icon: "sparkles"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Build a four-bar lift into a chorus from a riser, a snare build, a reversed chord and a gap.
+- Draw filter and volume moves with automation clips.
+- Plan one small change every four or eight bars, so a repeated loop keeps the listener's attention.
+
+## Core Concept & The "Why"
+
+A transition tells the listener that something is about to change. **Ear candy** is smaller: a sound that happens once or twice, rewards attention and gets out of the way.
+
+Theorist Asaf Peres, who analyzes current pop, describes [three ways to build toward a peak](https://www.top40theory.com/blog/sonic-functions-the-alternative-to-harmonic-functions-in-modern-music): add elements, remove key elements, and make gradual gestures such as filter sweeps, rising pitch and busier drums. The strongest builds combine them, often at the very end of a section.
+
+| Tool | What it does | Usual length | Easy mistake |
+| --- | --- | --- | --- |
+| Drum fill | Marks the end of a phrase | 1 to 4 beats | Filling every four bars the same way |
+| Riser | Points at a moment | 2 to 8 bars | Louder than the chorus it announces |
+| Snare build | Speeds up the pulse | 1 to 4 bars | No change in velocity |
+| Reverse sound | Pulls into one beat | 1 beat to 1 bar | The end misses the beat |
+| Gap | Makes the next hit feel bigger | 1 beat to 1 bar | A long reverb tail fills it |
+| Impact | Confirms the arrival | 1 hit and its tail | Masks the first word of the hook |
+
+![Timeline of the last four bars before a chorus. A riser climbs through bars 5 to 8, a snare build moves from eighths to 16ths in bars 7 and 8, the kick stops after bar 7, and a reversed chord swells in bar 8. Everything stops for beat 4 except the vocal pickup, then the full band and an impact land on the chorus downbeat.](/public/images/fl-studio/transitions-risers-and-ear-candy.png)
+
+Look at the last beat. The riser, bass and drums stop **before** the chorus. The build creates the expectation, and the gap makes the listener wait for it.
+
+## Hit Song Breakdown
+
+### "I Knew You Were Trouble": drop, rebuild, explode
+
+Taylor Swift, 2012. Written by Swift, Max Martin and Shellback; produced by Martin and Shellback ([credits](https://en.wikipedia.org/wiki/I_Knew_You_Were_Trouble)). About 154 BPM, with a chorus that [feels like 77](https://www.hooktheory.com/theorytab/view/taylor-swift/i-knew-you-were-trouble).
+
+| Moment | Transition tool | Source |
+| --- | --- | --- |
+| About 0:40, first chorus | Drums and bass drop out; guitar and voice remain | [popdrft](https://popdrft.com/en/articles/taylor-swift-i-knew-you-were-trouble-piano-dubstep/) |
+| About 0:52 | Bass and a filtered kick return; a filtered snare plays eighths as the filter opens | [Bonedo remake](https://www.bonedo.de/artikel/produce-alike-20-taylor-swift/) (in German) |
+| End of the build | Everything stops for half a bar, with a sound like a record slowing down | [Bonedo](https://www.bonedo.de/artikel/produce-alike-20-taylor-swift/) |
+| Loud half-time section | Reversed snare reverb leads into beats 2 and 4 | [Bonedo](https://www.bonedo.de/artikel/produce-alike-20-taylor-swift/) |
+| About 1:52, second chorus | Full force at once, with no pullback | [popdrft](https://popdrft.com/en/articles/taylor-swift-i-knew-you-were-trouble-piano-dubstep/) |
+
+Bonedo's points come from a producer rebuilding the song by ear, not from the session files. At 154 BPM, half a bar lasts about 0.8 seconds.
+
+The last row matters most. The long build is used once. The second time, the listener expects it, so skipping it is the surprise. For the song's form, see [Post-chorus and drop hooks](/architecture/post-chorus-and-drop-hooks).
+
+### "Shake It Off": something changes every four bars
+
+Swift, 2014. Written by Swift, Martin and Shellback; produced by Martin and Shellback. 160 BPM, on one ii–IV–I loop in G ([credits](https://en.wikipedia.org/wiki/Shake_It_Off)). With the harmony fixed, the arrangement has to supply the news.
+
+Mix engineer and author Mike Senior compares the [two verses](https://themixreview.org/reviews/shake-it-off/). Verse 1 stays nearly still for about 25 seconds. Verse 2 has "some arrangement change every six to seven seconds". At 160 BPM, four bars last six seconds.
+
+| Time | Change | Type |
+| --- | --- | --- |
+| 0:19 | A giggle | One-off detail |
+| 1:06 | Drums drop out as verse 2 starts | Removal |
+| 1:12 | Drums return | Addition |
+| 1:19 | Backing vocals answer the lead | Addition |
+| 1:27 | A harmony joins | Addition |
+| 1:39 | Stark drop, two bars before the chorus | Removal |
+| 2:42 | About [one second of silence](https://www.songfacts.com/facts/taylor-swift/shake-it-off) before the last chorus | Gap |
+
+All times but the last are Senior's. He also notes fragments of a horn countermelody in chorus 2 and higher horns in the final chorus.
+
+One more fact worth copying: the stomps came from people [banging their feet on a wooden floor](https://people.com/taylor-swift-shake-it-off-10-years-anniversary-book-excerpt-exclusive-8696617). A phone recording of something in your room can be better ear candy than another sample pack.
+
+## Hands-On Lab
+
+**Goal:** an 8-bar pre-chorus that lifts into a chorus, plus a change list for your loop.
+
+A minor, 124 BPM. Set the tempo by hand. The chords are Am, C, F, G, or i, ♭III, ♭VI, ♭VII measured against the major scale.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:One loop, two different endings
+M:4/4
+L:1/16
+Q:1/4=124
+K:Am
+"^Am"A2c2 e4 d2c2 A4 | "^C"A2c2 e4 d2c2 G4 |
+"^F"A2c2 e4 d2c2 A4 | "^G"G4 A4 z4 ega2 |
+"^Am"A2c2 e4 d2c2 A4 | "^C"A2c2 e4 d2c2 G4 |
+"^F"A2c2 e4 d2c2 A4 | "^G"G4 A4 B4 z4 |]`}
+  title="One loop, two different endings (original example, A minor, 124 BPM)"
+/>
+
+Bars 1 to 3 and 5 to 7 are identical. Bar 4 ends with a quick run upward, which is ear candy. Bar 8 climbs G, A, B and stops, which is a transition.
+
+<Steps>
+  <Step title="Load the parts">
+    Import the [chords](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/transitions-risers-and-ear-candy-chords.mid), the [lead](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/transitions-risers-and-ear-candy.mid) and the [drums](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/transitions-risers-and-ear-candy-drums.mid) into three channels. The drum file is ten bars long: eight of pre-chorus, then two of chorus. It uses General MIDI drum notes. If your kit plays the wrong sounds, move each row to the key that fits.
+
+    Place the clips at bar 1 of the Playlist and loop the last six bars.
+  </Step>
+  <Step title="Study the drums">
+    Open the drum clip in the Piano roll and find three things:
+
+    - Bar 4: the kick leaves beat 4, and two extra snare 16ths finish the phrase.
+    - Bars 7 and 8: snare eighths become 16ths, and each group is louder than the last.
+    - Bar 8, beat 4: nothing.
+  </Step>
+  <Step title="Make a noise riser">
+    Add a [3x Osc](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/3x%20Osc.htm), set all three oscillator shapes to **noise**, and send it to insert 35, **RISERS**, in the [course template](/fl-studio/template-routing-and-busses). Draw one note from the start of bar 5 to beat 4 of bar 8.
+
+    On insert 35, load [Fruity Filter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Filter.htm), and turn **Low Pass** up so only a dull rumble is left when **Cutoff Freq** is low.
+  </Step>
+  <Step title="Automate the sweep">
+    Select bars 5 to 8 in the Playlist timeline, so the clip gets that length. Right-click **Cutoff Freq** and choose **Create automation clip**. In the [automation clip](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm):
+
+    1. Drag the first point low and the last point high.
+    2. Right-click at bar 8, beat 4 to add a point there, and set it to the top.
+    3. Drag the tension handle between points so the curve rises slowly, then fast.
+
+    Do the same for the volume fader of insert 35, from silence to a level still below the snare.
+  </Step>
+  <Step title="Reverse a chord into the gap">
+    1. Make a new pattern with only the last G chord, one beat long, and give it a long reverb with [Fruity Reeverb 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Reeverb%202.htm) on its insert.
+    2. In the pattern's menu, choose [Render as audio clip](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm). Keep insert effects on and set **Tail** to **Leave remainder**.
+    3. Put the audio in the Playlist and send it to insert 36, **IMPACTS**. Hold **Alt** and double-click it to open [Clip Properties](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm), then turn on **Reverse**.
+    4. Trim the start and slide the clip until its loudest point ends exactly at bar 8, beat 4.
+
+    The same steps turn a crash into a reverse cymbal, or a vocal word into a ghostly pickup.
+  </Step>
+  <Step title="Cut the gap">
+    Make sure nothing plays on beat 4 of bar 8. End the chord, bass and riser notes, and use the Playlist **Slice** tool on audio clips. Then solo the last bar and listen for tails. If reverb fills the hole, automate the send level down for that beat. A little tail can sound natural. A full wash removes the effect.
+
+    Try the gap empty first. Then try it with one short vocal pickup.
+  </Step>
+  <Step title="Land it">
+    Add a crash and one low hit on the downbeat of bar 9. Keep the low hit short, so the kick and bass stay clear. Compare the chorus with and without it at the same volume. If the arrival feels weaker with the hit, remove it.
+  </Step>
+  <Step title="Write a change list">
+    Copy your chorus loop to 16 bars and fill in this table. Use one item per slot. Then save and bounce the 24 bars.
+
+    | Bars | Change | Example |
+    | --- | --- | --- |
+    | 4 | One-off detail | The upward run from the example |
+    | 8 | Fill, or half a beat of silence | Two extra snare 16ths |
+    | 9 | New layer | [The arp](/fl-studio/supersaws-plucks-and-arps) or a tambourine |
+    | 12 | A different one-off | A laugh, a breath, a reversed word |
+    | 16 | The biggest change | Everything out for one beat |
+  </Step>
+</Steps>
+
+<Tip>
+  Test each detail by muting it. If you miss it, keep it. If you cannot tell, delete it. Details added late can be the best ones: Ilya says the team behind "Into You" added glass sounds and other extras [weeks later](https://www.youtube.com/watch?v=E9btaKkPCq4), "because we were listening with fresh ears".
+</Tip>
+
+<Info>
+  [Edison](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison.htm), in the Producer Edition and higher, can also generate noise and reverse audio. The lab avoids it so that it works in every edition. The Fruity Edition allows [eight Audio Clips](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm) per project.
+</Info>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: fill, gap or nothing?">
+    [This MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/transitions-risers-and-ear-candy-ear-test.mid) has three drum examples with a bar of silence between them. Each has two bars of groove, then a downbeat with a crash. Name the transition used in each one before the crash.
+
+    **Answer:** the first uses a snare fill. The second uses a gap, with the drums silent for the last two beats. The third has no transition at all. Notice how much weaker the same crash feels there.
+  </Accordion>
+  <Accordion title="Your riser is huge, and the chorus feels small. What went wrong?">
+    The riser peaked louder or brighter than the chorus. Lower its final level, end it a beat early, and take something away in the pre-chorus, such as the kick or the low end. The chorus needs room to be bigger.
+  </Accordion>
+  <Accordion title="You have a fill at the end of every four bars, and the track feels busy but predictable. How do you fix it?">
+    Change the size and the type. Keep the largest move for the end of 8 or 16 bars, and make the four-bar marks small: one missing kick, one vocal breath. Leave at least one mark empty. [Energy curve and 8-bar rules](/fl-studio/energy-curve-and-8-bar-rules) shows how to plan this over a whole song.
+  </Accordion>
+</AccordionGroup>

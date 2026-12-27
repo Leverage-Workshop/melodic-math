@@ -1,0 +1,152 @@
+---
+title: "Syllable symmetry and cadence"
+description: "Match syllable counts and stress patterns across paired lines so the melody can repeat, then break the pattern on purpose."
+icon: "text-align-justify"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Write paired lines that match in syllable count, stress pattern and position in the bar.
+- Mark a line's stresses on a beat grid and fix words that fight the rhythm.
+- Choose where to break the pattern so the break lands on your most important words.
+
+## Core Concept & The "Why"
+
+A melody repeats only if the words let it. Add one syllable to line 2 and you add one note, which moves every note after it. The listener no longer hears a repeat.
+
+Bonnie McKee, who co-wrote the lyrics to several Katy Perry hits, described the standard to [The New Yorker](https://www.newyorker.com/magazine/2013/10/14/the-doctor-is-in): "A line has to have a certain number of syllables, and the next line has to be its mirror image." Add or remove one, she said, and "it's a completely different melody to Max." That is McKee's account of working with him. Asaf Peres, a music theorist who studies the songs, adds that [small variations do occur](https://www.top40theory.com/blog/max-martins-melodic-math-repetition-tweaks-in-taylor-swifts-shake-it-off) as long as the core motif survives.
+
+### Three levels of matching
+
+A count alone is not enough. Check the levels in this order:
+
+| Level | Question | If it fails |
+| --- | --- | --- |
+| Count | Same number of syllables? | The melody needs extra or missing notes |
+| Stress | Do the strong syllables fall in the same places? | Words sound mispronounced |
+| Position | Do both lines start and end on the same beats? | The repeat feels late or early |
+
+The last stressed syllable of a line, and the gap after it, form its **cadence**: the point where the line lands. Listeners notice landings most, so match those first.
+
+### The grid
+
+![Beat grid of five original lyric lines. Lines 1 and 2 share one rhythm of seven syllables, lines 3 and 4 share another rhythm of seven syllables, and the fifth line has only three long syllables on beats 2, 4 and the next beat 1.](/public/images/songwriting/syllable-symmetry-and-cadence.png)
+
+These lines were written for this course. Lines 1 and 2 match on all three levels. So do lines 3 and 4, in a new rhythm. All four have seven syllables, but the second pair fits into half the space, so it feels faster. Then three long syllables stop everything.
+
+### When to break symmetry
+
+| Break | Effect | Good place |
+| --- | --- | --- |
+| Shorter line, longer notes | Sudden weight | The title or the last line of a section |
+| Silence where a syllable should be | The listener fills the gap | Just before the payoff |
+| Extra pickup syllables | Forward push | Into a chorus |
+| Longer, tumbling line | Loss of control | Once, late in a verse |
+
+A break needs a pattern to break. Two matched lines are the minimum, and four are safer.
+
+## Hit Song Breakdown
+
+### "Blank Space" (Taylor Swift, 2014)
+
+Written by Swift, Max Martin and Shellback, and produced by Martin and Shellback. It runs at 96 BPM over F, Dm, B♭, C, or I, vi, IV, V in F ([credits, tempo and chords](https://en.wikipedia.org/wiki/Blank_Space)). Critic Jon Pareles names it among the Martin songs with a [reassuring symmetry](https://www.nybooks.com/articles/2016/02/11/make-me-a-song/).
+
+A [Vassar College project on the song](https://digitalwindow.vassar.edu/senior_capstone/430) looks closely at the opening line:
+
+| Feature | What the analysis finds |
+| --- | --- |
+| Rhythm | Three identical two-note groups, then one small variation |
+| Pitch | The home note, repeated about seven times before the line moves |
+| Verse and chorus | Both begin by repeating the home note, and share nearly the same set of pitches |
+
+So the pattern is small: pair, pair, pair, change. It teaches you what to expect within a single line, then bends it.
+
+The refrain shows the bigger break. Near its end, the vocal stops for [a brief silence and the click of a pen](https://en.wikipedia.org/wiki/Blank_Space), and only then finishes the thought. The gap is an actual blank space. It works because the lines before it have been so regular.
+
+### "So What" (P!nk, 2008)
+
+Written by P!nk, Max Martin and Shellback, and produced by Martin, at [126 BPM](https://en.wikipedia.org/wiki/So_What_(Pink_song)). The verses are in F♯ minor and the choruses in A major, its relative major.
+
+On his [Song DNA blog](http://songdna.blogspot.com/2009/10/so-what-pink-melody.html), Shane Adams points out that the wordless "na na" hook is exactly the verse melody. The song teaches you the rhythm with no words at all, then fills the same slots with a story. That is symmetry at its plainest: one container, new contents.
+
+| Section | Pattern, [according to Song DNA](http://songdna.blogspot.com/2009/10/so-what-pink-song-formrhyme-scheme.html) |
+| --- | --- |
+| Verse | Rhymes in pairs, AABB |
+| Every section | An even number of lines |
+| Chorus | Title phrase in the first and last positions |
+| Whole song | Three melody shapes: verse, chorus, bridge |
+
+The verse sits on a triplet feel, which [Hooktheory notates in 12/8](https://www.hooktheory.com/theorytab/view/pink/so-what). When you count syllables in a shuffle like this, tap triplets, not straight eighths, or your grid will drift.
+
+<Tip>
+  Count these two songs yourself. Play one verse, tap a finger for each syllable, and write only the numbers. Compare the lines in pairs. You will learn more from the lines that miss by one than from the ones that match.
+</Tip>
+
+## Hands-On Lab
+
+**Goal:** two matched couplets and one deliberate break, sung to a melody you can check.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Matched pairs, then a break
+M:4/4
+L:1/8
+Q:1/4=100
+K:G
+"^G"G2 BA zG AB | "^Em"d4 z4 | "^C"G2 BA zG AG | "^Am"E4 z4 |
+w: Cold cof-fee and ci-ty light, Old rec-ords on Fri-day night.
+"^Em"BB AG AG E2 | "^C"BB AG AG G2 | "^D"z2 d4 A2 | "^G"G8 |]
+w: Ne-on burn-ing on the street, Noth-ing mov-ing but my feet. Don't go home.`}
+  title="Matched pairs, then a break (original example, G major, 100 BPM)"
+/>
+
+<Steps>
+  <Step title="Load the example">
+    Import the [melody MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/songwriting/syllable-symmetry-and-cadence.mid) and [chord MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/songwriting/syllable-symmetry-and-cadence-chords.mid) at 100 BPM. Sing the example lines with it once, then on "la", so you hear the rhythm without the words.
+  </Step>
+  <Step title="Write a line that means something">
+    Write one line about a real moment, 5 to 9 syllables long. Say it out loud at normal speed. Underline the syllables you naturally lean on.
+  </Step>
+  <Step title="Turn it into a grid">
+    Draw eight columns: 1, &, 2, &, 3, &, 4, &. Put the stressed syllables on numbers and the unstressed ones on "&" or on beat 3. Move the line, not the pronunciation, if something does not fit.
+  </Step>
+  <Step title="Write its mirror">
+    Write a second line with the same count, the same stresses and the same landing beat. Check it by speaking both lines over one clap pattern.
+
+    | | Syllables | Stress, 1 = strong |
+    | --- | --- | --- |
+    | Cold coffee and city light | 7 | 1 1 0 0 1 0 1 |
+    | Old records on Friday night | 7 | 1 1 0 0 1 0 1 |
+  </Step>
+  <Step title="Add a second pair in a new rhythm">
+    Keep the count if you like, but change the note lengths. In the example the second pair takes one bar per line instead of two.
+  </Step>
+  <Step title="Break it">
+    Write a last line with half the syllables or fewer, on long notes. It should carry the idea you want people to remember. Let the final note ring for at least two beats.
+  </Step>
+  <Step title="Check the result">
+    Record yourself on a phone. Then program each line in the Piano roll as one note per syllable, all on one pitch. Lines 1 and 2 must look identical. If they do not, the words are wrong, not the grid.
+  </Step>
+</Steps>
+
+<Note>
+  Dictionary tools help with counts but need your ear for stress. One pronunciation dictionary lists "records" with the verb stress (re-CORDS) first. In the example it is a noun, RE-cords. Small words such as "on" and "but" may also be marked strong when a singer would throw them away.
+</Note>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Two lines both have eight syllables, but the second sounds clumsy on the same melody. Why?">
+    The stresses do not line up. A weak syllable has landed on a strong beat, or a strong one is squeezed onto an offbeat. Mark both lines with 1 and 0 and compare them column by column. Then swap in a word with the opposite stress, or turn the phrase around.
+  </Accordion>
+  <Accordion title="Ear training: which pair matches?">
+    Listen to [this 8-bar MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/songwriting/syllable-symmetry-and-cadence-ear-test.mid). It has two pairs, bars 1 to 4 and bars 5 to 8. In one pair the second line has an extra note. Decide which pair, and where the note is, before you read on.
+
+    **Answer:** the second pair. In bar 7 the held first note is split into two quick notes, so the line has eight syllables instead of seven. In lyrics, this is what one extra small word at the start of a line does.
+  </Accordion>
+  <Accordion title="You break the pattern in every fourth line and it stopped feeling special. What now?">
+    The break has become the pattern. Keep one, on the line that matters most, and make the others match. If the section then feels flat, change the melody or the density instead.
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,209 @@
+---
+title: "Reference mix checklist"
+description: "Compare your rough mix with released tracks at matched loudness, fix what fails, and export the final files."
+icon: "list-checks"
+---
+
+## Learning Objectives
+
+- Set up a fair comparison, with your mix and a reference at the same loudness.
+- Judge six areas one at a time, and trace each failure to the lesson that fixes it.
+- Export a listening copy, a master and stems with the right settings.
+
+## Core Concept & The "Why"
+
+After a week with one song, you no longer hear it. A reference track resets your ears. It answers questions you cannot answer alone: is my vocal loud enough, is my low end normal, does my chorus really lift?
+
+The comparison only works if both tracks are **equally loud**. Louder nearly always seems better at first, and a finished master is usually much louder than a rough mix. Turn the reference down until they match, and the real differences remain.
+
+![Signal path. Your rendered mix goes to insert 1 and the reference file to insert 2 of a separate project. Each fader sets the match. Both feed the Master, where Emphasizer is used only as a meter with Input Gain 0 and Emphasis 0. Below, the listening order: arrangement, low end, vocal, width, dynamics, translation.](/public/images/capstone/reference-mix-checklist.png)
+
+| Use a reference for | Do not use it for |
+| --- | --- |
+| Balance: which part is loudest, and by how much | Copying an EQ curve |
+| Size: how far apart verse and chorus are | Copying a melody, riff or lyric |
+| Checking your room and headphones | Reaching a loudness number |
+
+### Choose two or three references
+
+| Pick one that shares | Why | From this course, for example |
+| --- | --- | --- |
+| The lead instrument | Guitars and synths leave different room for a voice | "Raise Your Glass", a guitar-led track at 122 BPM |
+| The arrangement idea | You can compare section by section | "Payphone", where the full band waits for the chorus |
+| The amount of empty space | Sparse and dense mixes balance differently | "Blank Space", for a sparse one |
+
+Use a WAV or FLAC file that you bought or ripped from your own disc. Streaming apps may change the playback level, so your match would not hold.
+
+## Hit Song Breakdown
+
+These findings come from people who studied the released records. Turn each one into a question about your mix.
+
+### "Shake It Off" (Taylor Swift, 2014): low end and width
+
+Written by Swift, Max Martin and Shellback; produced by Martin and Shellback, at [160 BPM](https://en.wikipedia.org/wiki/Shake_It_Off). Engineer Marc Mozart [measured the finished file](http://www.mixedbymarcmozart.com/2014/10/15/mixing-low-end-shake/).
+
+| Area | What he found | Ask your mix |
+| --- | --- | --- |
+| Low end | No bass in the verses. The kick owns everything up to 150 Hz | Does one part own the lows in each section? |
+| Low end | A quiet synth kick at 49.5 Hz joins in the chorus. The song is in G, and G1 is 49 Hz | Is my sub layer in tune? |
+| Width | The direct kick is in the center, and the room mics are only on the sides | What is in the center, and what is only at the sides? |
+| Width | Nothing below 100 Hz on the sides | Do my lows survive in mono? |
+
+### "Into You" (Ariana Grande, 2016): vocal space and dynamics
+
+Written by Max Martin, Savan Kotecha, Alexander Kronlund, Ilya and Grande; produced by Martin and Ilya, at [108 BPM](https://en.wikipedia.org/wiki/Into_You_(Ariana_Grande_song)). Shellback was not involved. An engineer [reviewed the mix for puremix](https://www.puremix.com/blog/ariana-grande-into-you).
+
+| Area | What the review reports | Ask your mix |
+| --- | --- | --- |
+| Vocal | The voice starts far back in a long reverb and moves closer through verse 1 | Does my reverb change between sections? |
+| Width | Wide unison voices in the chorus leave the middle to the drums | Do my doubles and my lead fight for the center? |
+| Dynamics | The last chorus grows less than expected, which the reviewer blames on loud mastering | Does my limiter flatten chorus 3? |
+
+The last row is a useful warning. Your references have limits too. Copy the balance you like, not every number.
+
+## Hands-On Lab
+
+**Goal:** a fix list of no more than five items, a second mix, and a final set of exports.
+
+<Steps>
+  <Step title="Render your rough mix">
+    Export the song from the [production build](/capstone/step-by-step-production-build) as a WAV, using the table in [Export settings](#export-settings).
+  </Step>
+  <Step title="Make a compare project">
+    1. Start a new project from a **Minimal** template, not the course template. Save it as `Compare`.
+    2. Drop your WAV and one reference on the [Playlist](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm), each on its own track.
+    3. Open each clip's channel settings. Route your mix to insert 1 and the reference to insert 2. Check that the [time-stretching mode](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_sampler.htm) is **(none)**, so neither file changes speed or pitch.
+    4. Load [Emphasizer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Emphasizer.htm) on the Master, with **Input Gain** at 0 dB and **Emphasis** at 0. Here it is only a meter.
+  </Step>
+  <Step title="Match the loudness">
+    Compare chorus with chorus.
+
+    1. Mute insert 2. Hold Ctrl (Cmd on macOS) and drag on the Playlist timeline to select one chorus of your mix. Play it once and note **LUFS-Integrated**.
+    2. Double-click the meter to reset it. Mute insert 1 instead, select a chorus of the reference, and measure that.
+    3. Turn down the fader of the **louder** one by the difference. Measure again until they are within 0.5, a tolerance chosen for this course.
+
+    If Gain Reduction lights up during a measurement, a file is hitting the limiter. Lower that insert first.
+  </Step>
+  <Step title="Line up the choruses">
+    Slide the clips so that both first choruses start on the same bar line. With the Mixer in focus, select insert 1 or 2 and press **S** to solo it. Now you can switch between the two in the same part of the song.
+  </Step>
+  <Step title="Run the checklist">
+    Go through the six tables below in order, one area per pass. Listen to 8 bars of each track at a time. Mark every row pass or fail. Do not fix anything yet.
+  </Step>
+  <Step title="Pick five fixes">
+    Start with failures in arrangement, then low end, then vocal. A fix there often solves a later row for free. Open the song project, save a new version, and change one thing at a time.
+  </Step>
+  <Step title="Repeat once, then stop">
+    Render again, drop the new file on insert 1, **match the loudness again**, and run the failed rows only. Leave it overnight. If it still passes in the morning, export the final files.
+  </Step>
+</Steps>
+
+### 1. Arrangement
+
+| Check | Pass | If it fails |
+| --- | --- | --- |
+| Section size | You can point to every chorus with your eyes closed | Take parts out before the chorus: [energy curve](/fl-studio/energy-curve-and-8-bar-rules) |
+| One change at a time | You can name what entered or left at each marker | Move one entry to the next 8 bars: [energy curve](/fl-studio/energy-curve-and-8-bar-rules) |
+| Gaps | The silent beats are silent | Shorten tails and automate sends: [transitions](/fl-studio/transitions-risers-and-ear-candy) |
+| Post-chorus | The energy holds or rises when the voice stops | Strengthen the riff, not the level: [post-chorus](/architecture/post-chorus-and-drop-hooks) |
+| Last chorus | It has something no other chorus has | Hold a part back until then: [stacking](/fl-studio/vocal-stacking-doubles-and-harmonies) |
+
+### 2. Low end
+
+To hear only the lows, put a [Fruity Parametric EQ 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Parametric%20EQ%202.htm) before Emphasizer on the Master of the compare project, with one band set to **Low Pass** near 120 Hz (a starting point, not a standard). Turn it off again for the other areas.
+
+| Check | Pass | If it fails |
+| --- | --- | --- |
+| Level | The filtered lows are about as loud as the reference's | Move the BASS BUS or KICK fader before any EQ: [bass](/fl-studio/shellback-bass-programming) |
+| Kick against bass | You can count every kick | Shorten notes, then duck 2 to 4 dB: [sidechain](/fl-studio/sidechain-and-transient-shaping) |
+| Tuning | The kick's tail and the bass sound like one chord, not two | Retune the sub layer: [drum layering](/fl-studio/punchy-pop-drum-layering) |
+| Snare gap | The bass stops when the snare hits | Edit the note ends: [bass](/fl-studio/shellback-bass-programming) |
+
+### 3. Vocal
+
+| Check | Pass | If it fails |
+| --- | --- | --- |
+| Level | At very low volume, you follow every word in both tracks | Even out words with clip gain, then the fader: [vocal chain](/fl-studio/vocal-chain-and-master-bus-polish) |
+| Masking | The words stay clear when the guitars enter | Cut the guitars, not the voice: [guitars](/fl-studio/funk-guitars-and-muted-chugs) |
+| S sounds | No S or T is louder than the snare | De-esser after the tone EQ, then clip gain: [vocal chain](/fl-studio/vocal-chain-and-master-bus-polish) |
+| Stack | You notice one singer, and miss the layers when they are muted | Align and trim the layers: [stacking](/fl-studio/vocal-stacking-doubles-and-harmonies) |
+| Space | The reverb is easier to notice when you mute it than when it plays | Lower the sends, or raise the HALL's DELAY time: [vocal chain](/fl-studio/vocal-chain-and-master-bus-polish) |
+
+### 4. Width
+
+Turn the **Stereo separation** knob on the Master [fully right for mono](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm). Return it to the center afterward. For a picture, add [Wave Candy](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Wave%20Candy.htm) in **Vectorscope** mode. Mono shows as a vertical line, and a shape along the horizontal axis means the two sides are out of phase.
+
+| Check | Pass | If it fails |
+| --- | --- | --- |
+| Mono | Nothing disappears or turns hollow | Record a real second take, or reduce the detune: [guitars](/fl-studio/funk-guitars-and-muted-chugs), [synths](/fl-studio/supersaws-plucks-and-arps) |
+| Center | Kick, snare, bass and lead vocal hold the middle | Move other parts out to the sides: [guitars](/fl-studio/funk-guitars-and-muted-chugs) |
+| Low end | The kick and sub do not change in mono | Keep sub layers mono: [drum layering](/fl-studio/punchy-pop-drum-layering) |
+| Contrast | The chorus is wider than the verse | Narrow the verse: [synths](/fl-studio/supersaws-plucks-and-arps) |
+
+### 5. Dynamics
+
+| Check | Pass | If it fails |
+| --- | --- | --- |
+| Verse to chorus | Measure verse 1 and the last chorus in both tracks. Your difference is close to the reference's | If yours is smaller, thin out the verse. If larger, check the vocal level in the verse: [energy curve](/fl-studio/energy-curve-and-8-bar-rules) |
+| Punch | The snare is as clear in chorus 3 as in chorus 1 | Less limiting, 1 to 2 dB on peaks: [master chain](/fl-studio/vocal-chain-and-master-bus-polish) |
+| Pumping | You hear ducking only where you wanted it | Adjust **REL**, or bypass it: [sidechain](/fl-studio/sidechain-and-transient-shaping) |
+| Peaks | The highest peak is below -1 dB | Lower Emphasizer's **Output gain**: [master chain](/fl-studio/vocal-chain-and-master-bus-polish) |
+
+### 6. Translation
+
+Play both files outside FL Studio, on each system.
+
+| System | Pass | If it fails |
+| --- | --- | --- |
+| Phone speaker | You can still follow the bass notes and the kick | Raise the mid bass, not the sub: [bass](/fl-studio/shellback-bass-programming) |
+| Headphones | No click, breath or cut distracts you | Reopen the join: [comping](/fl-studio/vocal-comping-tuning-and-timing) |
+| Next room, door open | You can tell which section is playing, and what the title is | Check the title's contrast and space: [title placement](/lyrics/hook-title-placement) |
+| Car or a friend's speakers | Nothing makes you reach for the volume | Write down what did, then go back to that area |
+
+Mix engineer John Hanes, who works with Serban Ghenea, also checks at [very low volume](https://gearspace.com/threads/interview-with-john-hanes.1362525/) and asks whether he can still understand the words.
+
+### Export settings
+
+From the manual's [Export Project dialog](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm). Open it with **File > Export > Wave file** (Ctrl+R on Windows, Cmd+R on macOS).
+
+| Setting | Rough mix or listening copy | Final master | Stems for a mixer |
+| --- | --- | --- | --- |
+| Format | WAV, or MP3 at 224 kb/s or more | WAV | WAV only |
+| WAV bit depth | 16-Bit int | 16-Bit int for distribution, plus a 24-Bit int copy for your archive | 32-Bit float |
+| Mode | Song | Song | Song |
+| Tail | Leave remainder | Leave remainder | Leave remainder |
+| Resampling | 6-point Hermite | Above 64-point Sinc if you hear aliasing, or 512-point when in doubt | Same as the master |
+| Dithering | Off | On for the 16-Bit file, once only | Off |
+| Enable insert effects | On | On | On |
+| Enable master effects | On | On | Has no effect with split tracks |
+| Split Mixer Tracks | Off | Off | On |
+| Trim PDC silence | On, the default | On | On |
+
+- **Sample rate is not in this dialog.** Set it in the [Audio settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_audio.htm). The manual recommends 44.1 kHz unless you have a reason to go higher.
+- **A timeline selection limits the export.** Deselect it first, or you render only those bars.
+- **Muted Mixer tracks are left out of split exports.** With the course template you also get a file for every bus and send, so tell the mixer which set you are sending. The Master stem has the master effects, the others do not.
+- **MP3 adds a short silence** at the start, so never use it for stems or loops.
+- **Sending it to a mastering engineer?** Export a WAV without the limiter, peaking a few dB below 0, as in the [polish lesson](/fl-studio/vocal-chain-and-master-bus-polish).
+- **Archive the project** with **File > Export > Zipped loop package**, which saves the project together with its samples.
+
+For streaming levels, the polish lesson has the numbers. In short, [Spotify](https://support.spotify.com/us/artists/article/loudness-normalization/) plays songs at about -14 LUFS on its normal setting and asks for true peaks below -1 dB, or below -2 dB if your master is louder than -14.
+
+**You are done when** every row passes or has a reason next to it, and your folder holds a master, a listening copy, stems and a zipped project. Then write a new brief. The second song is where the course starts to pay off.
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Your mix measures -16 LUFS in the chorus and the reference -8. What do you do?">
+    Turn the reference down by 8 dB, on insert 2 of the compare project. Do not push your mix up to meet it, because you would be judging your limiter instead of your balance. Loudness is the last job, on the master chain.
+  </Accordion>
+  <Accordion title="Three rows fail: the snare is dull, the vocal is hard to follow in the chorus, and chorus 3 is no bigger than chorus 2. Which do you fix first?">
+    Chorus 3, because it is an arrangement problem. Taking parts out of chorus 2, or out of the bridge, may also uncover the vocal. Then check the vocal again. Leave the snare until last, since fewer parts and less limiting may already have sharpened it.
+  </Accordion>
+  <Accordion title="Ear training: find the center">
+    Play 8 bars of a reference chorus in stereo, then in mono. Write down every part that gets quieter in mono. Those are the parts that live at the sides. Do the same with your mix and compare the lists.
+
+    **What to look for:** guitars, pads, doubles and room sounds may shrink. If kick, snare, bass or lead vocal are on your list, go back to the width table.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Melodic math cheat sheet](/reference/melodic-math-cheat-sheet), for your next brief.

@@ -1,0 +1,201 @@
+---
+title: "Supersaws, plucks, and arps"
+description: "Build a chorus from a wide saw, a filtered pluck and an arp with stock synths, and keep all three out of the vocal's way."
+icon: "waves-horizontal"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Program a supersaw and a pluck with a synth that every FL Studio edition includes.
+- Turn held chords into an arp with the Piano roll Arpeggiator, then edit the result.
+- Give each layer its own register, rhythm and width so the vocal stays in front.
+
+## Core Concept & The "Why"
+
+A big chorus is rarely one big sound. It is several modest sounds that each do one job. Three of those jobs are common in synth-driven pop:
+
+| Layer | Job | Main ingredient | Typical notes |
+| --- | --- | --- | --- |
+| **Supersaw** | Width and size | Several detuned saw waves, spread left to right | Long chords |
+| **Pluck** | The riff | A filter that opens on each note and closes fast | Short, syncopated |
+| **Arp** | Motion | A chord played one note at a time | Steady 8ths or 16ths |
+
+**Detune** makes the saw wide. Copies tuned slightly apart drift against each other, and the ear hears an ensemble. Too much, and the chord sounds out of tune.
+
+**The filter envelope** makes the pluck. Each note starts bright and turns dull within a fraction of a second, like a plucked string. Decay time sets the feel: shorter is tighter, longer is softer.
+
+![Chart of six layers across verse, pre-chorus and two halves of a chorus. The pluck riff runs throughout, with its filter closed in the verse and opening in the pre-chorus. Bass enters in the pre-chorus, supersaw and air in the chorus, and the arp only in the second half of the chorus. The lead vocal lane stays free.](/public/images/fl-studio/supersaws-plucks-and-arps.png)
+
+### What your edition includes
+
+Checked against the [edition table](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_editions.htm) in the manual:
+
+| Edition | Tools for this lesson |
+| --- | --- |
+| All editions | [MiniSynth](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/MiniSynth.htm), [3x Osc](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/3x%20Osc.htm), [FLEX](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FLEX.htm) |
+| Producer and higher | [Sytrus](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Sytrus.htm), [Hyper Chorus](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Hyper%20Chorus.htm), [Spreader](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Spreader.htm) |
+| Signature and higher | [Harmless](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Harmless.htm) |
+| All Plugins | Harmor, Sawer, PoiZone |
+
+The lab uses MiniSynth, so nobody is left out.
+
+## Hit Song Breakdown
+
+### "Into You": one riff in four registers
+
+Ariana Grande, 2016. Written by Max Martin, Savan Kotecha, Alexander Kronlund, Ilya and Grande; produced by Martin and Ilya. F♯ minor, 108 BPM ([credits and key](https://en.wikipedia.org/wiki/Into_You_%28Ariana_Grande_song%29)). Shellback is not credited.
+
+Rick Beato works through the separated tracks and describes the chorus riff as [four synth tracks that make one composite sound](https://www.youtube.com/watch?v=cBDJDZAo41c&t=309s), where "each of them takes a different register":
+
+| Track | Role in the composite |
+| --- | --- |
+| Synth bass | The low end |
+| Low, bright synth | The body |
+| Second synth | More high-frequency information |
+| Vocal effect | A human color on top |
+
+Fab Dupont's [Puremix analysis](https://www.puremix.com/blog/ariana-grande-into-you) explains why the riff never gets stale:
+
+- The offbeat synth line grows from a closed, filtered single sound into a layered one in the chorus. **It is the same line.**
+- The first chorus adds an offbeat hi-hat halfway through. The second adds a quiet sidechained synth at the same point.
+- A vocoder layer hidden in the full chorus is exposed when the arrangement thins out.
+
+Beato also points out that an arpeggiator is saved for the [bridge](https://www.youtube.com/watch?v=cBDJDZAo41c&t=1480s), and says of the later, fuller layers that "everything is taking up its own frequency part." New parts arrive in empty space.
+
+### "Raise Your Glass": a house riff on guitar
+
+P!nk, 2010. Written by P!nk, Martin and Shellback; produced by Martin and Shellback. [G major, 122 BPM](https://www.hooktheory.com/theorytab/view/pink/raise-your-glass) ([credits](https://en.wikipedia.org/wiki/Raise_Your_Glass)).
+
+This song shows when **not** to lead with a synth. In his [track-by-track account](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) (in Swedish), Shellback says the idea was a house riff, but played on guitar, because P!nk was not fond of synths. The electronic parts still exist. They work underneath:
+
+| Layer in Shellback's list | What it does |
+| --- | --- |
+| Yamaha CS-01 synth | Doubles the guitar line |
+| Solina string machine, two passes | Pads the chords, left and right |
+| Juno-106 | "Glitters" under the second hook, very low in the mix, sidechained |
+| One fast-picked guitar note with delay and reverb | Follows the chords: an arp's job, done by a guitar |
+| Piano layers | Stab on beat 1 of every fourth bar |
+
+The kick drives everything that is sidechained. **Copy the principle:** pick one lead texture that suits the artist, then let quieter layers borrow its rhythm.
+
+## Hands-On Lab
+
+**Goal:** a four-bar chorus loop with bass, supersaw, pluck and arp, plus a verse version made from the pluck alone.
+
+D minor, 118 BPM. The chords are B♭, C, Dm, F, or ♭VI, ♭VII, i, ♭III measured against the major scale. Set the tempo by hand. Note names use middle C = C4, which FL Studio labels [C5](/curriculum/setup-and-workflow).
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Pluck that answers the vocal
+M:4/4
+L:1/16
+Q:1/4=118
+K:Dm
+"^Bb"z8 d2fd z2c2 | "^C"z8 c2ec z2G2 |
+"^Dm"z8 d2fd z2a2 | "^F"g2f2 c4 z8 |]`}
+  title="Pluck that answers the vocal (original example, D minor, 118 BPM)"
+/>
+
+The pluck rests on beats 1 and 2 for three bars, which is where the vocal line would go. In bar 4 it swaps: it fills the start and leaves beats 3 and 4 open for the singer's pickup.
+
+<Steps>
+  <Step title="Lay the floor">
+    Import the [bass MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/supersaws-plucks-and-arps-bass.mid) on any simple bass sound, sent to insert 20, **BASS MID**, in the [course template](/fl-studio/template-routing-and-busses). Add a kick on every beat on insert 13.
+  </Step>
+  <Step title="Build the supersaw">
+    Add a MiniSynth on insert 25, **SAW**, and import the [held chords](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/supersaws-plucks-and-arps-chords.mid).
+
+    | Control | Start here | Listen for |
+    | --- | --- | --- |
+    | Waveform | **SuperSaw**, eight saws panned across the stereo field | Instant width |
+    | **Modifier** (detune) | Zero, then rise slowly | Stop where it shimmers. Go back a little if the chord sounds sour |
+    | Voice Mode | **Poly** | All three chord notes sound |
+    | Oscillator Envelope | Fast attack, full sustain, short release | Chords change cleanly |
+    | Filter cutoff (horizontal) | About three quarters open | Bright, not harsh |
+  </Step>
+  <Step title="Build the pluck">
+    Add a second MiniSynth on insert 26, **PLUCK**, and import the [pluck MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/supersaws-plucks-and-arps-pluck.mid).
+
+    1. Choose the **Saw** waveform.
+    2. Pull the filter cutoff down until the sound is dull.
+    3. In the **Filter Envelope**, set attack and sustain to zero, decay short, and turn **Amount** to the right. Each note now opens the filter and lets it fall.
+    4. Adjust the decay until the last note of each group feels tight. Then add a little resonance if you want more bite.
+  </Step>
+  <Step title="Make the arp">
+    Add a third MiniSynth on insert 27, **ARP**, with the pluck settings and a shorter decay. Paste the held chords into its Piano roll. With the Piano roll in focus, open the [Arpeggiator](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_arpeggiate.htm) with **Alt+A**.
+
+    - Use the **Browse** button to load a simple pattern.
+    - Set **Range** to two octaves and **Range pattern** to **Normal**.
+    - Use **Time multiplication** until notes land on 16ths, and shorten them with **Gate**.
+    - Press **Accept**.
+
+    The result depends on the pattern you load. Compare it with the [reference arp](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/supersaws-plucks-and-arps-arp.mid), a plain upward run over two octaves.
+  </Step>
+  <Step title="Edit the arp by hand">
+    The tool writes ordinary notes, so change them. Delete every note that collides with the pluck, or thin the arp to beats 1 and 2 in alternate bars. If you prefer to keep the chords editable, use the real-time arpeggiator in the channel's [Miscellaneous settings](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm) instead.
+  </Step>
+  <Step title="Clear space for the voice">
+    Put [Fruity Parametric EQ 2](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Parametric%20EQ%202.htm) on inserts 25 to 27 and high-pass each one.
+
+    | Insert | High pass near | Place in the stereo field |
+    | --- | --- | --- |
+    | 25 SAW | 250 Hz | Wide |
+    | 26 PLUCK | 300 Hz | Near the center, lower in level under the vocal |
+    | 27 ARP | 600 Hz | Off to one side, or wide with delay |
+
+    Then sing or loop a vocal over the top. If a word disappears, make a wide, gentle cut of 2 or 3 dB in the saw between 1 and 4 kHz before you touch the vocal. [Sidechain and transient shaping](/fl-studio/sidechain-and-transient-shaping) covers the pumping between kick and synths.
+  </Step>
+  <Step title="Make the verse from the same riff">
+    Make an 8-bar arrangement. In bars 1 to 4, play only the pluck, with its filter almost closed. Right-click a cutoff control and choose **Create automation clip** to open it across those bars. In bars 5 to 8, bring in bass, saw and arp together.
+
+    Save it. Your check: the chorus should feel like the same song getting bigger, not a new song.
+  </Step>
+</Steps>
+
+### The arp, written out
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Two-octave up arp, 16th notes
+M:4/4
+L:1/16
+Q:1/4=118
+K:Dm
+"^Bb"FBdf bd'FB dfbd' FBdf |
+"^C"EGce gc'EG cegc' EGce |
+"^Dm"FAdf ad'FA dfad' FAdf |
+"^F"FAcf ac'FA cfac' FAcf |]`}
+  title="Two-octave up arp on Bb, C, Dm and F (original example, 118 BPM)"
+/>
+
+Six notes repeat inside a bar of sixteen, so the pattern starts in a different place each time it comes around. That gives a steady arp a natural syncopation.
+
+### More width, if your edition has it
+
+- **Sytrus:** start from a saw-like preset. In the Unison section, set the order (**ORD**) to 5 to 7 voices, spread **PN** for panning, and raise **PT** slightly for detune.
+- **Hyper Chorus** on a plain saw: the manual says it creates [instant "Super Saws"](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Hyper%20Chorus.htm). Use its **High Pass** to keep the low notes clean.
+- **Spreader:** its Spread control is designed to stay mono-compatible. The Separation control can cause trouble in mono, so check it.
+
+<Warning>
+  Wide sounds can shrink or vanish on a phone speaker. Turn the **Stereo separation** knob on insert 4, **SYNTH BUS**, fully right to hear mono. If the saw collapses, reduce the detune or width, or add a quiet mono saw in the center.
+</Warning>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: which way does the arp move?">
+    [This 6-bar MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/supersaws-plucks-and-arps-ear-test.mid) plays one D minor chord in three arp directions, two bars each. Name the direction of each pair before you look at the Piano roll.
+
+    **Answer:** bars 1 and 2 go down, bars 3 and 4 go up and then down, bars 5 and 6 go up. Rising patterns tend to feel like a build, and falling ones like a release.
+  </Accordion>
+  <Accordion title="Your pluck sounds like a short organ note, not a pluck. Which control do you check?">
+    The Filter Envelope. If **Amount** is near the center, the filter does not move, so only the volume changes. Turn Amount right, lower the cutoff, and shorten the decay. The sound must get darker during each note.
+  </Accordion>
+  <Accordion title="Saw, pluck and arp all sound good alone, but the chorus is mush. What do you do?">
+    Check rhythm first: if all three play on every beat, cut notes until each has its own moments. Check register next: move the arp up an octave or the saw down an inversion. Then use EQ. Last, mute one layer. If nobody misses it, delete it.
+  </Accordion>
+</AccordionGroup>
+
+**Next:** [Transitions, risers, and ear candy](/fl-studio/transitions-risers-and-ear-candy) joins the verse and chorus you just made.

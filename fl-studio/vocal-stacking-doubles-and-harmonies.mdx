@@ -1,0 +1,191 @@
+---
+title: "Vocal stacking, doubles, and harmonies"
+description: "Choose harmony notes that fit the chords, record wide doubles, and clean the consonants so a big chorus stack still sounds like one voice."
+icon: "layers"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Plan which layers enter in each section, so the last chorus is the biggest.
+- Choose high and low harmony notes from the key and the chord, not by guesswork.
+- Record, pan and trim a stack so it is wide but its words start and end together.
+
+## Core Concept & The "Why"
+
+A stack makes a chorus feel larger without making it louder. Each layer has one job:
+
+| Layer | What it adds | Common mistake |
+| --- | --- | --- |
+| **Double**: the lead line sung again | Thickness, and width when panned as a pair | Copying the same take, which adds no width |
+| **Octave** | Weight below or shine above, with no new harmony | Making it loud enough to hear as a part |
+| **High harmony** | Lift and brightness | Notes that fight the chord |
+| **Low harmony** | Warmth | Mud under the lead |
+| **Gang** | A crowd, usually on the title | Using it on every line |
+
+Width comes from small differences between performances. If you pan one recording left and its exact copy right, you hear it in the middle. Sing it twice.
+
+### A real stack, track by track
+
+In 2011 Shellback went through the session for P!nk's "Raise Your Glass" with the Swedish magazine [Studio](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/). P!nk, Martin and Shellback wrote it, and Martin and Shellback produced it. The vocals fill tracks 67 to 87. Translated and grouped:
+
+| Section | Tracks | Vocal layers |
+| --- | --- | --- |
+| Verse | 3 | Lead, plus a left and right double on the **last words** of each line |
+| Pre-chorus | 2 more | A double on **every second phrase**. A harmony joins in the second pre-chorus. |
+| Every chorus | 10 | Lead with left and right doubles; a high part in the center, left and right; a low part in the center, left and right; a four-person gang on the title |
+| Last chorus, final 16 bars | 3 more | The chorus countermelody, now sung with words on three tracks |
+
+The other tracks are ad-libs, spoken comments and a high part in the breakdown. Two things stand out. The verse is nearly bare, and something is held back for the end.
+
+### Plan it before you record
+
+![Stack plan with rows for lead, doubles, high part, low part, gang or octave, and new line or ad-libs, across verse, pre-chorus, choruses 1 and 2, and last chorus. Only the lead runs throughout. Doubles grow from last words to full lines, harmonies enter in the chorus, and a new line is saved for the last chorus.](/public/images/fl-studio/vocal-stacking-doubles-and-harmonies.png)
+
+This plan is modeled on that session. Use it as a starting point, and take layers away before you add any.
+
+### Choose the harmony notes
+
+Start from the scale. A **diatonic third** above a note is two scale steps up. In E major:
+
+| Lead note | E | F♯ | G♯ | A | B | C♯ | D♯ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Third above | G♯ | A | B | C♯ | D♯ | E | F♯ |
+
+Move that harmony down an octave and it becomes a **sixth below**. It has the same note names and a softer, more open sound.
+
+Thirds all the way through will sometimes clash, because the chord matters too. On long or accented notes, check the lead's role in the chord:
+
+| Lead sings the chord's | High part | Low part |
+| --- | --- | --- |
+| Root | Third (a third above) | Fifth (a fourth below) |
+| Third | Fifth (a third above) | Root (a third below) |
+| Fifth | **Root (a fourth above)** | Third (a third below) |
+
+The bold cell is where most strict harmonies go wrong. A third above the fifth is the chord's seventh. If the lead holds F♯ over a B chord, the strict third is A, and your plain B chord becomes B7. That can be a nice color, but it should be a choice. Short passing notes can stay in thirds.
+
+## Hit Song Breakdown
+
+### "Send My Love (To Your New Lover)" (Adele, 2015)
+
+Written by Adele, Max Martin and Shellback, and produced by Martin and Shellback. The sheet music gives [D major at 82 BPM](https://en.wikipedia.org/wiki/Send_My_Love_(To_Your_New_Lover)). The credited backing singers are Adele and Martin.
+
+The arrangement is a lesson in waiting. In his New York Times review, Jon Caramanica describes about a minute of acoustic guitar and hand-played percussion before "the thickly layered harmony vocals and fuller arrangement arrive" ([quoted here](https://en.wikipedia.org/wiki/Send_My_Love_(To_Your_New_Lover))).
+
+| Decision | Why it works |
+| --- | --- |
+| The opening is one voice and a guitar | The ear learns the voice alone, so the stack reads as growth |
+| The singer is credited on her own backing vocals | Layers in one voice blend easily |
+| Lead and backing vocals came from [one session of about an hour](https://www.musikindustrin.se/2017/02/21/grammis-michael-ilbert-under-medieradar-i-berlin/), as engineer Michael Ilbert recalls | The same microphone, mood and phrasing on every layer |
+
+The right-hand column is our inference from those sources. Try a listening test: note the time when you first hear more than one voice, and how many bars the full stack lasts.
+
+### "Payphone" (Maroon 5 featuring Wiz Khalifa, 2012)
+
+Written by Adam Levine, Benny Blanco, Shellback, Ammar Malik, Dan Omelio and Wiz Khalifa. Blanco and Shellback produced it, and Max Martin was the album's executive producer. It was [recorded in B major at 110 BPM](https://en.wikipedia.org/wiki/Payphone_(song)). Shellback is among the credited background singers.
+
+In a [2013 interview](https://mmusicmag.com/m/2013/01/benny-blanco/), Blanco explained what makes backing vocals tight. He was talking about working with Levine in general:
+
+- Tight harmonies and doubles are "due to timing, not tuning."
+- Layers panned left and right must line up "so the song doesn't sound lopsided."
+- He aligned the backgrounds to the lead with VocALign, a third-party tool, even though the performances were already close.
+
+An early [published analysis](https://recordingartsresearch.wordpress.com/2012/06/12/payphone-maroon-5-wiz-khalifa-a-production-and-compositional-analysis/) of the song maps the growth: voice first at the opening, background vocals from the first pre-chorus (about 0:33), then multiple vocal tracks when the chorus returns.
+
+## Hands-On Lab
+
+**Goal:** a chorus stack of six layers and a gang around the lead you comped in the [last lesson](/fl-studio/vocal-comping-tuning-and-timing).
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Three-part chorus stack
+M:4/4
+L:1/8
+Q:1/4=120
+%%score H L B
+V:H name="High"
+V:L name="Lead"
+V:B name="Low"
+K:E
+[V:H] "E"B3 A B3 G | "B"B2 B B3 F z | "C#m"c3 B c3 G | "A"A2 A A3 E z |
+[V:L] G3 F G3 E | F2 G F3 D z | G3 F G3 E | E2 F E3 C z |
+[V:B] E3 D E3 B, | D2 E D3 B, z | E3 D E3 C | C2 D C3 A, z |
+[V:H] "E"B3 c e3 B | "B"d2 c d3 B z | "A"e4 c4 | "E"B6 z2 |]
+[V:L] G3 A B3 G | B2 A B3 F z | c4 A4 | G6 z2 |]
+[V:B] E3 F G3 E | F2 F F3 D z | A4 E4 | E6 z2 |]`}
+  title="Three-part chorus stack (original example, E major, 120 BPM)"
+/>
+
+On every note of a beat or longer, the three voices spell the chord. The eighth notes between them pass through.
+
+<Steps>
+  <Step title="Load the guides">
+    Set 120 BPM by hand. Import the [high part](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/vocal-stacking-doubles-and-harmonies-high.mid), [low part](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/vocal-stacking-doubles-and-harmonies-low.mid) and [octave-down part](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/vocal-stacking-doubles-and-harmonies-octave.mid) into three channels, starting at the same bar as your lead. A [combined file](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/vocal-stacking-doubles-and-harmonies.mid) holds all parts and chords on separate tracks.
+
+    If you moved the lead to another key, move these by the same number of semitones. Note names on this page are [one octave lower than FL Studio's labels](/curriculum/setup-and-workflow).
+  </Step>
+  <Step title="Test one harmony note">
+    In bar 2 the lead holds F♯ over a B chord. The high part sings B. In the Piano roll, change it to A and listen to the chord turn into B7. Change it back. This is the check to make on every long note you harmonize.
+  </Step>
+  <Step title="Record two doubles">
+    Set a Playlist track to **Audio track** on insert 29, **DOUBLES**. Sing the chorus twice while you listen to the comped lead. Copy its phrasing exactly.
+
+    Alt+double-click each clip to open its [Clip Properties](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm). Pan one fully left and the other fully right.
+  </Step>
+  <Step title="Record the harmonies in pairs">
+    Learn the high part against the piano before you add the lead. Record it twice on insert 30, **HARM HIGH**, and the low part twice on insert 31, **HARM LOW**. Pan each pair about 60 to 70 percent left and right.
+
+    Sing layers lighter than the lead, with more breath and less vibrato. Keep the vowel shapes the same.
+  </Step>
+  <Step title="Add a gang on the title only">
+    Record three or four versions of "Stay all night" on insert 32, **GANG**. Change your distance and character each time, or invite friends. Spread them across the stereo field. If your voice is low enough, use the octave-down part here instead.
+  </Step>
+  <Step title="Line up the starts and ends">
+    The lead is your ruler. Zoom in and compare each layer with it, one line at a time.
+
+    - Slide late or early words with Slip Edit (S), holding Alt to ignore snap.
+    - Fix the **ends** as well. A long note that stops at several different moments sounds untidy.
+    - Compare left with right. The pair must start and stop together.
+  </Step>
+  <Step title="Clean the consonants">
+    Six layers saying "stay" add six more S and T sounds. Let the lead speak for everyone:
+
+    | Sound | In the layers |
+    | --- | --- |
+    | S, SH, Z | Turn down with clip gain, or trim with a short fade-in |
+    | Final T, D, K, P | Fade out just before it, so only the lead closes the word |
+    | Breaths | Cut most of them |
+    | Vowels | Leave whole |
+
+    Mix engineer John Hanes describes [the same clean-up](https://gearspace.com/threads/interview-with-john-hanes.1362525/) on background vocals. He often mutes the breaths, treats sibilance more harshly than on a lead, and fades back voices that start early or hold too long.
+  </Step>
+  <Step title="Set the balance on one fader">
+    All four inserts feed insert 5, **BGV BUS**. Pull it down, play the chorus, and raise it until the chorus opens up. Then lower it a little. You should miss the stack when you mute it, but still follow only one singer.
+
+    Turn the bus's **Stereo separation** knob fully right to hear it in [mono](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm). If words vanish or turn hollow, the layers are too similar or poorly aligned. Return the knob to the middle.
+  </Step>
+  <Step title="Check it against the plan">
+    Your chorus now has a lead, two doubles, two high and two low parts, plus the gang. Export it twice, with and without the stack, at matched volume. The stacked version should sound wider and fuller, and the words should be just as clear.
+  </Step>
+</Steps>
+
+<Note>
+  Cannot sing the harmony? [Pitcher](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Pitcher.htm) can build up to four voices from your lead. Load a **MIDI Out** channel, match its port number to Pitcher's, turn on **MIDI**, **Octaves** and **Harmonize**, and paste the guide notes into that channel. Turn on **Formant** for a more natural tone. Tuck it under real doubles, because generated voices share the lead's exact timing and sound flatter alone.
+</Note>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Ear training: name the three intervals">
+    Import [this test](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/vocal-stacking-doubles-and-harmonies-ear-test.mid) at 120 BPM. The same two-bar line plays three times, starting at bars 1, 4 and 7, each time with a different second voice. One is a third above, one a sixth below and one an octave below. Put them in order.
+
+    **Answer:** sixth below, octave below, third above. The octave almost melts into the lead. The sixth and the third use the same note names, but the third sits on top and sounds brighter.
+  </Accordion>
+  <Accordion title="The lead holds B over an E chord. What does the high part sing?">
+    E, a fourth above. B is the fifth of the chord, so a strict third gives D♯, the major seventh. It rubs against the E in the bass and guitars. This happens in bar 5 of the lab, on "once".
+  </Accordion>
+  <Accordion title="Your stack is wide but the words are blurred. What do you fix first?">
+    Timing and consonants, before any EQ. Mute layers one at a time to find the one that starts early or ends late, and align it. Then trim S, T and breaths from every layer. If it is still blurred, remove a layer.
+  </Accordion>
+</AccordionGroup>

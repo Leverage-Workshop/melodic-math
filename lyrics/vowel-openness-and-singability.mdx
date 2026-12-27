@@ -1,0 +1,160 @@
+---
+title: "Vowel openness and singability"
+description: "Put open vowels on the long and high notes, keep closed and neutral vowels on the short ones, and test the result with your own voice."
+icon: "mic"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Sort any word into wide, middle, closed or neutral by its stressed vowel.
+- Find the long and high notes in a melody and give them vowels that can ring.
+- Spot a neutral vowel (schwa) on a held note and fix it without changing the melody.
+
+## Core Concept & The "Why"
+
+A held note is a held vowel. Consonants start and stop the sound, but the vowel is what the listener hears for the length of the note. On a long or high note, the word you chose decides how easy it is to sing and how full it sounds.
+
+![Vowel ladder in four columns. Wide, jaw low: dark, glass, wall, loud, night. Middle, jaw half open: bed, raise, love, home, voice. Closed, jaw nearly shut: street, room, lit, good. Neutral, unstressed: the, sofa, over, never.](/public/images/lyrics/vowel-openness-and-singability.png)
+
+### Why high notes prefer open vowels
+
+Your mouth and throat boost some frequencies more than others, and each vowel has its own set. Closed vowels such as "ee" and "oo" have a low first resonance. When the sung pitch climbs past it, the singer loses volume unless they open the jaw, and then the vowel stops sounding like itself.
+
+- Singers do open up. A study of ten professional singers [measured how far the jaw dropped](https://www.jvoice.org/article/S0892-1997(97)80008-2/abstract) on rising scales for different vowels.
+- Composers have written for it. An analysis of Wagner's soprano roles found closed vowels got rarer as the notes rose, and says open vowels ["are, of course, preferred at high pitch"](https://pubs.aip.org/asa/jasa/article/125/5/EL196/628037/Vowel-pitch-matching-in-Wagner-s-operas).
+
+<Note>
+That research is mostly on classical sopranos, and the effect is strongest from about 500 Hz up (around B4 and C5). Treat it as a reason to test your vowels, not as a law. Plenty of hits hold a tight, bright "ee" on purpose.
+</Note>
+
+### The working rules
+
+| Note in the melody | Vowel to try first | Why |
+| --- | --- | --- |
+| Long and high | Wide: *dark, glass, loud, night* | Rings, and stays recognizable |
+| Long and low, or medium | Wide or middle: *home, love, raise* | Comfortable to hold |
+| Short, any pitch | Any vowel | Gone before the vowel matters |
+| Weak, off the beat | Neutral: *the, a, -er* | It is how English speaks them |
+
+For a two-part vowel such as "night" (ah, then ee) or "loud" (ah, then oo), hold the first part and close at the very end.
+
+### The schwa problem
+
+The schwa is the lazy "uh" in *the*, *sofa* and *today*. It is the most common vowel in English speech, and it only appears in unstressed syllables. The "-er" in *over* and *never* behaves the same way.
+
+Hold one and two things go wrong. The vowel has no strong color, and the stress lands on the wrong end of the word: *cor-NERRR*.
+
+There is a second trap. Any tool that scores a line by its share of open vowels can be fooled by schwas. This course's helper script counts them as open. Look at two original lines that share a melody whose last note is long:
+
+| Line (8 syllables each) | Raw "open vowel" score | Vowel on the held last note |
+| --- | --- | --- |
+| I'll be waiting at the corner | 0.62 | "-er": neutral |
+| I'll be waiting till you come home | 0.50 | "oh": open |
+
+The lower-scoring line sings better. The average does not matter. The vowel on the long note does.
+
+## Hit Song Breakdown
+
+Max Martin told the [2016 Polar Music Prize audience](https://www.youtube.com/watch?v=ehI0h63qlXk) that "a great melody can be ruined by a bad sounding lyric". He also described writing melodies in "fake English" first, then hunting for real words that keep the sound. Vowel choice is a large part of what that hunt protects.
+
+### "Raise Your Glass": an open title
+
+Pink, 2010. [Written by Pink, Max Martin and Shellback](https://en.wikipedia.org/wiki/Raise_Your_Glass).
+
+Run the title through a pronouncing dictionary:
+
+| Word | Stressed vowel | Rung on the ladder |
+| --- | --- | --- |
+| Raise | "ay" | Middle |
+| Your | "aw" before R | Wide |
+| Glass | "aa" as in *cat* | Wide |
+
+There is no closed or neutral vowel in the phrase, and it ends on its widest one. That suits a title made to be shouted back by a crowd.
+
+**Listen for it.** Play the chorus and mark the three longest notes. Write down the vowel on each one. Then sing the title with "drink" in place of "glass" and compare how far the note carries.
+
+### "Send My Love (To Your New Lover)": where the stretch goes
+
+Adele, 2015. [Written by Adele, Max Martin and Shellback](https://en.wikipedia.org/wiki/Send_My_Love_(To_Your_New_Lover)). The published sheet music, as cited there, gives D major, 82 BPM and a vocal range of A3 to D5.
+
+- The first three words are all open: "eh", "eye", "uh".
+- The second half moves through closed vowels, *to* and *new*, on short notes.
+- It ends on *lover*, a word with a neutral ending. This is where the schwa problem should bite.
+
+Pitchfork's Amanda Petrusich, quoted on the same page, wrote that Martin's cadence works by "clipping syllables like a hiccuping poet", and she spelled the last word as "Luh-uh-ver". The extra note goes to the strong, open "luh". The weak "-ver" stays short.
+
+**The transferable move:** a word that ends in a schwa can sit at the end of a line. Stretch its stressed syllable and let the ending fall away.
+
+## Hands-On Lab
+
+You will take a four-bar melody with two long notes, hear it with closed and open vowels, then write your own pair of lines for it.
+
+<SheetMusicPlayer title="Two long notes, two vowel choices (original example)" abc={`X:1
+M:4/4
+L:1/8
+Q:1/4=100
+K:D
+z2DE FFGA | B6z2 |
+w: We were run-ning through the street
+w: We were run-ning through the dark
+z2FG AABA | d6z2 |]
+w: All the win-dows lit for me
+w: All the win-dows lit for miles`} />
+
+Both lyrics have seven syllables per line and the same stresses. Only the held words change: *street* and *me* become *dark* and *miles*.
+
+<Steps>
+  <Step title="Load the loop">
+    Download the [chord loop](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/lyrics/vowel-openness-and-singability.mid) (D, Em, Bm, G, played twice: I, ii, vi, IV in D major) and the [melody](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/lyrics/vowel-openness-and-singability-topline.mid). Set the project to 100 BPM.
+
+    Put each file on its own channel: open the channel's Piano roll and choose [**File > Import MIDI file...**](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm) (Ctrl+M).
+  </Step>
+  <Step title="Sing both versions">
+    Sing the first lyric, then the second, with the melody playing. The high notes are B4 and D5. Drop the whole tune an octave, or transpose it, if that suits your voice.
+
+    Record both with the [**One click recording**](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm) microphone icon and **into playlist as an audio clip**.
+  </Step>
+  <Step title="Listen back to the held notes only">
+    Compare *street* with *dark*, and *me* with *miles*. Listen for three things: which is louder at the same effort, which stays in tune to the end of the note, and which makes your throat tighten.
+  </Step>
+  <Step title="Mark the melody before you write">
+    Write the seven syllable slots as dots and circle the long ones: `. . . . . . (O)`. In this tune only slot 7 is circled, once in each line.
+  </Step>
+  <Step title="Write your own two lines">
+    Choose the two held words first, from the wide or middle columns. Then fill the other six slots with whatever tells the story. Keep the strong syllables in slots 3, 5 and 7.
+  </Step>
+  <Step title="Break it, then fix it">
+    Replace one held word with a two-syllable word that ends in a schwa or "-er", such as *river* or *forever*. Record it. Then repair it in one of two ways:
+
+    - **Swap:** find a word that ends on a stressed, open vowel.
+    - **Stretch:** give the stressed syllable most of the note and clip the ending.
+  </Step>
+</Steps>
+
+<Check>
+**You are done when** you have two seven-syllable lines, recorded over the loop, and can name the vowel on each held note. Neither one should be neutral. If you are unsure of a vowel, look the word up in the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict): `AH0` is the schwa and `ER0` is the weak "-er".
+</Check>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Your highest, longest note falls on the word &quot;believe&quot;. What are your options?">
+    The stressed syllable is "-lieve", an "ee" vowel, which is closed. You have three options:
+
+    1. Change the word so an open vowel lands there.
+    2. Lower or shorten the note.
+    3. Keep it, because you want that tight, urgent color, and check that the singer can hold it without strain.
+
+    All three are valid. Leaving it unexamined is the mistake.
+  </Accordion>
+  <Accordion title="A script says line A is 70% open vowels and line B is 50%. Which one do you keep?">
+    You cannot tell from that number. First look at which vowels sit on the long notes. Then check whether the score counted schwas as open, because a line full of *the*, *a* and *of* will look better than it sings.
+  </Accordion>
+  <Accordion title="Ear training: pick a chorus you love and find its longest note">
+    Write down the vowel and its column on the ladder. Do this for five choruses. You will probably find mostly wide and middle vowels. When you find a closed one, listen to how the singer handles it: many shade it toward a more open sound.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Consonant percussion](/lyrics/consonant-percussion) covers the other half of the syllable.

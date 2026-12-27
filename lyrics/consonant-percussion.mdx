@@ -1,0 +1,145 @@
+---
+title: "Consonant percussion"
+description: "Use stops, hisses and hums as a drum kit, and place them on the 16th-note grid so the lyric locks to the beat."
+icon: "drum"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Sort consonants into four groups by how they sound against a drum loop.
+- Put the sharpest consonants on the 16th notes you want the listener to feel.
+- Time a recorded syllable by its vowel, so an S or SH does not make it drag.
+
+## Core Concept & The "Why"
+
+A singer brings a drum kit along. Every syllable has an attack, and the first consonant decides what that attack sounds like. Two lines can share a melody, a rhythm and a syllable count, and still groove differently because one is full of K and T and the other is full of S and M.
+
+### Four families, four drum sounds
+
+| Family | Sounds | How it behaves | Closest drum | Good for |
+| --- | --- | --- | --- | --- |
+| Stops (plosives) | P, B, T, D, K, G | Air is blocked, then released in a burst | Kick, snare, rimshot | Accents, fast verses, title words |
+| Hisses (sibilants) | S, Z, SH, CH, J | Bright noise that you can hold | Hi-hat, shaker | Motion, whispered or breathy parts |
+| Soft fricatives | F, V, TH, H | Quiet, airy noise | Brushes | Smooth links |
+| Hums and glides | M, N, L, R, W, Y | Pitched, no burst | No drum: closer to a pad | Long, connected lines |
+
+*CH* and *J* start with a stop and end with a hiss, so they do both jobs.
+
+A final consonant matters too. A stop at the end of a word (*back*, *hit*) shuts the sound off and leaves a small gap. That gap is as rhythmic as the attack.
+
+### Where they land on the grid
+
+![A 16-step grid with kick, snare and two lyric lines. Hard kit: Pack, kick, take and top fall on beats 1, 2, 3 and 4. Soft kit: slow, silk and shad-ows fall on beats 1, 2 and 3, and wall falls on beat 4.](/public/images/lyrics/consonant-percussion.png)
+
+Both lines are original and use the same 11 slots. The first puts a stop on all four beats, two of them on top of the snare. The second puts hisses on beats 1, 2 and 3, then relaxes onto a glide.
+
+### The vowel is the beat, the consonant comes early
+
+Singers and accompanists mostly line up on the **vowel**. When researchers measured commercial recordings of art songs, they found that pianists [most commonly synchronized with the singer's vowel onsets](https://www.jvoice.org/article/S0892-1997(06)00005-1/abstract), not with the consonant before it.
+
+![Two timelines. Late: the S of so and silk starts on the beat, pushing the vowel behind it. In time: the S starts before the beat and the vowel lands on the grid line.](/public/images/lyrics/consonant-percussion-onset.png)
+
+This matters most for S, SH and clusters such as *str-*, because they are long. A stop is so short that you barely notice the difference. At 96 BPM one 16th note lasts about 156 ms, so a slow S can use up a good part of it.
+
+## Hit Song Breakdown
+
+### "Shake It Off": a title built from noise
+
+Taylor Swift, 2014. [Written by Taylor Swift, Max Martin and Shellback](https://en.wikipedia.org/wiki/Shake_It_Off), at 160 BPM, over a stomping drum-and-clap loop that Martin and Shellback made by banging their feet on a wooden floor.
+
+| Title syllable | Starts with | Ends with | Effect |
+| --- | --- | --- | --- |
+| Shake | SH, a hiss | K, a stop | Shaker into a hard cut |
+| it | vowel | T, a stop | A second cut |
+| off | vowel | F, soft air | Fades out |
+
+Say it at speed and you get a little drum fill with almost no pitch needed.
+
+- **Repetition turns a word into a pattern.** In the chorus, each of the first three lines ends by repeating a one-syllable verb five times. For *shake*, the final K closes off every repeat, so you hear five separate hits, not one long smear.
+- **The hook line moves the accent.** Mike Senior points out in [The Mix Review](https://themixreview.org/reviews/shake-it-off/) that the title line accents beat 3, after three lines that hit beats 2 and 4.
+- **Density needs a rest.** Martin used this song as his example in a [2016 interview](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/): after the busy, rhythmic verse melody, "you need a few longer notes in order to take it all in, otherwise it's simply too much information."
+
+**Count along** and check the accent claim for yourself: clap beats 2 and 4 through the chorus and notice when the voice stops agreeing with you.
+
+### "...Ready for It?": hard verse, breathy chorus
+
+Taylor Swift, 2017. [Written by Taylor Swift, Max Martin, Shellback and Ali Payami](https://en.wikipedia.org/wiki/...Ready_for_It%3F), in E minor at 80 BPM.
+
+The same source describes rapped verses and a thinner chorus that makes room for breathy vocals. That is a change of consonant kit as well as a change of melody:
+
+| Section | Delivery | What to listen for |
+| --- | --- | --- |
+| Verse | Rapped, close to one pitch | With little melody, consonants and stress carry the rhythm |
+| Chorus | Sung, breathy | Longer vowels, more air, softer attacks |
+
+One detail to find in the first verse: the line that ends "vendetta-ta". The last syllable is simply played again, like a snare drag. The extra "ta" adds no meaning. It is there for the T.
+
+## Hands-On Lab
+
+You will perform three versions of one rhythm over a drum loop, write your own, and then fix the timing of the consonants in the Playlist.
+
+<SheetMusicPlayer title="One rhythm, two consonant kits (original example)" abc={`X:1
+M:4/4
+L:1/16
+Q:1/4=96
+K:Em
+EEGz EEGz AAGG Ez3 |
+w: Pack it up kick it in take it to the top
+BBAz BBAz GGGF Ez3 |]
+w: Slow it down silk and smoke shad-ows on the wall`} />
+
+<Steps>
+  <Step title="Load the drum loop">
+    Download the [drum loop](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/lyrics/consonant-percussion.mid) (4 bars) and the [topline](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/lyrics/consonant-percussion-topline.mid) (2 bars). Set the project to 96 BPM.
+
+    Import the drums into the Piano roll of a drum channel such as [FPC](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FPC.htm). The file uses General MIDI notes: kick 36, snare 38, closed hat 42. If a pad plays the wrong sound, change its **Play Key/Octave**.
+  </Step>
+  <Step title="Speak before you sing">
+    Mute the topline. Speak both lines in rhythm over the drums. Then whisper them. Whispering removes the pitch, so all you hear is the consonant pattern.
+  </Step>
+  <Step title="Try a line with no kit at all">
+    Put these words on the same 11 slots: *Over all, any more, we are in the room.* Every syllable that lands on a beat starts with a vowel or a glide. The rhythm is identical, yet it blurs. That is fine for a floating pre-chorus and weak for a punchy verse.
+  </Step>
+  <Step title="Write your own bar">
+    Copy this grid and fill it. Beats 1, 2, 3 and 4 must start with a stop. Leave the rests alone.
+
+    ```text
+    1   e   &   a   2   e   &   a   3   e   &   a   4   e   &   a
+    [ ] [ ] [ ]  -  [ ] [ ] [ ]  -  [ ] [ ] [ ] [ ] [ ]  -   -   -
+    ```
+
+    Then write a second bar with hisses or hums on the beats, for a section that should feel softer.
+  </Step>
+  <Step title="Record and check the grid">
+    Record both bars into the Playlist as Audio Clips. Zoom in on a word that starts with S or SH. Find where the noisy, fuzzy part of the waveform turns into regular, repeating waves. That is where the voiced sound starts, and it should sit on the grid line.
+  </Step>
+  <Step title="Move the clip, not the vowel">
+    Slice the word if you need to, then hold **Alt** while dragging. The manual says this [temporarily sets snap to "none"](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm). Move the clip earlier until the vowel meets the line and the S hangs out in front of it.
+  </Step>
+</Steps>
+
+<Check>
+**You are done when** a friend can tap your rhythm back from the whispered version alone, and each S word in your recording feels on time with its hiss in front of the beat.
+</Check>
+
+<Tip>
+Lots of S on the beat also means lots of high-frequency noise in the mix. If it gets harsh, a de-esser helps, but swapping one word is often cleaner. See [Vocal chain and master bus polish](/fl-studio/vocal-chain-and-master-bus-polish).
+</Tip>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="A verse has the right syllable count and stresses but sounds mushy. What do you check first?">
+    Look at the first consonant of every syllable that lands on a beat. If they are mostly vowels, hums and glides, there is no attack for the ear to catch. Change two or three of those words so they start with P, T, K, B, D or G. You rarely need to change them all.
+  </Accordion>
+  <Accordion title="You snapped every vocal slice so its waveform starts on the grid. Why does the singer now sound late?">
+    The slices that start with S, SH or a cluster begin with noise. Snapping the noise to the line pushes the vowel behind it, and listeners time the syllable near the vowel. Slide those slices earlier.
+  </Accordion>
+  <Accordion title="Ear training: which bar has the hard kit?">
+    Play a rap or fast verse you know and whisper along with one bar. Write down only the consonants that land on beats 1 to 4, for example `K - T - B - S`. Do the same with one bar of the chorus. Compare the two. If they are the same family, ask what else is making the sections feel different.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Phonetic rhymes and prosody](/lyrics/phonetic-rhymes-and-prosody) uses the same grid to place word stress.

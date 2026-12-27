@@ -1,0 +1,19 @@
+# Tooling and agent files that are not course content
+.agents/
+.claude/
+.codex/
+.venv/
+node_modules/
+fl-docs/
+scripts/
+BUILD_PROMPT.md
+CLAUDE.md
+LICENSE
+skills-lock.json
+setup.sh
+pyproject.toml
+requirements.txt
+package.json
+package-lock.json
+*.log
+*.excalidraw

@@ -1,0 +1,218 @@
+---
+title: "Sidechain and transient shaping"
+description: "Duck the bass and synths under the kick with Fruity Limiter, time the release to the tempo, control drum attack with stock tools, and know when not to pump."
+icon: "link"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Set up sidechain compression from the kick to the BASS BUS and SYNTH BUS with Fruity Limiter.
+- Time the release to the tempo and choose between a hidden duck and an audible pump.
+- Sharpen or soften drum transients with stock tools, and decide when a part needs neither.
+
+## Core Concept & The "Why"
+
+A kick and a bass share the same low octave. When they play together, the peaks add up and the kick loses its outline. Sidechaining turns the bass down for a moment **each time the kick plays**, then lets it return. The compressor sits on the bass but listens to the kick.
+
+![Signal flow. Insert 13, KICK, sends audio to the DRUM BUS and on to the Master. Dashed sidechain sends at level 0 go from KICK to insert 2, BASS BUS, and insert 4, SYNTH BUS. A silent trigger on insert 37 can feed the same two busses instead. Fruity Limiter on each bus does the ducking.](/public/images/fl-studio/sidechain-and-transient-shaping.png)
+
+### Two uses, two amounts
+
+| | Hidden duck | Audible pump |
+| --- | --- | --- |
+| Purpose | Make room for the kick | Make the kick move everything |
+| Put it on | Bass, mostly | Bass, pads, sustained synths, guitars |
+| Dip | About 2 to 4 dB | About 6 to 12 dB |
+| Release | Short, 60 to 120 ms | Ends near the next offbeat |
+| Test | You miss it when it is off | You can tap along to it |
+
+### The release is the groove
+
+![Three sketches of level over four kicks at 124 BPM. A short release of about 80 ms recovers at once. A medium release of about 220 ms is back by the offbeat. A release of about 700 ms never gets back to full level before the next kick.](/public/images/fl-studio/sidechain-and-transient-shaping-release.png)
+
+Use the length of an eighth note as a ceiling for a four-on-the-floor pump, then adjust by ear.
+
+| Tempo | Eighth note | Quarter note |
+| --- | --- | --- |
+| 85 BPM | 353 ms | 706 ms |
+| 124 BPM (this lab) | 242 ms | 484 ms |
+| 128 BPM | 234 ms | 469 ms |
+| 154 BPM | 195 ms | 390 ms |
+
+### Transients: the first few milliseconds
+
+A drum hit has an attack, which tells you what it is, and a sustain, which makes it feel loud. The [Fruity Limiter manual page](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm) puts the attack at roughly the first 10 ms. Sidechaining clears space around that moment. Transient shaping changes the moment itself.
+
+| You want | Stock tool | Starting point |
+| --- | --- | --- |
+| More attack | Fruity Limiter, COMP tab, on the drum | ATT 15 to 30 ms, REL 80 ms, RATIO 4:1. The front gets through before the compressor reacts |
+| Less attack | The same compressor | ATT near 0 ms |
+| Shorter tail | Sampler [volume envelope](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_ins.htm) | **SUS** at zero, then shorten **DEC** until the hit ends before the next one |
+| Punchier kick pitch | Sampler **POGO** knob | A small turn to the left |
+| Peaks shaved off | [Fruity Soft Clipper](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Soft%20Clipper.htm) | THRES just touching the peaks |
+| One-knob control | [Transient Processor](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Transient%20Processor.htm) | All Plugins Edition only, otherwise a trial. Raise **Attack** or lower **Release** |
+
+## Hit Song Breakdown
+
+### The documented pump: "Raise Your Glass" (P!nk, 2010)
+
+This is the clearest evidence we found of how Shellback uses sidechaining, so it comes first. He [told Studio magazine](https://www.studio.se/artikel/intervju/shellback-%E2%80%93-med-max-martin-som-mentor-toppade-han-med-pink-r304/) (in Swedish) that session track 1 is a kick on every quarter note, used **only** as a sidechain trigger. Other details from the same walkthrough:
+
+- Everything sidechained in the song is controlled by the kick.
+- The main guitar riff is ducked only every other bar, so that its last, held note pumps.
+- Sixteenth-note tambourines are ducked lightly, so they feel less static.
+
+Going by that list, the pump is an arrangement choice: it is used on a held note and on a repetitive part, and the riff is left alone in every other bar.
+
+### "I Knew You Were Trouble" (Taylor Swift, 2012): space first, then ducking
+
+Written by Swift, Max Martin and Shellback, and [produced by Martin and Shellback](https://en.wikipedia.org/wiki/I_Knew_You_Were_Trouble). F# major, about 154 BPM and felt at half that, 77. The evidence comes in two grades:
+
+| Observation | Source type |
+| --- | --- |
+| In the drop, the distorted synth bass lands on beats 1 and 3 and the vocal hook mainly on 2 and 4 | [Academic analysis, Helgheim 2022](https://hdl.handle.net/11250/3002837) |
+| A second, bigger kick joins the verse kick in the chorus | [Recreation by Lasse Eilers, bonedo](https://www.bonedo.de/artikel/produce-alike-20-taylor-swift/) (in German) |
+| Basses, guitars and synths share one bus, ducked by the kick **and** the snare | The same recreation, not the original session |
+
+Look at the first row. If the bass and the vocal hook mostly land on different beats, the **arrangement** has already separated them before any compressor is involved. Eilers adds that the irregular rhythm means the release has to be set by ear. An eighth-note rule only works when the kicks are evenly spaced.
+
+### "Bad Blood" (Taylor Swift, 2014 album version): would you pump it?
+
+Written by Swift, Martin and Shellback, and produced by Martin and Shellback. The credits list Shellback on drums, percussion and bass guitar, and also ["stomps and knees"](https://en.wikipedia.org/wiki/Bad_Blood_(Taylor_Swift_song)). [Drumscore](https://drumscore.com/sheet-music/browse-by-artist/score/6297-taylor-swift-bad-blood-drum-sheet-music-tab) gives 85 BPM. For Taylor's Version, [Hooktheory](https://www.hooktheory.com/theorytab/view/taylor-swift/bad-blood-%28taylors-version%29) counts the intro at 170 and the other sections at 85: the same pulse, counted twice as fast. See [Tempo, groove and swing](/fl-studio/tempo-groove-and-swing).
+
+In a [2017 journal article](https://doi.org/10.25101/17.3), Misty Jones notes that the choruses begin stripped down and gain layers gradually, and that the song ends as it starts, with just the main drum loop.
+
+We found **no** source that describes sidechaining on this track. So treat it as an open question, starting with the arithmetic. At 85 BPM a quarter note lasts 706 ms. A duck with a 180 ms release is over after about a quarter of that beat, so the bouncing pump you get at 124 BPM would become a short dip followed by a long flat stretch.
+
+Now listen to the first chorus and write down three things:
+
+1. Which parts hold a note while the kick plays?
+2. Do any of them get quieter on the kick and swell back?
+3. If you were mixing it, what would you duck, by how much, and why?
+
+There is no answer key here. The reasons you write down are what you will use in the last lab step.
+
+### When not to pump
+
+| Situation | Do this instead |
+| --- | --- |
+| The bass already stops before the kick or snare | Nothing. The gaps are the ducking |
+| Slow or half-time groove with few kicks | A hidden duck of 2 to 3 dB, on the sub only |
+| Muted chugs and funk guitars | Edit note lengths. A pump blurs the picking |
+| Verse that should feel small and close | Save the pump for the chorus |
+| Lead vocal | Leave it out of the ducked bus |
+
+## Hands-On Lab
+
+**Goal:** a four-bar loop that pumps on purpose, a silent trigger you can program freely, and a version you decided **not** to pump.
+
+These long notes are deliberately plain. All the rhythm will come from the ducking.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Long notes for the pump
+M:4/4
+L:1/4
+Q:1/4=124
+%%staves {1 2}
+K:Am
+V:1 clef=treble
+V:2 clef=bass-8
+[V:1] "^Am"[A,CE]4 | "^F"[A,CF]4 | "^C"[G,CE]4 | "^G"[G,B,D]4 |]
+[V:2] A,,4 | F,,4 | C,4 | G,,4 |]`}
+  title="Whole-note chords and bass, 124 BPM: i, ♭VI, ♭III, ♭VII in A minor (original)"
+/>
+
+Files: [chords](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/sidechain-and-transient-shaping-chords.mid), [bass](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/sidechain-and-transient-shaping-bass.mid), [four-on-the-floor drums](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/sidechain-and-transient-shaping-drums.mid), [half-time drums](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/sidechain-and-transient-shaping-halftime-drums.mid), [trigger](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/sidechain-and-transient-shaping-trigger.mid). FL Studio labels every note one octave higher than this course does ([why](/curriculum/setup-and-workflow)).
+
+<Steps>
+  <Step title="Load the loop">
+    Set 124 BPM by hand. Using the [routing template](/fl-studio/template-routing-and-busses), put a saw pad on insert 25 with the chords, and your bass from [the last lesson](/fl-studio/shellback-bass-programming) on inserts 19 and 20 with the new bass MIDI.
+
+    For the drums, the kick must be **alone** on insert 13. Use your layered kick channel and program it on every beat, or send FPC's kick pad to its own insert.
+  </Step>
+  <Step title="Connect the kick to both busses">
+    These are the manual's steps for [Fruity Limiter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm), with the course inserts filled in.
+
+    1. Load Fruity Limiter on insert 2, BASS BUS.
+    2. Click insert 13, KICK, to select it as the source.
+    3. On insert 2, right-click the **Track Send / Sidechain Enable Switch** (the small arrow at the bottom) and choose **Sidechain to this track**.
+    4. In Fruity Limiter, open the **COMP** tab. Right-click the **SIDECHAIN** selector and choose the KICK track.
+
+    Then do the same for insert 4, SYNTH BUS: load Fruity Limiter there, select insert 13 again, choose **Sidechain to this track** on insert 4, and pick KICK in that limiter's selector. The template leaves both sends for you to add here.
+
+    Avoid the menu entry that ends in **only**. It also removes the kick's other routing, so the kick would no longer reach the DRUM BUS.
+  </Step>
+  <Step title="Set the duck">
+    Set the BASS BUS first, then the SYNTH BUS. Pads usually take a deeper dip than the bass.
+
+    | Control | Start with | Then |
+    | --- | --- | --- |
+    | RATIO | 4:1 | Higher for a deeper pump |
+    | THRESH | Lower it until the gain line dips on each kick | Aim for 6 dB, then back off |
+    | ATT | 1 to 3 ms | Raise it if you hear clicks |
+    | REL | 180 ms | Shorten or lengthen until it bounces with the hats |
+    | CURVE | 3 | Changes how the level returns |
+
+    You only want the compressor here, so turn the limiter's **CEIL** to maximum and the limiter's own **ATT** to 0. In the display, the white line shows the gain going down and coming back.
+  </Step>
+  <Step title="Add a silent trigger">
+    1. Name insert 37 SC TRIGGER. Select it and switch **off** its send to the Master.
+    2. Route a short, clicky kick sample to it and import the trigger MIDI, one hit per beat.
+    3. With insert 37 selected, choose **Sidechain to this track** on inserts 2 and 4.
+    4. In both limiters, change the **SIDECHAIN** selector from KICK to SC TRIGGER.
+
+    Now mute the audible kick. The chords still pump. That is the idea behind the trigger track in "Raise Your Glass": the pump no longer depends on what the real kick plays. Delete some trigger notes in bars 1 and 3 and you get ducking every other bar.
+  </Step>
+  <Step title="Try a compressor-free version">
+    Bypass the limiter on insert 4 and draw the shape instead. Pick one:
+
+    | Method | How | Good for |
+    | --- | --- | --- |
+    | [Fruity Peak Controller](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Peak%20Controller.htm) | Load it on insert 37 and [Fruity Balance](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Balance.htm) on insert 4. Right-click Balance's Volume, choose **Link to controller** and pick the Peak output. Raise **Base** and set **VOL** negative | Ducking that ignores how loud the synth is |
+    | Automation clip | Right-click the same Volume knob, choose **Create automation clip**, and draw one beat | An exact shape you can see |
+    | [Gross Beat](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Gross%20Beat.htm) | Draw a volume envelope | Fast experiments. Included from the Signature Edition up |
+    | Slower synth attack | Raise **ATT** in the synth's volume envelope | Parts that start on the kick |
+
+    Turn the Peak Controller's **Mute** switch off. It is on by default and silences its track, which would also starve the BASS BUS limiter of its trigger. Insert 37 stays inaudible anyway, because it has no path to the Master.
+  </Step>
+  <Step title="Shape the snare">
+    On insert 14, load a Fruity Limiter with no sidechain. Set RATIO 4:1, REL 80 ms and enough THRESH for 4 dB of reduction. Move **ATT** from 0 to 30 ms while the loop plays, and match the loudness with **GAIN**. Near 0 the compressor catches the front of the hit. Around 20 the front gets through first. Choose the one that suits the loop.
+  </Step>
+  <Step title="Decide not to pump">
+    Swap in the half-time drums, where the snare falls on beat 3 and the kicks are uneven. Switch the insert 4 limiter back on and bypass whatever replaced it. Set both **SIDECHAIN** selectors back to KICK and listen to the same settings.
+
+    The regular bounce is gone and the level moves in odd places. Shorten the release to about 80 ms and reduce the dip to 3 dB, or bypass the SYNTH BUS limiter altogether. Choose, and write your reason in the project notes.
+  </Step>
+  <Step title="Check the result">
+    Bounce both versions. In the first, you should be able to tap quarter notes to the **chords** with the drums muted. In the second, someone who does not produce should hear no pumping at all.
+  </Step>
+</Steps>
+
+<Tip>
+  To duck under the kick and the snare, as in the bonedo recreation, delete the trigger notes and send inserts 13 and 14 into insert 37 as normal sends with the level up. A level-0 sidechain send would pass no audio into the trigger track. Both inserts must also stay connected to the DRUM BUS.
+</Tip>
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="The SIDECHAIN selector does not list your kick. Why?">
+    The kick's insert is not routed to the track that holds Fruity Limiter. Select insert 13, right-click the send switch on the limiter's track and choose **Sidechain to this track**. If the source is listed but nothing moves, THRESH is still above the kick's level or RATIO is still at its lowest setting.
+  </Accordion>
+  <Accordion title="Ear training: is the release too short, right or too long?">
+    Loop the lab chords and close your eyes while you turn REL from 40 to 800 ms.
+
+    - **Too short:** a flutter or click on each kick, and no bounce.
+    - **Right:** the chord swells back and arrives with the offbeat hat.
+    - **Too long:** the whole part just gets quieter and the pulse fades.
+
+    Then repeat it at 85 BPM. The setting that felt right at 124 now recovers early, because the beat is longer.
+  </Accordion>
+  <Accordion title="Your kick is still buried after 10 dB of ducking. What else could be wrong?">
+    Probably the kick itself or the bass notes. Check that the kick has an attack layer, that only one kick layer owns the sub, and that the bass is not fighting it with long notes. Ducking makes room. It cannot supply punch that the kick does not have. Go back to [drum layering](/fl-studio/punchy-pop-drum-layering) before you add more compression.
+  </Accordion>
+</AccordionGroup>
+
+Next: [Funk guitars and muted chugs](/fl-studio/funk-guitars-and-muted-chugs).

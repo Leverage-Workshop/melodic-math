@@ -1,0 +1,182 @@
+---
+title: "Energy curve and 8-bar rules"
+description: "Turn one 8-bar loop into a full song in the Playlist by adding or removing one or two parts at a time, and draw the energy curve before you arrange."
+icon: "activity"
+---
+
+import { SheetMusicPlayer } from "/snippets/SheetMusicPlayer.jsx";
+
+## Learning Objectives
+
+- Lay out a song as 8-bar blocks in the Playlist, with a named marker on each block.
+- Move from block to block by changing one or two parts, and know when to break that rule.
+- Draw an energy curve for a finished song and for your own, then compare them.
+
+## Core Concept & The "Why"
+
+An 8-bar loop with every part playing has nowhere to go. An arrangement gives the listener a reason to stay, mostly by controlling **when** each part appears.
+
+Max Martin described the principle to [Di Weekend](https://web.archive.org/web/20180817225944/https:/storytelling.di.se/max-martin-english/): "There should never be too many new elements introduced at the same time. One at a time. Like in a movie." In the same interview he says songs "start out smaller than they end."
+
+This lesson turns that into a working method. The 8-bar grid and the numbers below are the course's, not Martin's. He has also described his approach as a [toolbox](https://www.youtube.com/watch?v=ehI0h63qlXk), not a formula.
+
+### The working rules
+
+| Rule | Why it helps | When to break it |
+| --- | --- | --- |
+| Add one or two parts per block | The listener notices each arrival | A final chorus can bring everything back at once, and a new verse or bridge can clear several parts out |
+| Taking a part out counts as a change | Space makes the next entry feel bigger | If the block already sounds thin, add instead |
+| Mark each block's last bar or two with a small drop-out or fill | The ear feels the corner coming | A smooth verse can roll straight through |
+| Save one new part for each chorus | Three choruses, three sizes | Short songs may need only two sizes |
+| Keep one part running through most of the song | It ties the sections together | A breakdown can remove it |
+
+### Draw the curve first
+
+The simplest energy score is the number of parts playing. It ignores loudness, register and rhythm, but it is quick and honest. This is the curve you will build in the lab:
+
+![Bar chart of the course arrangement in nine 8-bar blocks. Parts playing: verse 1a three, verse 1b five, pre-chorus 1 six, chorus 1 eight, verse 2 six, pre-chorus 2 seven, chorus 2 ten, bridge three, chorus 3 eleven. Notes under each bar list which parts enter or leave.](/public/images/fl-studio/energy-curve-and-8-bar-rules.png)
+
+Three shapes to notice:
+
+- Each chorus is taller than the one before: 8, then 10, then 11.
+- Verse 2 is lower than chorus 1 but higher than verse 1. The song never returns to its starting point.
+- The deepest dip sits right before the tallest bar.
+
+## Hit Song Breakdown
+
+### "I Knew You Were Trouble" (Taylor Swift, 2012)
+
+Written by Swift, Max Martin and Shellback, and produced by Martin and Shellback ([credits](https://en.wikipedia.org/wiki/I_Knew_You_Were_Trouble)). It is in F# major at [154 BPM](https://www.hooktheory.com/theorytab/view/taylor-swift/i-knew-you-were-trouble), with a chorus that feels like 77.
+
+At 154 BPM, 8 bars last 12.5 seconds. A [Hit Songs Deconstructed report](https://docslib.org/doc/10448354/i-knew-you-were-trouble-span-class-orangetitle) times every section at 12 to 13 seconds, except a 25-second chorus. So the whole song sits on an 8-bar grid. The start times and instruments below come from [Helgheim's dissertation on downshifts](https://hdl.handle.net/11250/3002837). The bar counts are our arithmetic from those times.
+
+| Starts | Section | Bars | What changes |
+| --- | --- | --- | --- |
+| 0:00 | Intro | 2 | Guitar alone |
+| 0:02 | Verse 1 | 16 | Drums enter, then bass at 0:15, the start of the second 8 |
+| 0:27 | Pre-chorus 1 | 8 | Acoustic guitar and backing vocals join |
+| 0:40 | Chorus 1, first half | 8 | **Drops back** to piano and guitars |
+| 0:52 | Chorus 1, second half | 8 | Filtered drums and guitar fade in |
+| 1:05 | Drop | 8 | Distorted synth bass and hard drums |
+| 1:55 | Chorus 2 | 16 | At full level from the start, on the drop's backing |
+
+The verse and pre-chorus follow the one-or-two rule closely. The first chorus then breaks the usual shape by getting **smaller**, which leaves room for the drop. By chorus 2 the listener knows the tune, so it can arrive at full size. The lesson on [post-choruses and drops](/architecture/post-chorus-and-drop-hooks) covers the drop itself.
+
+### "Payphone" (Maroon 5 ft. Wiz Khalifa, 2012)
+
+Shellback co-wrote it, and produced it with Benny Blanco. Max Martin is credited as [executive producer only](https://en.wikipedia.org/wiki/Payphone_(song)). It is in B major at 110 BPM, so 8 bars last 17.5 seconds.
+
+The instrument notes come from a [Recording Arts Research analysis](https://recordingartsresearch.wordpress.com/2012/06/12/payphone-maroon-5-wiz-khalifa-a-production-and-compositional-analysis/). The bar counts are ours, worked out from its times.
+
+| Starts | Section | Bars | What changes |
+| --- | --- | --- | --- |
+| 0:00 | Chorus as intro | 8 | Opens with the voice alone |
+| About 0:18 | Verse 1 | 8 | A short silence, then a sharp snare and punchy kick, no bass |
+| About 0:33 | Pre-chorus 1 | 8 | Backing vocals added |
+| 0:52 | Chorus 1 | 16 | Voice alone for a moment, then the whole band and stacked vocals |
+| About 1:28 | Verse 2 | 8 | Bass **stays**, acoustic guitar added |
+| 2:38 | Rap verse | 16 | New drums: an 808-style kick, snaps for the snare, synth for piano |
+| 3:13 | Final chorus | | Follows two bars without drums |
+
+Two ideas to take:
+
+- **The same section, two sizes.** Verse 2 keeps the bass that verse 1 left out. That one part tells you the song has moved on.
+- **A drop-out as a signpost.** The voice-only moment before chorus 1 and the two drumless bars before the last chorus both announce what follows.
+
+Blanco told [Rolling Stone](https://www.rollingstone.com/music/music-news/pop-hitmaker-benny-blanco-talks-payphone-success-kehas-new-sound-102183/) that Martin asked for the chorus to be "a little different", and that they ended up "making it more acoustic sounding" while keeping an up-tempo feel.
+
+<Note>
+  Section names and boundaries vary between analysts. Count along with the record and trust your own count.
+</Note>
+
+## Hands-On Lab
+
+**Goal:** a 72-bar arrangement made from one 8-bar loop, with markers and a matching energy curve. Allow about an hour.
+
+All parts are original: D major, chords Bm, G, D and A (vi-IV-I-V), two bars each. The hook is the tune the choruses share.
+
+<SheetMusicPlayer
+  abc={`X:1
+T:Course chorus hook
+M:4/4
+L:1/8
+Q:1/4=112
+K:D
+"^Bm"f2 fe d2 B2 | d4 z4 | "^G"f2 fe d2 B2 | e4 z4 |
+"^D"f2 fe d2 A2 | d4 z2 AB | "^A"c4 B2 A2 | A8 |]`}
+  title="Course chorus hook (original, D major, 112 BPM)"
+/>
+
+<Steps>
+  <Step title="Import the parts">
+    Open a new project from your [course template](/fl-studio/template-routing-and-busses) and type 112 as the tempo. Drag the [parts MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/energy-curve-and-8-bar-rules-parts.mid) onto the FL Studio desktop. Turn **Start new project** off, **Create one channel per track** on, and **Set mixer tracks for new channels** off.
+
+    You get 14 parts, each exactly 8 bars long. Give each a sound. Drum parts play one note only, so load a sample per channel.
+  </Step>
+  <Step title="Route them">
+    | Part | Insert | Part | Insert |
+    | --- | --- | --- | --- |
+    | KICK | 13 | RIFF | 24 |
+    | SNARE | 14 | SAW | 25 |
+    | HATS | 16 | PLUCK | 26 |
+    | CRASH | 17 | VERSE TUNE, PRE TUNE, HOOK | 33 |
+    | SUB | 19 | HOOK LOW | 31 |
+    | BASS MID | 20 | | |
+    | CHUG | 21 | | |
+
+    The three tunes stand in for a lead vocal, so they share the lead vocal insert and count as one part, "voice".
+  </Step>
+  <Step title="Split the loop into patterns">
+    In the Pattern menu, choose [Split by channel](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm). Each part becomes its own pattern, named after its channel. Now one Playlist track can hold one part.
+  </Step>
+  <Step title="Set the markers">
+    In the [Playlist](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm), drag along the timeline to select bars 1 to 72. From the Playlist menu choose **Time markers > Add one every > 8 bars**. Right-click each marker to rename it: Verse 1a, Verse 1b, Pre 1, Chorus 1, Verse 2, Pre 2, Chorus 2, Bridge, Chorus 3.
+
+    Turn on **View > Time segments > Markers** to shade each block. Double-click a marker to select its whole block.
+  </Step>
+  <Step title="Paint the arrangement">
+    Place the patterns according to this table. A crash starts each chorus and is not counted.
+
+    | Block | Bars | Parts playing | Count |
+    | --- | --- | --- | --- |
+    | Verse 1a | 1 to 8 | riff, kick, voice | 3 |
+    | Verse 1b | 9 to 16 | + sub, hats | 5 |
+    | Pre 1 | 17 to 24 | + pluck, voice moves to PRE TUNE | 6 |
+    | Chorus 1 | 25 to 32 | + snare, chug, voice moves to HOOK | 8 |
+    | Verse 2 | 33 to 40 | - snare, chug, pluck, + mid bass | 6 |
+    | Pre 2 | 41 to 48 | + pluck | 7 |
+    | Chorus 2 | 49 to 56 | + snare, chug, saw | 10 |
+    | Bridge | 57 to 64 | only pluck, saw, voice (PRE TUNE) | 3 |
+    | Chorus 3 | 65 to 72 | everything, + low hook | 11 |
+
+    In both pre-choruses, shorten the kick clip so it stops two bars early.
+  </Step>
+  <Step title="Compare, then change one thing">
+    Listen to your version from start to end without stopping. Then import the [finished arrangement](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/energy-curve-and-8-bar-rules-arranged.mid) into a separate project and compare the two.
+
+    Now choose one block and change a single part. Try taking the kick out of verse 1a, or taking the sub out of the first half of chorus 1. Keep the change only if the **next** block feels better for it.
+  </Step>
+  <Step title="Draw your own curve">
+    Take a song of your own. Write the count of parts under each marker. If two neighbors have the same number, change one. If your chorus is not the tallest block near it, take parts out of the verse before you add parts to the chorus.
+  </Step>
+</Steps>
+
+**You are done when** a friend who hears the arrangement once can raise a hand at every chorus, without seeing the screen.
+
+The hook alone is here if you want to build on it: [hook MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/energy-curve-and-8-bar-rules.mid).
+
+## Self-Check & Ear Training
+
+<AccordionGroup>
+  <Accordion title="Your chorus feels flat even though it has the most parts. What do you check first?">
+    Check the block before it. If the pre-chorus has nearly as many parts, the chorus adds little. Take one or two parts out of the pre-chorus, or stop the kick for its last two bars. Removing is often faster than adding, and it leaves the mix clearer.
+  </Accordion>
+  <Accordion title="Ear training: when does the bass enter in 'I Knew You Were Trouble'?">
+    Count bars from the first drum hit, at the record's fast pulse of 154.
+
+    **Answer:** at about 0:15, which is 8 bars after the drums start at 0:02. The verse is 16 bars long, so the bass marks its halfway point. One new part, exactly on the 8-bar line.
+  </Accordion>
+  <Accordion title="A song has 8-bar sections and a tempo of 120 BPM. How long is each section?">
+    16 seconds. Eight bars of 4/4 are 32 beats, and each beat lasts half a second. For any tempo, divide 1,920 by the BPM: 1,920 / 154 is about 12.5 seconds and 1,920 / 110 is about 17.5. That makes it quick to check a song's structure against a player's clock.
+  </Accordion>
+</AccordionGroup>
