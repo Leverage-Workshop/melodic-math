@@ -23,6 +23,10 @@
     "mintlify": {
       "url": "https://mcp.mintlify.com",
       "type": "http"
+    },
+    "cloudflare": {
+      "type": "http",
+      "url": "https://mcp.cloudflare.com/mcp"
     }
   }
 }
