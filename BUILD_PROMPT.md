@@ -33,7 +33,7 @@ Spawn `lesson-builder` subagents in parallel batches (3–4 subagents per batch)
 
 ### Phase 3: Integration, Link Audit & Final Polish
 Once all `lesson-builder` subagents complete:
-1. Run `npx mint broken-links` across the entire repository and fix any broken internal page routes, missing `/images/` paths, or missing `/midi/` links.
+1. Run `npx mint broken-links` across the entire repository and fix any broken internal page routes, missing `/public/images/` paths, or missing `/public/midi/` links. Asset links must include `/public`, because Mintlify does not serve `public/` at `/`.
 2. Spot-check MDX syntax across all files using the `mintlify-docs` MCP rules to ensure zero unclosed tags or invalid component props.
 3. Summarize the completed course, total `.mid` and diagram assets generated, and remind me to run `npm install abcjs` if not yet installed.
 ```
