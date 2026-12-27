@@ -10,6 +10,8 @@ import abcjs from "abcjs";
 const SECTIONS = ["Learning Objectives", 'Core Concept & The "Why"', "Hit Song Breakdown", "Hands-On Lab", "Self-Check & Ear Training"];
 const FREEFORM = [/^index\.mdx$/, /^reference\//, /^curriculum\//];
 const EPSILON = 1e-4;
+// Mintlify does not serve .mid files, so lessons link to the copies on GitHub.
+const RAW_BASE = "https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/";
 
 const sectionBody = (text, name) => (text.split(`## ${name}\n`)[1] ?? "").split(/\n## /)[0];
 
@@ -30,8 +32,13 @@ const checkStructure = (file, text) => {
 };
 
 const checkLinks = (text) => {
-  const targets = [...text.matchAll(/\]\((\/[^)\s#]*)|(?:href|src)="(\/[^"#]*)/g)].map((match) => match[1] ?? match[2]);
+  const targets = [...text.replaceAll(`](${RAW_BASE}`, "](/raw:").matchAll(/\]\((\/[^)\s#]*)|(?:href|src)="(\/[^"#]*)/g)].map((match) => match[1] ?? match[2]);
   return [...new Set(targets)].flatMap((target) => {
+    if (target.startsWith("/raw:")) {
+      const file = target.slice("/raw:".length);
+      return existsSync(file) ? [] : [`GitHub link to a missing file: ${file}`];
+    }
+    if (target.endsWith(".mid")) return [`link .mid files as ${RAW_BASE}public/midi/..., not ${target}`];
     if (/^\/(images|midi|audio)\//.test(target)) return [`use /public${target}, not ${target}`];
     const path = target.slice(1) || "index";
     return existsSync(path) || existsSync(`${path}.mdx`) ? [] : [`target does not exist: ${target}`];

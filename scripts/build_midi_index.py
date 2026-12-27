@@ -3,6 +3,7 @@ import re, math, sys
 from pathlib import Path
 import mido
 ROOT=Path(__file__).resolve().parent.parent; MID=ROOT/"public/midi"
+RAW="https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/"  # Mintlify does not serve .mid files
 MODS=[("curriculum","Setup"),("songwriting","Module 1: Songwriting"),("lyrics","Module 2: Lyrics"),("architecture","Module 3: Architecture"),("fl-studio","Modules 4 to 7: FL Studio"),("capstone","Capstone")]
 OUT=ROOT/"reference/midi-library-index.mdx"
 D={ # slug: {suffix: (description, pitched)}
@@ -50,7 +51,7 @@ pages={p:p.read_text() for d in ("curriculum","songwriting","lyrics","architectu
 pages[ROOT/"index.mdx"]=(ROOT/"index.mdx").read_text()
 link={}
 for p,t in pages.items():
-    for u in re.findall(r"\(/public/midi/([^)#\s]+\.mid)\)",t): link.setdefault(u,[]).append(p)
+    for u in re.findall(r"\("+re.escape(RAW)+r"([^)#\s]+\.mid)\)",t): link.setdefault(u,[]).append(p)
 files={str(f.relative_to(MID)):f for f in MID.rglob("*.mid")}
 order=re.findall(r'"((?:%s)/[^"]+)"'%"|".join(m for m,_ in MODS),(ROOT/"docs.json").read_text())
 title=lambda p: re.search(r'^title:\s*"?(.*?)"?$',p.read_text(),re.M).group(1)
@@ -69,7 +70,7 @@ for mod,name in MODS:
             if slug=="vocal-chain-and-master-bus-polish": k=key_of((ROOT/"fl-studio/vocal-comping-tuning-and-timing.mdx").read_text())  # lesson reuses that lead
             users=[page]+[q for q in link.get(r,[]) if q!=page]
             les=", ".join(f"[{title(q)}](/{q.relative_to(ROOT).with_suffix('')})" for q in users)
-            body.append(f"| [{slug}{'-'+suf if suf else ''}](/public/midi/{r}) | {desc.rstrip('*')} | {k} | {bpm} | {bars} | {les} |"); n+=1
+            body.append(f"| [{slug}{'-'+suf if suf else ''}]({RAW}{r}) | {desc.rstrip('*')} | {k} | {bpm} | {bars} | {les} |"); n+=1
     body.append("")
 assert not files,("undescribed",files)
 head=f'''---

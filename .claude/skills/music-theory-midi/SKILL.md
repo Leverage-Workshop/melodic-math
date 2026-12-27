@@ -49,5 +49,5 @@ python -c "from scripts.music_helper import export_melody_midi; export_melody_mi
 
 ## 3. Rules When Building Lessons
 - Save all exported MIDI files under `public/midi/<module-folder>/<lesson-slug>.mid`.
-- Link them in MDX using root-relative paths that include `/public` (e.g., `[Download MIDI Pattern](/public/midi/songwriting/hook-motif.mid)`). Mintlify does not serve `public/` at `/`, so `/midi/...` returns a 404.
+- Link them in MDX with their GitHub URL (e.g., `[Download MIDI Pattern](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/songwriting/hook-motif.mid)`). Hosted Mintlify does not serve `.mid` files, so `/public/midi/...` links work only in local preview.
 - If rendering sheet music and in-browser synth audio with `abcjs`, verify the pitches and key signature with `music21` first so the ABC notation matches the exported `.mid` file.

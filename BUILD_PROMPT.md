@@ -33,7 +33,7 @@ Spawn `lesson-builder` subagents in parallel batches (3–4 subagents per batch)
 
 ### Phase 3: Integration, Link Audit & Final Polish
 Once all `lesson-builder` subagents complete:
-1. Run `npx mint broken-links` across the entire repository and fix any broken internal page routes, missing `/public/images/` paths, or missing `/public/midi/` links. Asset links must include `/public`, because Mintlify does not serve `public/` at `/`.
+1. Run `npx mint broken-links` across the entire repository and fix any broken internal page routes or missing `/public/images/` paths. Image links must include `/public`, because Mintlify does not serve `public/` at `/`. Mintlify does not serve `.mid` files at all, so link those at `https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/...` and run `node scripts/check_lessons.mjs` on every lesson to confirm that each file exists.
 2. Spot-check MDX syntax across all files using the `mintlify-docs` MCP rules to ensure zero unclosed tags or invalid component props.
 3. Summarize the completed course, total `.mid` and diagram assets generated, and remind me to run `npm install abcjs` if not yet installed.
 ```

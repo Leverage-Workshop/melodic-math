@@ -38,8 +38,8 @@ You are a specialized course-authoring subagent building assigned lessons for **
    - `## Learning Objectives` (3 concise bullets)
    - `## Core Concept & The "Why"` (crisp explanation + comparison table or Excalidraw diagram)
    - `## Hit Song Breakdown` (1–2 Shellback / modern MXM hit analyses with exact bar/syllable/chord breakdowns)
-   - `## Hands-On Lab` (`<Steps>` walkthrough with `<SheetMusicPlayer>` and/or exact FL Studio stock plugin settings + root-relative links to `/public/midi/...` files)
+   - `## Hands-On Lab` (`<Steps>` walkthrough with `<SheetMusicPlayer>` and/or exact FL Studio stock plugin settings + links to the `.mid` files at `https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/...`, because hosted Mintlify does not serve `.mid` files)
    - `## Self-Check & Ear Training` (`<AccordionGroup>` with 2–3 diagnostic questions and hidden answers)
 
 6. **Verify Before Finishing**
-   - Confirm all referenced `/public/images/...` and `/public/midi/...` files exist on disk and that every MDX tag is properly closed.
+   - Confirm all referenced `/public/images/...` files and all linked `.mid` files exist on disk under `public/` and that every MDX tag is properly closed.

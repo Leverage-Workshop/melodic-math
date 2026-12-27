@@ -111,7 +111,7 @@ The insert numbers come from the course [routing template](/fl-studio/template-r
 
 <Steps>
   <Step title="Hear the pattern">
-    Set the tempo to 124 BPM. Load [FPC](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FPC.htm) with any kit, and import the [full drum MIDI](/public/midi/fl-studio/punchy-pop-drum-layering.mid) into its Piano roll. If a pad plays the wrong sound, set its **Play Key** to match: kick 36, snare 38, clap 39, closed hat 42, open hat 46. Mute FPC when you know the beat.
+    Set the tempo to 124 BPM. Load [FPC](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/FPC.htm) with any kit, and import the [full drum MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/punchy-pop-drum-layering.mid) into its Piano roll. If a pad plays the wrong sound, set its **Play Key** to match: kick 36, snare 38, clap 39, closed hat 42, open hat 46. Mute FPC when you know the beat.
   </Step>
   <Step title="Pick three kicks">
     Drop two kick samples on the Channel Rack: one with a solid middle (body) and one with a sharp click (attack). For the sub, add [BassDrum](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/BassDrum.htm) and set the MAIN oscillator's **BASE** near 55 Hz. Turn the CLICK section's **LEVEL** down.
@@ -121,7 +121,7 @@ The insert numbers come from the course [routing template](/fl-studio/template-r
   <Step title="Join them with a Layer channel">
     Add a [Layer](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_layer.htm) channel, name it KICK and keep its window open. Deselect all channels, right-click the Channel selector of each kick, then click **Set children** in the Layer window.
 
-    Import the [kick MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-kick.mid) into the **Layer** channel's Piano roll. The notes sit on FL Studio's C5, the default root key, so samples play at their original pitch. Route all three children to insert 13.
+    Import the [kick MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/punchy-pop-drum-layering-kick.mid) into the **Layer** channel's Piano roll. The notes sit on FL Studio's C5, the default root key, so samples play at their original pitch. Route all three children to insert 13.
   </Step>
   <Step title="Remove overlap">
     Open the click sample's Envelope / Instrument tab. In the [filter section](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_ins.htm) choose **HP** and raise **MOD X** until only the click is left. Do the same to the body sample, gently, until the sub layer owns the bottom.
@@ -134,9 +134,9 @@ The insert numbers come from the course [routing template](/fl-studio/template-r
     3. **Align.** Zoom in on each waveform and trim any silence before the hit with **SMP START**.
   </Step>
   <Step title="Build the backbeat">
-    Make a second Layer channel, SNARE, from a full snare and a bright one with its lows removed. Send both to insert 14 and import the [snare MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-snare.mid).
+    Make a second Layer channel, SNARE, from a full snare and a bright one with its lows removed. Send both to insert 14 and import the [snare MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/punchy-pop-drum-layering-snare.mid).
 
-    Put a clap on insert 15 with the [clap MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-clap.mid), which plays only in bars 5 to 8. Cut it below about 300 Hz. If it is a stereo sample, turn the insert's Stereo separation knob left to widen it. For a homemade layer, record yourself stomping on a floor and add it here, quietly.
+    Put a clap on insert 15 with the [clap MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/punchy-pop-drum-layering-clap.mid), which plays only in bars 5 to 8. Cut it below about 300 Hz. If it is a stereo sample, turn the insert's Stereo separation knob left to widen it. For a homemade layer, record yourself stomping on a floor and add it here, quietly.
 
     Copy the hats from the FPC pattern to your own hat channels on insert 16.
   </Step>
@@ -182,7 +182,7 @@ The insert numbers come from the course [routing template](/fl-studio/template-r
     **Prove it to yourself:** clone a kick channel, turn on **Reverse polarity** in the clone, and play both at the same level. You should hear silence, or close to it.
   </Accordion>
   <Accordion title="Ear training: which backbeat is late?">
-    Import [this 4-bar MIDI](/public/midi/fl-studio/punchy-pop-drum-layering-ear-test.mid) into FPC at 124 BPM. The snare and clap play together on every 2 and 4 except once, where the clap is 35 ms late. Find it before you read on.
+    Import [this 4-bar MIDI](https://raw.githubusercontent.com/Leverage-Workshop/melodic-math/main/public/midi/fl-studio/punchy-pop-drum-layering-ear-test.mid) into FPC at 124 BPM. The snare and clap play together on every 2 and 4 except once, where the clap is 35 ms late. Find it before you read on.
 
     **Answer:** beat 4 of bar 3. It sounds like a double hit, or flam. Producers sometimes do this on purpose, but then it is on every backbeat, not one.
   </Accordion>
